@@ -1,0 +1,2 @@
+# RIFT Alfa 10
+Copia de Alfa 9. Versión y prueba de versión corregidas. Se rechazan recargas redundantes y desplazamientos desde columnas vacías; limpieza de contexto de combate al finalizar. 44 pruebas superadas. Resultados independientes en results10.jsonl; históricos intactos. Simulaciones parciales, no certificar cierre de motor. Reanudar con node batch.mjs 50 desde este directorio. Roadmap histórico 15/71; cuatro tareas maestras de motor pendientes de validación exhaustiva.

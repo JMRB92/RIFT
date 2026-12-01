@@ -1,0 +1,26 @@
+primera,segunda,estado
+move,move,3/3; turnos consecutivos
+move,recruit,3/3; turnos consecutivos
+move,exchange,3/3; turnos consecutivos
+move,block,3/3; turnos consecutivos
+move,charge,3/3; turnos consecutivos
+recruit,move,3/3; cadena directa
+recruit,recruit,3/3; cadena directa
+recruit,exchange,3/3; cadena directa
+recruit,block,3/3; cadena directa
+recruit,charge,3/3; cadena directa
+exchange,move,3/3; turnos consecutivos
+exchange,recruit,3/3; turnos consecutivos
+exchange,exchange,3/3; turnos consecutivos
+exchange,block,3/3; turnos consecutivos
+exchange,charge,3/3; turnos consecutivos
+block,move,3/3; turnos consecutivos
+block,recruit,3/3; turnos consecutivos
+block,exchange,3/3; turnos consecutivos
+block,block,3/3; turnos consecutivos
+block,charge,3/3; turnos consecutivos
+charge,move,3/3; turnos consecutivos
+charge,recruit,3/3; turnos consecutivos
+charge,exchange,3/3; turnos consecutivos
+charge,block,3/3; turnos consecutivos
+charge,charge,3/3; turnos consecutivos

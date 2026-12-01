@@ -1,0 +1,3536 @@
+[
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a0",
+    "power": 1,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Brasa",
+    "name": "Ascua Errante",
+    "story": "Transporta una brasa que nunca se apaga"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a1",
+    "power": 2,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Brasa",
+    "name": "Lumbre de Sal",
+    "story": "Funde cerraduras sin quemar sus marcos"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a2",
+    "power": 3,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Brasa",
+    "name": "Nara del Horno",
+    "story": "Forja campanas que anuncian erupciones"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a3",
+    "power": 4,
+    "faction": 0,
+    "skill": "block",
+    "factionName": "Brasa",
+    "name": "Pavesa Roja",
+    "story": "Recoge semillas entre cenizas calientes"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a4",
+    "power": 5,
+    "faction": 0,
+    "skill": "charge",
+    "factionName": "Brasa",
+    "name": "Crisol de Alba",
+    "story": "Templa escudos con el primer rayo"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a5",
+    "power": 6,
+    "faction": 0,
+    "skill": null,
+    "factionName": "Brasa",
+    "name": "Tizón de Cobre",
+    "story": "Custodia el puente sobre la lava"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a6",
+    "power": 7,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Brasa",
+    "name": "Fulgor Manso",
+    "story": "Calienta aldeas durante el invierno"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a7",
+    "power": 8,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Brasa",
+    "name": "Vela de Basalto",
+    "story": "Marca caminos entre fumarolas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a8",
+    "power": 9,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Brasa",
+    "name": "Ignar del Cráter",
+    "story": "Sella grietas bajo la montaña"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a9",
+    "power": 1,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Marea",
+    "name": "Gota de Nácar",
+    "story": "Escucha mensajes dentro de conchas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a10",
+    "power": 2,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Marea",
+    "name": "Sira del Estuario",
+    "story": "Guía barcas contra la corriente"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a11",
+    "power": 3,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Marea",
+    "name": "Remanso Azul",
+    "story": "Conserva agua dulce en bolsas de coral"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a12",
+    "power": 4,
+    "faction": 1,
+    "skill": "move",
+    "factionName": "Marea",
+    "name": "Niebla de Junco",
+    "story": "Oculta refugiados entre canales"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a13",
+    "power": 5,
+    "faction": 1,
+    "skill": "recruit",
+    "factionName": "Marea",
+    "name": "Salvia Marina",
+    "story": "Cura arrecifes dañados por tormentas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a14",
+    "power": 6,
+    "faction": 1,
+    "skill": "exchange",
+    "factionName": "Marea",
+    "name": "Ola de Plata",
+    "story": "Abre pasos entre bancos de arena"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a15",
+    "power": 7,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Marea",
+    "name": "Nudo de Espuma",
+    "story": "Ata puentes flotantes con algas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a16",
+    "power": 8,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Marea",
+    "name": "Marea Serena",
+    "story": "Predice marejadas por las estrellas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a17",
+    "power": 9,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Marea",
+    "name": "Abisal de Vidrio",
+    "story": "Recupera mapas del fondo oceánico"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a18",
+    "power": 1,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Raíz",
+    "name": "Brote de Arcilla",
+    "story": "Cultiva huertos sobre roca desnuda"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a19",
+    "power": 2,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Raíz",
+    "name": "Lirio de Piedra",
+    "story": "Descubre manantiales bajo raíces"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a20",
+    "power": 3,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Raíz",
+    "name": "Musgo de Cobre",
+    "story": "Purifica suelo contaminado por metales"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a21",
+    "power": 4,
+    "faction": 2,
+    "skill": "block",
+    "factionName": "Raíz",
+    "name": "Rama de Luna",
+    "story": "Teje refugios para aves migratorias"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a22",
+    "power": 5,
+    "faction": 2,
+    "skill": "charge",
+    "factionName": "Raíz",
+    "name": "Roble Menor",
+    "story": "Sostiene una biblioteca entre ramas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a23",
+    "power": 6,
+    "faction": 2,
+    "skill": null,
+    "factionName": "Raíz",
+    "name": "Semilla de Ámbar",
+    "story": "Guarda especies de bosques perdidos"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a24",
+    "power": 7,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Raíz",
+    "name": "Hiedra del Puente",
+    "story": "Une orillas con tallos resistentes"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a25",
+    "power": 8,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Raíz",
+    "name": "Tronco Cantor",
+    "story": "Recuerda historias mediante anillos"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a26",
+    "power": 9,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Raíz",
+    "name": "Raigón Profundo",
+    "story": "Ancla colinas durante terremotos"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a27",
+    "power": 1,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Vendaval",
+    "name": "Pluma de Alba",
+    "story": "Lleva cartas sobre las cumbres"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a28",
+    "power": 2,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Vendaval",
+    "name": "Silbo de Arena",
+    "story": "Lee huellas borradas por el viento"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a29",
+    "power": 3,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Vendaval",
+    "name": "Brisa de Seda",
+    "story": "Desvía humo de los poblados"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a30",
+    "power": 4,
+    "faction": 3,
+    "skill": "move",
+    "factionName": "Vendaval",
+    "name": "Vórtice Menor",
+    "story": "Eleva herramientas hasta torres altas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a31",
+    "power": 5,
+    "faction": 3,
+    "skill": "recruit",
+    "factionName": "Vendaval",
+    "name": "Cometa de Junco",
+    "story": "Mide corrientes antes de navegar"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a32",
+    "power": 6,
+    "faction": 3,
+    "skill": "exchange",
+    "factionName": "Vendaval",
+    "name": "Ala de Cierzo",
+    "story": "Escolta caravanas por desfiladeros"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a33",
+    "power": 7,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Vendaval",
+    "name": "Nube de Tiza",
+    "story": "Dibuja señales visibles desde lejos"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a34",
+    "power": 8,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Vendaval",
+    "name": "Soplo de Cumbre",
+    "story": "Ventila minas abandonadas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a35",
+    "power": 9,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Vendaval",
+    "name": "Vendaval Blanco",
+    "story": "Dispersa tormentas sobre los cultivos"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a36",
+    "power": 1,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Cristal",
+    "name": "Esquirla de Luz",
+    "story": "Revela tinta oculta en pergaminos"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a37",
+    "power": 2,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Cristal",
+    "name": "Cuarzo de Lluvia",
+    "story": "Almacena gotas en cavidades minerales"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a38",
+    "power": 3,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Cristal",
+    "name": "Ópalo de Vigilia",
+    "story": "Detecta vibraciones en túneles"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a39",
+    "power": 4,
+    "faction": 4,
+    "skill": "block",
+    "factionName": "Cristal",
+    "name": "Prisma de Seda",
+    "story": "Divide la luz para enviar señales"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a40",
+    "power": 5,
+    "faction": 4,
+    "skill": "charge",
+    "factionName": "Cristal",
+    "name": "Geoda Azul",
+    "story": "Protege instrumentos delicados"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a41",
+    "power": 6,
+    "faction": 4,
+    "skill": null,
+    "factionName": "Cristal",
+    "name": "Mica de Alba",
+    "story": "Refleja calor hacia invernaderos"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a42",
+    "power": 7,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Cristal",
+    "name": "Diamante de Sal",
+    "story": "Corta redes atrapadas en arrecifes"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a43",
+    "power": 8,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Cristal",
+    "name": "Aguja de Rubí",
+    "story": "Orienta viajeros en cuevas profundas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a44",
+    "power": 9,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Cristal",
+    "name": "Obsidiana Clara",
+    "story": "Conserva recuerdos en superficies pulidas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a45",
+    "power": 1,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Umbral",
+    "name": "Sombra de Junco",
+    "story": "Cruza puestos de vigilancia sin ruido"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a46",
+    "power": 2,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Umbral",
+    "name": "Eco de Medianoche",
+    "story": "Localiza voces bajo escombros"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a47",
+    "power": 3,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Umbral",
+    "name": "Velo de Ceniza",
+    "story": "Oculta huellas de animales heridos"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a48",
+    "power": 4,
+    "faction": 5,
+    "skill": "move",
+    "factionName": "Umbral",
+    "name": "Farol Negro",
+    "story": "Ilumina únicamente senderos seguros"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a49",
+    "power": 5,
+    "faction": 5,
+    "skill": "recruit",
+    "factionName": "Umbral",
+    "name": "Luna de Hollín",
+    "story": "Registra eclipses desde una torre"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a50",
+    "power": 6,
+    "faction": 5,
+    "skill": "exchange",
+    "factionName": "Umbral",
+    "name": "Umbría del Lago",
+    "story": "Protege criaturas nocturnas"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a51",
+    "power": 7,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Umbral",
+    "name": "Silencio de Seda",
+    "story": "Amortigua estruendos en hospitales"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a52",
+    "power": 8,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Umbral",
+    "name": "Noche de Nácar",
+    "story": "Guarda semillas sensibles a la luz"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a53",
+    "power": 9,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Umbral",
+    "name": "Custodio del Ocaso",
+    "story": "Vigila la frontera entre sueño y vigilia"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e0",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Puerta de Carbón",
+    "story": "Los carboneros sellaron la entrada al refugio cuando la montaña comenzó a rugir."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e1",
+    "mission": {
+      "min": 19
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Muro de Vapor",
+    "story": "Las tuberías del balneario estallaron y una cortina hirviente separó a los viajeros."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e2",
+    "mission": {
+      "min": 20
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Raíz",
+    "name": "Lago de Ceniza",
+    "story": "La ceniza de una erupción cubrió el agua donde bebían las aldeas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e3",
+    "mission": {
+      "faction": 3,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vendaval",
+    "name": "Jardín Invertido",
+    "story": "Las raíces crecieron hacia el cielo y arrancaron los senderos del huerto."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e4",
+    "mission": {
+      "min": 22
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Cristal",
+    "name": "Torre del Cierzo",
+    "story": "Las campanas de la torre atrapan ráfagas que derriban a sus visitantes."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e5",
+    "mission": {
+      "min": 23
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Umbral",
+    "name": "Prisma Opaco",
+    "story": "Un mineral ennegrecido absorbe las señales luminosas del observatorio."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e6",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Puente Hundido",
+    "story": "La crecida arrancó los pilares del único cruce hacia el mercado."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e7",
+    "mission": {
+      "min": 25
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Nido de Chispas",
+    "story": "Un enjambre de brasas ocupa los tejados de una escuela abandonada."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e8",
+    "mission": {
+      "min": 26
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Raíz",
+    "name": "Pozo de Sal",
+    "story": "La sal cristalizada obstruye el pozo que abastece a los peregrinos."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e9",
+    "mission": {
+      "faction": 3,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vendaval",
+    "name": "Raíz Asfixiante",
+    "story": "Una raíz invasora aprieta los conductos de aire de la mina."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e10",
+    "mission": {
+      "min": 28
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Cristal",
+    "name": "Viento de Agujas",
+    "story": "El viento arrastra fragmentos minerales por el camino de las cumbres."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e11",
+    "mission": {
+      "min": 29
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Umbral",
+    "name": "Caverna de Eco",
+    "story": "Cada grito en la caverna provoca desprendimientos en una galería distinta."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e12",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Río de Cristal",
+    "story": "El río se solidificó alrededor de las barcas de los pescadores."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e13",
+    "mission": {
+      "min": 31
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Foso de Hollín",
+    "story": "El hollín oculta los escalones de una antigua cisterna."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e14",
+    "mission": {
+      "min": 32
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Raíz",
+    "name": "Cúpula de Granizo",
+    "story": "Una bóveda de hielo encierra los cultivos de primavera."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e15",
+    "mission": {
+      "faction": 3,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vendaval",
+    "name": "Isla de Barro",
+    "story": "El suelo de la isla se disuelve bajo los almacenes de semillas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e16",
+    "mission": {
+      "min": 18
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Cristal",
+    "name": "Bosque de Humo",
+    "story": "Los árboles exhalan humo que desorienta a los guardabosques."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e17",
+    "mission": {
+      "min": 19
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Umbral",
+    "name": "Escalera de Hielo",
+    "story": "El deshielo amenaza con romper los peldaños hacia el monasterio."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e18",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Muralla de Arena",
+    "story": "Una duna endurecida bloquea las puertas de la ciudadela."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e19",
+    "mission": {
+      "min": 21
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Reloj de Lava",
+    "story": "El mecanismo volcánico abre sus compuertas antes de cada temblor."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e20",
+    "mission": {
+      "min": 22
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Raíz",
+    "name": "Cauce Seco",
+    "story": "Los canales vacíos revelan una presa oculta bajo el lecho."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e21",
+    "mission": {
+      "faction": 3,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vendaval",
+    "name": "Grieta de Luna",
+    "story": "La luz lunar atraviesa una fisura que separa dos aldeas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e22",
+    "mission": {
+      "min": 24
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Cristal",
+    "name": "Pantano de Vidrio",
+    "story": "Placas transparentes flotan sobre el lodo y esconden sus profundidades."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e23",
+    "mission": {
+      "min": 25
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Umbral",
+    "name": "Faro Apagado",
+    "story": "El farero perdió la llama que orientaba a las embarcaciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e24",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Valle sin Aire",
+    "story": "Una bolsa de aire inmóvil impide ventilar los talleres del valle."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e25",
+    "mission": {
+      "min": 27
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Santuario Partido",
+    "story": "Dos mitades del templo se alejan lentamente sobre placas de roca."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h0",
+    "skill": "power",
+    "factionName": "Brasa",
+    "name": "Arel",
+    "story": "Fundó un refugio dentro de un volcán dormido"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h1",
+    "skill": "faction",
+    "factionName": "Marea",
+    "name": "Neria",
+    "story": "Rescató una flota durante una marea negra"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h2",
+    "skill": "charge",
+    "factionName": "Raíz",
+    "name": "Tavren",
+    "story": "Plantó el primer bosque sobre una cantera"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h3",
+    "skill": "move",
+    "factionName": "Vendaval",
+    "name": "Silea",
+    "story": "Cartografió los vientos de las islas altas"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h4",
+    "skill": "block",
+    "factionName": "Cristal",
+    "name": "Odrin",
+    "story": "Talló un observatorio en una geoda"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h5",
+    "skill": "power",
+    "factionName": "Umbral",
+    "name": "Veyra",
+    "story": "Guarda los nombres de aldeas desaparecidas"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h6",
+    "skill": "faction",
+    "factionName": "Brasa",
+    "name": "Ilar",
+    "story": "Aprendió a encender hornos sin leña"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h7",
+    "skill": "charge",
+    "factionName": "Marea",
+    "name": "Miren",
+    "story": "Conduce caravanas por canales secretos"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h8",
+    "skill": "move",
+    "factionName": "Raíz",
+    "name": "Kael",
+    "story": "Recuperó semillas de un jardín petrificado"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h9",
+    "skill": "block",
+    "factionName": "Vendaval",
+    "name": "Zuria",
+    "story": "Escucha las tormentas antes de que nazcan"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b0",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Brasa",
+    "name": "Caldera eterna",
+    "story": "Una erupción amenaza los refugios de montaña"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b1",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Marea",
+    "name": "Abismo salino",
+    "story": "La sal invade los manantiales de la costa"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b2",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Raíz",
+    "name": "Raíz sin cielo",
+    "story": "Un árbol colosal levanta los caminos"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b3",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vendaval",
+    "name": "Huracán cautivo",
+    "story": "Una tormenta queda atrapada sobre una ciudad"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b4",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Cristal",
+    "name": "Prisma roto",
+    "story": "Un cristal dispersa señales falsas"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b5",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Umbral",
+    "name": "Noche mineral",
+    "story": "La oscuridad cubre las minas de luz"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b6",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Brasa",
+    "name": "Sol de ceniza",
+    "story": "Una nube ardiente oscurece los cultivos"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b7",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Marea",
+    "name": "Marea inversa",
+    "story": "El océano retrocede y arrastra los puentes"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b8",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Raíz",
+    "name": "Bosque errante",
+    "story": "Un bosque móvil bloquea las caravanas"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b9",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vendaval",
+    "name": "Trono del eclipse",
+    "story": "Un eclipse prolongado agota los santuarios"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a0",
+    "power": 1,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Órbita",
+    "name": "Kepler Menor",
+    "story": "Calcula rutas entre satélites averiados"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a1",
+    "power": 2,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Órbita",
+    "name": "Vela Iónica",
+    "story": "Remolca cápsulas sin combustible"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a2",
+    "power": 3,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Órbita",
+    "name": "Navegante Lagrange",
+    "story": "Estabiliza estaciones fuera de órbita"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a3",
+    "power": 4,
+    "faction": 0,
+    "skill": "block",
+    "factionName": "Órbita",
+    "name": "Módulo Cero",
+    "story": "Repara antenas en vacío"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a4",
+    "power": 5,
+    "faction": 0,
+    "skill": "charge",
+    "factionName": "Órbita",
+    "name": "Sonda Perihelio",
+    "story": "Mide radiación cerca de estrellas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a5",
+    "power": 6,
+    "faction": 0,
+    "skill": null,
+    "factionName": "Órbita",
+    "name": "Ancla Celeste",
+    "story": "Sujeta cargueros a muelles móviles"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a6",
+    "power": 7,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Órbita",
+    "name": "Delta Lunar",
+    "story": "Transporta muestras de cráteres"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a7",
+    "power": 8,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Órbita",
+    "name": "Órbita de Papel",
+    "story": "Archiva trayectorias en mapas plegables"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a8",
+    "power": 9,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Órbita",
+    "name": "Centinela Apogeo",
+    "story": "Vigila corredores de basura espacial"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a9",
+    "power": 1,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Neón",
+    "name": "Pixel Ámbar",
+    "story": "Recupera pantallas de refugios"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a10",
+    "power": 2,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Neón",
+    "name": "Luz de Circuito",
+    "story": "Traduce señales de máquinas antiguas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a11",
+    "power": 3,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Neón",
+    "name": "Neón Violeta",
+    "story": "Ilumina túneles sin red eléctrica"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a12",
+    "power": 4,
+    "faction": 1,
+    "skill": "move",
+    "factionName": "Neón",
+    "name": "Bit de Cobre",
+    "story": "Reconstruye memorias dañadas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a13",
+    "power": 5,
+    "faction": 1,
+    "skill": "recruit",
+    "factionName": "Neón",
+    "name": "Faro Láser",
+    "story": "Señala plataformas de aterrizaje"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a14",
+    "power": 6,
+    "faction": 1,
+    "skill": "exchange",
+    "factionName": "Neón",
+    "name": "Trama Cian",
+    "story": "Teje sensores en ropa protectora"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a15",
+    "power": 7,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Neón",
+    "name": "Volt de Seda",
+    "story": "Aísla cables de alta tensión"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a16",
+    "power": 8,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Neón",
+    "name": "Espectro Rosa",
+    "story": "Detecta mensajes en luz invisible"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a17",
+    "power": 9,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Neón",
+    "name": "Matriz Prisma",
+    "story": "Coordina semáforos de ciudades flotantes"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a18",
+    "power": 1,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Pulso",
+    "name": "Pulso Uno",
+    "story": "Reinicia equipos de emergencia"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a19",
+    "power": 2,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Pulso",
+    "name": "Latido de Titanio",
+    "story": "Monitoriza cápsulas médicas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a20",
+    "power": 3,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Pulso",
+    "name": "Onda Breve",
+    "story": "Envía avisos por canales saturados"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a21",
+    "power": 4,
+    "faction": 2,
+    "skill": "block",
+    "factionName": "Pulso",
+    "name": "Ritmo Cuántico",
+    "story": "Sincroniza relojes de expedición"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a22",
+    "power": 5,
+    "faction": 2,
+    "skill": "charge",
+    "factionName": "Pulso",
+    "name": "Resonador Azul",
+    "story": "Detecta grietas por ultrasonido"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a23",
+    "power": 6,
+    "faction": 2,
+    "skill": null,
+    "factionName": "Pulso",
+    "name": "Eco de Plasma",
+    "story": "Localiza balizas perdidas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a24",
+    "power": 7,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Pulso",
+    "name": "Frecuencia Alba",
+    "story": "Mantiene comunicaciones durante tormentas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a25",
+    "power": 8,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Pulso",
+    "name": "Cadencia de Níquel",
+    "story": "Regula motores de transporte"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a26",
+    "power": 9,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Pulso",
+    "name": "Corazón de Silicio",
+    "story": "Alimenta refugios con energía recuperada"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a27",
+    "power": 1,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Vector",
+    "name": "Vector Norte",
+    "story": "Traza rutas de evacuación"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a28",
+    "power": 2,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Vector",
+    "name": "Tangente Roja",
+    "story": "Desvía fragmentos de satélite"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a29",
+    "power": 3,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Vector",
+    "name": "Flecha de Fase",
+    "story": "Cruza corredores de gravedad variable"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a30",
+    "power": 4,
+    "faction": 3,
+    "skill": "move",
+    "factionName": "Vector",
+    "name": "Plano Oblicuo",
+    "story": "Diseña rampas para vehículos pesados"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a31",
+    "power": 5,
+    "faction": 3,
+    "skill": "recruit",
+    "factionName": "Vector",
+    "name": "Eje de Cristal",
+    "story": "Calibra giroscopios de rescate"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a32",
+    "power": 6,
+    "faction": 3,
+    "skill": "exchange",
+    "factionName": "Vector",
+    "name": "Deriva Cero",
+    "story": "Corrige trayectorias de cápsulas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a33",
+    "power": 7,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Vector",
+    "name": "Brújula Inercial",
+    "story": "Navega sin señales externas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a34",
+    "power": 8,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Vector",
+    "name": "Paralelo Nueve",
+    "story": "Une mapas de dimensiones vecinas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a35",
+    "power": 9,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Vector",
+    "name": "Resultante",
+    "story": "Coordina maniobras de varias naves"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a36",
+    "power": 1,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Nexo",
+    "name": "Puente de Datos",
+    "story": "Conecta archivos de mundos aislados"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a37",
+    "power": 2,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Nexo",
+    "name": "Llave Nexo",
+    "story": "Abre puertas con permisos recuperados"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a38",
+    "power": 3,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Nexo",
+    "name": "Nodo de Ámbar",
+    "story": "Almacena copias de mapas vitales"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a39",
+    "power": 4,
+    "faction": 4,
+    "skill": "block",
+    "factionName": "Nexo",
+    "name": "Enlace Gemelo",
+    "story": "Sincroniza dos refugios distantes"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a40",
+    "power": 5,
+    "faction": 4,
+    "skill": "charge",
+    "factionName": "Nexo",
+    "name": "Tránsito Verde",
+    "story": "Guía viajeros por portales estables"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a41",
+    "power": 6,
+    "faction": 4,
+    "skill": null,
+    "factionName": "Nexo",
+    "name": "Relé de Plata",
+    "story": "Retransmite mensajes de socorro"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a42",
+    "power": 7,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Nexo",
+    "name": "Malla de Cristal",
+    "story": "Distribuye energía entre estaciones"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a43",
+    "power": 8,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Nexo",
+    "name": "Puerto Espejo",
+    "story": "Recibe expediciones de universos vecinos"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a44",
+    "power": 9,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Nexo",
+    "name": "Arquitecta del Nexo",
+    "story": "Diseña conexiones sin colapsos"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a45",
+    "power": 1,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Vacío",
+    "name": "Vacío de Tinta",
+    "story": "Cartografía regiones sin estrellas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a46",
+    "power": 2,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Vacío",
+    "name": "Sombra de Fotón",
+    "story": "Protege sensores de destellos"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a47",
+    "power": 3,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Vacío",
+    "name": "Silencio Orbital",
+    "story": "Detecta emisiones casi imperceptibles"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a48",
+    "power": 4,
+    "faction": 5,
+    "skill": "move",
+    "factionName": "Vacío",
+    "name": "Cápsula Umbral",
+    "story": "Transporta instrumentos criogénicos"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a49",
+    "power": 5,
+    "faction": 5,
+    "skill": "recruit",
+    "factionName": "Vacío",
+    "name": "Horizonte Gris",
+    "story": "Mide límites de anomalías"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a50",
+    "power": 6,
+    "faction": 5,
+    "skill": "exchange",
+    "factionName": "Vacío",
+    "name": "Fase Oscura",
+    "story": "Aísla materiales inestables"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a51",
+    "power": 7,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Vacío",
+    "name": "Antena Abisal",
+    "story": "Escucha señales de regiones remotas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a52",
+    "power": 8,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Vacío",
+    "name": "Vigía del Límite",
+    "story": "Marca zonas de tránsito prohibido"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a53",
+    "power": 9,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Vacío",
+    "name": "Umbral de Retorno",
+    "story": "Guía naves de vuelta al espacio conocido"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e0",
+    "mission": {
+      "exact": 18
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Compuerta Fantasma",
+    "story": "Una puerta aparece en los planos pero desaparece cuando alguien se aproxima."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e1",
+    "mission": {
+      "min": 19
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Satélite Errante",
+    "story": "Un satélite sin piloto invade el corredor de las cápsulas médicas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e2",
+    "mission": {
+      "min": 20
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Pulso",
+    "name": "Red de Ruido",
+    "story": "Las comunicaciones de rescate quedan sepultadas bajo mensajes duplicados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e3",
+    "mission": {
+      "exact": 21
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vector",
+    "name": "Ascensor Inercial",
+    "story": "El ascensor cambia de gravedad entre pisos y retiene a sus pasajeros."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e4",
+    "mission": {
+      "min": 22
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Nexo",
+    "name": "Portal Ciego",
+    "story": "Un portal perdió las coordenadas del mundo al que debía conducir."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e5",
+    "mission": {
+      "min": 23
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Vacío",
+    "name": "Baliza Falsa",
+    "story": "Una baliza averiada atrae cargueros hacia un muelle inexistente."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e6",
+    "mission": {
+      "exact": 24
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Órbita de Escombros",
+    "story": "Fragmentos de una estación antigua cierran la ruta de abastecimiento."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e7",
+    "mission": {
+      "min": 25
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Cámara de Plasma",
+    "story": "El sistema de refrigeración dejó aislados a los técnicos del laboratorio."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e8",
+    "mission": {
+      "min": 26
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Pulso",
+    "name": "Túnel sin Señal",
+    "story": "Los repetidores del túnel se apagaron durante una evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e9",
+    "mission": {
+      "exact": 27
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vector",
+    "name": "Núcleo Desfasado",
+    "story": "El núcleo emite pulsos fuera de sincronía con los escudos de la colonia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e10",
+    "mission": {
+      "min": 28
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Nexo",
+    "name": "Radar Roto",
+    "story": "El radar confunde las naves de rescate con ecos de asteroides."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e11",
+    "mission": {
+      "min": 29
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Vacío",
+    "name": "Estación Invertida",
+    "story": "Una inversión gravitatoria dejó los suministros pegados al techo."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e12",
+    "mission": {
+      "exact": 30
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Puente de Fotones",
+    "story": "El puente luminoso pierde segmentos cuando aumenta el consumo eléctrico."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e13",
+    "mission": {
+      "min": 31
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Módulo Sellado",
+    "story": "Un módulo de cultivo quedó cerrado tras una actualización defectuosa."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e14",
+    "mission": {
+      "min": 32
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Pulso",
+    "name": "Campo de Deriva",
+    "story": "Las cápsulas de transporte se desvían hacia una región sin cartografiar."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e15",
+    "mission": {
+      "exact": 33
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vector",
+    "name": "Archivo Corrupto",
+    "story": "Los mapas de evacuación contienen coordenadas mezcladas de dos mundos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e16",
+    "mission": {
+      "min": 18
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Nexo",
+    "name": "Anillo de Chatarra",
+    "story": "Una corona de piezas abandonadas amenaza los paneles de la estación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e17",
+    "mission": {
+      "min": 19
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Vacío",
+    "name": "Reactor Dormido",
+    "story": "El reactor de emergencia no responde mientras se agotan las baterías."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e18",
+    "mission": {
+      "exact": 20
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Antena Espejo",
+    "story": "La antena devuelve cada mensaje a su propio emisor."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e19",
+    "mission": {
+      "min": 21
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Carguero Perdido",
+    "story": "Un carguero de alimentos quedó atrapado entre dos rutas dimensionales."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e20",
+    "mission": {
+      "min": 22
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Pulso",
+    "name": "Reloj Desviado",
+    "story": "Los relojes de la colonia discrepan sobre la apertura del refugio."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e21",
+    "mission": {
+      "exact": 23
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vector",
+    "name": "Pasarela Fractal",
+    "story": "La pasarela se bifurca en copias que conducen al mismo punto."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e22",
+    "mission": {
+      "min": 24
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Nexo",
+    "name": "Cúpula de Vacío",
+    "story": "Una cúpula pierde presión y separa a los equipos de mantenimiento."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e23",
+    "mission": {
+      "min": 25
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Vacío",
+    "name": "Relé Saturado",
+    "story": "El relé acumula señales de auxilio que nunca llegan a destino."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e24",
+    "mission": {
+      "exact": 26
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Frontera de Fase",
+    "story": "Una frontera dimensional alterna entre dos estados incompatibles."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e25",
+    "mission": {
+      "min": 27
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Puerto Colapsado",
+    "story": "Los muelles se plegaron durante el último salto de la estación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h0",
+    "skill": "power",
+    "factionName": "Órbita",
+    "name": "Axen",
+    "story": "Rescató una estación sin propulsores"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h1",
+    "skill": "faction",
+    "factionName": "Neón",
+    "name": "Zivra",
+    "story": "Descifró un idioma hecho de destellos"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h2",
+    "skill": "charge",
+    "factionName": "Pulso",
+    "name": "Torek",
+    "story": "Reparó un reactor con piezas recuperadas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h3",
+    "skill": "move",
+    "factionName": "Vector",
+    "name": "Nivex",
+    "story": "Trazó una ruta por gravedad variable"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h4",
+    "skill": "block",
+    "factionName": "Nexo",
+    "name": "Elara",
+    "story": "Fundó una red de refugios conectados"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h5",
+    "skill": "power",
+    "factionName": "Vacío",
+    "name": "Kiron",
+    "story": "Regresó de una región sin estrellas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h6",
+    "skill": "faction",
+    "factionName": "Órbita",
+    "name": "Vexa",
+    "story": "Diseñó velas para naves de rescate"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h7",
+    "skill": "charge",
+    "factionName": "Neón",
+    "name": "Darel",
+    "story": "Reconstruyó una ciudad de circuitos"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h8",
+    "skill": "move",
+    "factionName": "Pulso",
+    "name": "Orvix",
+    "story": "Sincronizó relojes de mundos distantes"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h9",
+    "skill": "block",
+    "factionName": "Vector",
+    "name": "Saren",
+    "story": "Abrió un corredor para expediciones perdidas"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b0",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Órbita",
+    "name": "Motor imposible",
+    "story": "Un propulsor altera la gravedad de la estación"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b1",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Neón",
+    "name": "Órbita cero",
+    "story": "Una órbita imposible arrastra satélites"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b2",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Pulso",
+    "name": "Núcleo fractal",
+    "story": "Un núcleo replica sus propios errores"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b3",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vector",
+    "name": "Vector ciego",
+    "story": "Un campo desvía todas las rutas de rescate"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b4",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Nexo",
+    "name": "Paradoja azul",
+    "story": "Dos versiones de una estación ocupan el mismo lugar"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b5",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vacío",
+    "name": "Nexo hostil",
+    "story": "Una red bloquea los portales de evacuación"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b6",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Órbita",
+    "name": "Vacío resonante",
+    "story": "Una anomalía absorbe las comunicaciones"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b7",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Neón",
+    "name": "Reloj inverso",
+    "story": "Un reloj desordena las ventanas de tránsito"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b8",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Pulso",
+    "name": "Coloso de fase",
+    "story": "Una máquina cambia de fase sin aviso"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b9",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vector",
+    "name": "Horizonte cerrado",
+    "story": "Una frontera dimensional impide regresar"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a0",
+    "power": 1,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Escama",
+    "name": "Escamín de Río",
+    "story": "Busca piedras lisas para su nido"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a1",
+    "power": 2,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Escama",
+    "name": "Lagarto de Ámbar",
+    "story": "Absorbe calor antes del amanecer"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a2",
+    "power": 3,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Escama",
+    "name": "Sierpe de Junco",
+    "story": "Cruza pantanos sin romper tallos"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a3",
+    "power": 4,
+    "faction": 0,
+    "skill": "block",
+    "factionName": "Escama",
+    "name": "Draco de Sal",
+    "story": "Localiza depósitos minerales"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a4",
+    "power": 5,
+    "faction": 0,
+    "skill": "charge",
+    "factionName": "Escama",
+    "name": "Gecko de Niebla",
+    "story": "Trepa paredes húmedas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a5",
+    "power": 6,
+    "faction": 0,
+    "skill": null,
+    "factionName": "Escama",
+    "name": "Iguana de Coral",
+    "story": "Limpia algas de las rocas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a6",
+    "power": 7,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Escama",
+    "name": "Varano de Cobre",
+    "story": "Abre senderos entre matorrales"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a7",
+    "power": 8,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Escama",
+    "name": "Serpiente de Ópalo",
+    "story": "Confunde depredadores con reflejos"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a8",
+    "power": 9,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Escama",
+    "name": "Dragón de Musgo",
+    "story": "Transporta semillas en sus escamas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a9",
+    "power": 1,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Pluma",
+    "name": "Gorrión de Cristal",
+    "story": "Anida en grietas transparentes"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a10",
+    "power": 2,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Pluma",
+    "name": "Alondra de Arena",
+    "story": "Canta antes de las tormentas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a11",
+    "power": 3,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Pluma",
+    "name": "Búho de Nácar",
+    "story": "Vigila madrigueras al anochecer"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a12",
+    "power": 4,
+    "faction": 1,
+    "skill": "move",
+    "factionName": "Pluma",
+    "name": "Halcón de Junco",
+    "story": "Recoge fibras para refugios"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a13",
+    "power": 5,
+    "faction": 1,
+    "skill": "recruit",
+    "factionName": "Pluma",
+    "name": "Grulla de Plata",
+    "story": "Cruza humedales con pasos silenciosos"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a14",
+    "power": 6,
+    "faction": 1,
+    "skill": "exchange",
+    "factionName": "Pluma",
+    "name": "Cuervo de Ámbar",
+    "story": "Esconde frutos para el invierno"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a15",
+    "power": 7,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Pluma",
+    "name": "Águila de Cobre",
+    "story": "Localiza rutas entre montañas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a16",
+    "power": 8,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Pluma",
+    "name": "Cóndor de Niebla",
+    "story": "Aprovecha corrientes sobre barrancos"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a17",
+    "power": 9,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Pluma",
+    "name": "Fénix de Pluma Azul",
+    "story": "Dispersa semillas tras incendios"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a18",
+    "power": 1,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Colmillo",
+    "name": "Lince de Helecho",
+    "story": "Sigue rastros entre hojas mojadas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a19",
+    "power": 2,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Colmillo",
+    "name": "Zorro de Sal",
+    "story": "Encuentra agua bajo dunas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a20",
+    "power": 3,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Colmillo",
+    "name": "Lobo de Junco",
+    "story": "Escolta crías por terrenos inundados"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a21",
+    "power": 4,
+    "faction": 2,
+    "skill": "block",
+    "factionName": "Colmillo",
+    "name": "Tigre de Ámbar",
+    "story": "Marca rutas seguras con arañazos"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a22",
+    "power": 5,
+    "faction": 2,
+    "skill": "charge",
+    "factionName": "Colmillo",
+    "name": "Pantera de Niebla",
+    "story": "Acecha plagas entre árboles"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a23",
+    "power": 6,
+    "faction": 2,
+    "skill": null,
+    "factionName": "Colmillo",
+    "name": "Oso de Coral",
+    "story": "Abre frutos de cáscara dura"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a24",
+    "power": 7,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Colmillo",
+    "name": "Hiena de Cobre",
+    "story": "Limpia restos de alimento"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a25",
+    "power": 8,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Colmillo",
+    "name": "León de Musgo",
+    "story": "Protege manadas durante sequías"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a26",
+    "power": 9,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Colmillo",
+    "name": "Diente de Luna",
+    "story": "Guía cazadores nocturnos por el bosque"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a27",
+    "power": 1,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Caparazón",
+    "name": "Tortuga de Junco",
+    "story": "Transporta plantas acuáticas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a28",
+    "power": 2,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Caparazón",
+    "name": "Escarabajo de Sal",
+    "story": "Recicla materia en suelos secos"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a29",
+    "power": 3,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Caparazón",
+    "name": "Armadillo de Ámbar",
+    "story": "Excava refugios para crías"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a30",
+    "power": 4,
+    "faction": 3,
+    "skill": "move",
+    "factionName": "Caparazón",
+    "name": "Cangrejo de Niebla",
+    "story": "Limpia canales entre manglares"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a31",
+    "power": 5,
+    "faction": 3,
+    "skill": "recruit",
+    "factionName": "Caparazón",
+    "name": "Caracol de Cobre",
+    "story": "Deja rastros que orientan a otros"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a32",
+    "power": 6,
+    "faction": 3,
+    "skill": "exchange",
+    "factionName": "Caparazón",
+    "name": "Erizo de Coral",
+    "story": "Defiende semillas de insectos invasores"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a33",
+    "power": 7,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Caparazón",
+    "name": "Coraza de Musgo",
+    "story": "Camufla su refugio entre piedras"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a34",
+    "power": 8,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Caparazón",
+    "name": "Centollo de Plata",
+    "story": "Despeja entradas de cuevas marinas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a35",
+    "power": 9,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Caparazón",
+    "name": "Coloso de Caparazón",
+    "story": "Sostiene pequeños ecosistemas en su lomo"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a36",
+    "power": 1,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Aleta",
+    "name": "Alevín de Cristal",
+    "story": "Detecta cambios de temperatura"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a37",
+    "power": 2,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Aleta",
+    "name": "Raya de Junco",
+    "story": "Remueve sedimentos sin dañar plantas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a38",
+    "power": 3,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Aleta",
+    "name": "Delfín de Ámbar",
+    "story": "Guía grupos por aguas turbias"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a39",
+    "power": 4,
+    "faction": 4,
+    "skill": "block",
+    "factionName": "Aleta",
+    "name": "Pez de Niebla",
+    "story": "Se oculta en corrientes frías"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a40",
+    "power": 5,
+    "faction": 4,
+    "skill": "charge",
+    "factionName": "Aleta",
+    "name": "Tiburón de Cobre",
+    "story": "Recorre límites de arrecifes"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a41",
+    "power": 6,
+    "faction": 4,
+    "skill": null,
+    "factionName": "Aleta",
+    "name": "Manta de Coral",
+    "story": "Transporta organismos diminutos"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a42",
+    "power": 7,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Aleta",
+    "name": "Foca de Sal",
+    "story": "Busca bancos de peces bajo hielo"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a43",
+    "power": 8,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Aleta",
+    "name": "Orca de Plata",
+    "story": "Coordina desplazamientos de su grupo"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a44",
+    "power": 9,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Aleta",
+    "name": "Ballena de Musgo",
+    "story": "Distribuye nutrientes entre costas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a45",
+    "power": 1,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Espora",
+    "name": "Esporín de Junco",
+    "story": "Coloniza madera caída"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a46",
+    "power": 2,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Espora",
+    "name": "Hongo de Ámbar",
+    "story": "Conserva humedad bajo cortezas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a47",
+    "power": 3,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Espora",
+    "name": "Seta de Niebla",
+    "story": "Brilla en senderos nocturnos"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a48",
+    "power": 4,
+    "faction": 5,
+    "skill": "move",
+    "factionName": "Espora",
+    "name": "Micelio de Cobre",
+    "story": "Conecta raíces de plantas vecinas"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a49",
+    "power": 5,
+    "faction": 5,
+    "skill": "recruit",
+    "factionName": "Espora",
+    "name": "Trufa de Sal",
+    "story": "Crece bajo suelos minerales"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a50",
+    "power": 6,
+    "faction": 5,
+    "skill": "exchange",
+    "factionName": "Espora",
+    "name": "Liquen de Coral",
+    "story": "Protege piedras de la erosión"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a51",
+    "power": 7,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Espora",
+    "name": "Brote de Plata",
+    "story": "Libera esporas tras la lluvia"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a52",
+    "power": 8,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Espora",
+    "name": "Sombrero de Musgo",
+    "story": "Refugia insectos diminutos"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a53",
+    "power": 9,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Espora",
+    "name": "Gigante Micelio",
+    "story": "Recupera suelos de bosques agotados"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e0",
+    "mission": {
+      "adjacent": true,
+      "min": 18
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Nido Abandonado",
+    "story": "Las crías de un ave migratoria esperan en un nido que perdió su árbol."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e1",
+    "mission": {
+      "min": 19
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Rastro de Ceniza",
+    "story": "Una manada dejó huellas entre las cenizas de su antiguo pastizal."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e2",
+    "mission": {
+      "min": 20
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Colmillo",
+    "name": "Pantano Cerrado",
+    "story": "Los juncos crecieron hasta cerrar el acceso a las aguas tranquilas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e3",
+    "mission": {
+      "adjacent": true,
+      "min": 21
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Caparazón",
+    "name": "Manada Dispersa",
+    "story": "Una tormenta separó a los miembros de una manada durante la migración."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e4",
+    "mission": {
+      "min": 22
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Aleta",
+    "name": "Arrecife Enfermo",
+    "story": "Los peces limpiadores desaparecieron y el arrecife perdió sus colores."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e5",
+    "mission": {
+      "min": 23
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Espora",
+    "name": "Bosque sin Frutos",
+    "story": "Los árboles dejaron de fructificar antes de la llegada de los recolectores."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e6",
+    "mission": {
+      "adjacent": true,
+      "min": 24
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Madriguera Hundida",
+    "story": "La lluvia inundó las galerías donde dormían pequeños mamíferos."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e7",
+    "mission": {
+      "min": 25
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Enjambre Errante",
+    "story": "Un enjambre busca un hogar y ocupa el paso de los animales terrestres."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e8",
+    "mission": {
+      "min": 26
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Colmillo",
+    "name": "Charca Salobre",
+    "story": "La sal del subsuelo volvió amarga la única charca de la llanura."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e9",
+    "mission": {
+      "adjacent": true,
+      "min": 27
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Caparazón",
+    "name": "Cueva de Garras",
+    "story": "Un depredador herido ocupa la cueva donde se refugian otras criaturas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e10",
+    "mission": {
+      "min": 28
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Aleta",
+    "name": "Paso de Espinas",
+    "story": "Las zarzas cerraron el corredor utilizado por las crías de montaña."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e11",
+    "mission": {
+      "min": 29
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Espora",
+    "name": "Colmena Vacía",
+    "story": "Las abejas abandonaron una colmena tras perder las flores cercanas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e12",
+    "mission": {
+      "adjacent": true,
+      "min": 30
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Laguna Turbia",
+    "story": "El sedimento de una crecida impide a los peces encontrar alimento."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e13",
+    "mission": {
+      "min": 31
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Pradera Agotada",
+    "story": "Los herbívoros consumieron el último brote antes de las lluvias."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e14",
+    "mission": {
+      "min": 32
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Colmillo",
+    "name": "Risco de Plumas",
+    "story": "Un desprendimiento dejó plumas y huevos aislados en una cornisa."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e15",
+    "mission": {
+      "adjacent": true,
+      "min": 33
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Caparazón",
+    "name": "Raíces Secas",
+    "story": "La sequía debilitó los árboles que sostenían los refugios del bosque."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e16",
+    "mission": {
+      "min": 18
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Aleta",
+    "name": "Duna Migrante",
+    "story": "Una duna móvil cubre las entradas de las madrigueras nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e17",
+    "mission": {
+      "min": 19
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Espora",
+    "name": "Río de Escamas",
+    "story": "Los reptiles se concentran en un vado demasiado estrecho para migrar."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e18",
+    "mission": {
+      "adjacent": true,
+      "min": 20
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Coral Quebrado",
+    "story": "Una corriente violenta rompió el refugio de los peces juveniles."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e19",
+    "mission": {
+      "min": 21
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Hielo Delgado",
+    "story": "El hielo comienza a ceder bajo la ruta de las criaturas polares."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e20",
+    "mission": {
+      "min": 22
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Colmillo",
+    "name": "Valle de Rugidos",
+    "story": "Los rugidos de dos manadas rivales ahuyentan a los animales pequeños."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e21",
+    "mission": {
+      "adjacent": true,
+      "min": 23
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Caparazón",
+    "name": "Tronco Hueco",
+    "story": "Un tronco caído encierra una colonia de insectos bajo su corteza."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e22",
+    "mission": {
+      "min": 24
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Aleta",
+    "name": "Marea de Esporas",
+    "story": "Las esporas cubren los senderos que conectan los claros del bosque."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e23",
+    "mission": {
+      "min": 25
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Espora",
+    "name": "Piedra de Nidos",
+    "story": "Una roca desprendida bloquea los nidos de las aves terrestres."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e24",
+    "mission": {
+      "adjacent": true,
+      "min": 26
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Desfiladero de Huellas",
+    "story": "Las huellas de varias especies se confunden en un paso estrecho."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e25",
+    "mission": {
+      "min": 27
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Reserva Cercada",
+    "story": "Una cerca abandonada divide la reserva y separa a las familias."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h0",
+    "skill": "power",
+    "factionName": "Escama",
+    "name": "Brumak",
+    "story": "Criado entre dragones de río"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h1",
+    "skill": "faction",
+    "factionName": "Pluma",
+    "name": "Tirva",
+    "story": "Protege aves que perdieron sus rutas"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h2",
+    "skill": "charge",
+    "factionName": "Colmillo",
+    "name": "Gorun",
+    "story": "Reunió manadas separadas por incendios"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h3",
+    "skill": "move",
+    "factionName": "Caparazón",
+    "name": "Feralis",
+    "story": "Construye refugios para criaturas pequeñas"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h4",
+    "skill": "block",
+    "factionName": "Aleta",
+    "name": "Nokta",
+    "story": "Guía ballenas por aguas desconocidas"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h5",
+    "skill": "power",
+    "factionName": "Espora",
+    "name": "Velun",
+    "story": "Recupera bosques mediante hongos"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h6",
+    "skill": "faction",
+    "factionName": "Escama",
+    "name": "Raska",
+    "story": "Enseña a reptiles a evitar zonas secas"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h7",
+    "skill": "charge",
+    "factionName": "Pluma",
+    "name": "Morga",
+    "story": "Custodia nidos durante las tormentas"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h8",
+    "skill": "move",
+    "factionName": "Colmillo",
+    "name": "Silvak",
+    "story": "Acompaña crías en su primera migración"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h9",
+    "skill": "block",
+    "factionName": "Caparazón",
+    "name": "Druva",
+    "story": "Restaura arrecifes junto a criaturas marinas"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b0",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Escama",
+    "name": "Mandíbula lunar",
+    "story": "Una criatura nocturna dispersa las manadas"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b1",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Pluma",
+    "name": "Ala de tormenta",
+    "story": "Un ave gigantesca agita los refugios de altura"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b2",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Colmillo",
+    "name": "Colmillo de obsidiana",
+    "story": "Un depredador ocupa los pasos del bosque"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b3",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Caparazón",
+    "name": "Coraza errante",
+    "story": "Una tortuga colosal desvía el cauce"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b4",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Aleta",
+    "name": "Aleta abisal",
+    "story": "Una bestia marina altera las corrientes"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b5",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Espora",
+    "name": "Espora gigante",
+    "story": "Un hongo invasor cubre los claros"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b6",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Escama",
+    "name": "Garra de niebla",
+    "story": "Una criatura camuflada bloquea senderos"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b7",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Pluma",
+    "name": "Cuerno solar",
+    "story": "Un herbívoro gigantesco arrasa los pastos"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b8",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Colmillo",
+    "name": "Bestia de coral",
+    "story": "Un organismo coralino cierra canales"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b9",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Caparazón",
+    "name": "Reina del musgo",
+    "story": "Una colonia de musgo invade los nidos"
+  }
+]

@@ -1,0 +1,2918 @@
+[
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a0",
+    "power": 1,
+    "faction": 0,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a1",
+    "power": 2,
+    "faction": 0,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a2",
+    "power": 3,
+    "faction": 0,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a3",
+    "power": 4,
+    "faction": 0,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a4",
+    "power": 5,
+    "faction": 0,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a5",
+    "power": 6,
+    "faction": 0,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a6",
+    "power": 7,
+    "faction": 0,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a7",
+    "power": 8,
+    "faction": 0,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a8",
+    "power": 9,
+    "faction": 0,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a9",
+    "power": 1,
+    "faction": 1,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a10",
+    "power": 2,
+    "faction": 1,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a11",
+    "power": 3,
+    "faction": 1,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a12",
+    "power": 4,
+    "faction": 1,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a13",
+    "power": 5,
+    "faction": 1,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a14",
+    "power": 6,
+    "faction": 1,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a15",
+    "power": 7,
+    "faction": 1,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a16",
+    "power": 8,
+    "faction": 1,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a17",
+    "power": 9,
+    "faction": 1,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a18",
+    "power": 1,
+    "faction": 2,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a19",
+    "power": 2,
+    "faction": 2,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a20",
+    "power": 3,
+    "faction": 2,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a21",
+    "power": 4,
+    "faction": 2,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a22",
+    "power": 5,
+    "faction": 2,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a23",
+    "power": 6,
+    "faction": 2,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a24",
+    "power": 7,
+    "faction": 2,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a25",
+    "power": 8,
+    "faction": 2,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a26",
+    "power": 9,
+    "faction": 2,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a27",
+    "power": 1,
+    "faction": 3,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a28",
+    "power": 2,
+    "faction": 3,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a29",
+    "power": 3,
+    "faction": 3,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a30",
+    "power": 4,
+    "faction": 3,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a31",
+    "power": 5,
+    "faction": 3,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a32",
+    "power": 6,
+    "faction": 3,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a33",
+    "power": 7,
+    "faction": 3,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a34",
+    "power": 8,
+    "faction": 3,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a35",
+    "power": 9,
+    "faction": 3,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a36",
+    "power": 1,
+    "faction": 4,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a37",
+    "power": 2,
+    "faction": 4,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a38",
+    "power": 3,
+    "faction": 4,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a39",
+    "power": 4,
+    "faction": 4,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a40",
+    "power": 5,
+    "faction": 4,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a41",
+    "power": 6,
+    "faction": 4,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a42",
+    "power": 7,
+    "faction": 4,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a43",
+    "power": 8,
+    "faction": 4,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a44",
+    "power": 9,
+    "faction": 4,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a45",
+    "power": 1,
+    "faction": 5,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a46",
+    "power": 2,
+    "faction": 5,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a47",
+    "power": 3,
+    "faction": 5,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a48",
+    "power": 4,
+    "faction": 5,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a49",
+    "power": 5,
+    "faction": 5,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a50",
+    "power": 6,
+    "faction": 5,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a51",
+    "power": 7,
+    "faction": 5,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a52",
+    "power": 8,
+    "faction": 5,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a53",
+    "power": 9,
+    "faction": 5,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e0",
+    "mission": {
+      "min": 18
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e1",
+    "mission": {
+      "min": 19
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e2",
+    "mission": {
+      "min": 20
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e3",
+    "mission": {
+      "min": 21
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e4",
+    "mission": {
+      "min": 22
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e5",
+    "mission": {
+      "min": 23
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e6",
+    "mission": {
+      "min": 24
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e7",
+    "mission": {
+      "min": 25
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e8",
+    "mission": {
+      "min": 26
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e9",
+    "mission": {
+      "min": 27
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e10",
+    "mission": {
+      "min": 28
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e11",
+    "mission": {
+      "min": 29
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e12",
+    "mission": {
+      "min": 30
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e13",
+    "mission": {
+      "min": 31
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e14",
+    "mission": {
+      "min": 32
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e15",
+    "mission": {
+      "min": 33
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e16",
+    "mission": {
+      "min": 18
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e17",
+    "mission": {
+      "min": 19
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e18",
+    "mission": {
+      "min": 20
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e19",
+    "mission": {
+      "min": 21
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e20",
+    "mission": {
+      "min": 22
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e21",
+    "mission": {
+      "min": 23
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e22",
+    "mission": {
+      "min": 24
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e23",
+    "mission": {
+      "min": 25
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e24",
+    "mission": {
+      "min": 26
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e25",
+    "mission": {
+      "min": 27
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h0",
+    "skill": "power",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h1",
+    "skill": "faction",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h2",
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h3",
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h4",
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h5",
+    "skill": "power",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h6",
+    "skill": "faction",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h7",
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h8",
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h9",
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b0",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b1",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b2",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b3",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b4",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b5",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b6",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b7",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b8",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b9",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a0",
+    "power": 1,
+    "faction": 0,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a1",
+    "power": 2,
+    "faction": 0,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a2",
+    "power": 3,
+    "faction": 0,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a3",
+    "power": 4,
+    "faction": 0,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a4",
+    "power": 5,
+    "faction": 0,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a5",
+    "power": 6,
+    "faction": 0,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a6",
+    "power": 7,
+    "faction": 0,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a7",
+    "power": 8,
+    "faction": 0,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a8",
+    "power": 9,
+    "faction": 0,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a9",
+    "power": 1,
+    "faction": 1,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a10",
+    "power": 2,
+    "faction": 1,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a11",
+    "power": 3,
+    "faction": 1,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a12",
+    "power": 4,
+    "faction": 1,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a13",
+    "power": 5,
+    "faction": 1,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a14",
+    "power": 6,
+    "faction": 1,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a15",
+    "power": 7,
+    "faction": 1,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a16",
+    "power": 8,
+    "faction": 1,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a17",
+    "power": 9,
+    "faction": 1,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a18",
+    "power": 1,
+    "faction": 2,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a19",
+    "power": 2,
+    "faction": 2,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a20",
+    "power": 3,
+    "faction": 2,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a21",
+    "power": 4,
+    "faction": 2,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a22",
+    "power": 5,
+    "faction": 2,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a23",
+    "power": 6,
+    "faction": 2,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a24",
+    "power": 7,
+    "faction": 2,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a25",
+    "power": 8,
+    "faction": 2,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a26",
+    "power": 9,
+    "faction": 2,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a27",
+    "power": 1,
+    "faction": 3,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a28",
+    "power": 2,
+    "faction": 3,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a29",
+    "power": 3,
+    "faction": 3,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a30",
+    "power": 4,
+    "faction": 3,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a31",
+    "power": 5,
+    "faction": 3,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a32",
+    "power": 6,
+    "faction": 3,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a33",
+    "power": 7,
+    "faction": 3,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a34",
+    "power": 8,
+    "faction": 3,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a35",
+    "power": 9,
+    "faction": 3,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a36",
+    "power": 1,
+    "faction": 4,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a37",
+    "power": 2,
+    "faction": 4,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a38",
+    "power": 3,
+    "faction": 4,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a39",
+    "power": 4,
+    "faction": 4,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a40",
+    "power": 5,
+    "faction": 4,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a41",
+    "power": 6,
+    "faction": 4,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a42",
+    "power": 7,
+    "faction": 4,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a43",
+    "power": 8,
+    "faction": 4,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a44",
+    "power": 9,
+    "faction": 4,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a45",
+    "power": 1,
+    "faction": 5,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a46",
+    "power": 2,
+    "faction": 5,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a47",
+    "power": 3,
+    "faction": 5,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a48",
+    "power": 4,
+    "faction": 5,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a49",
+    "power": 5,
+    "faction": 5,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a50",
+    "power": 6,
+    "faction": 5,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a51",
+    "power": 7,
+    "faction": 5,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a52",
+    "power": 8,
+    "faction": 5,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a53",
+    "power": 9,
+    "faction": 5,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e0",
+    "mission": {
+      "min": 18
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e1",
+    "mission": {
+      "min": 19
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e2",
+    "mission": {
+      "min": 20
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e3",
+    "mission": {
+      "min": 21
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e4",
+    "mission": {
+      "min": 22
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e5",
+    "mission": {
+      "min": 23
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e6",
+    "mission": {
+      "min": 24
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e7",
+    "mission": {
+      "min": 25
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e8",
+    "mission": {
+      "min": 26
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e9",
+    "mission": {
+      "min": 27
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e10",
+    "mission": {
+      "min": 28
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e11",
+    "mission": {
+      "min": 29
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e12",
+    "mission": {
+      "min": 30
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e13",
+    "mission": {
+      "min": 31
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e14",
+    "mission": {
+      "min": 32
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e15",
+    "mission": {
+      "min": 33
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e16",
+    "mission": {
+      "min": 18
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e17",
+    "mission": {
+      "min": 19
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e18",
+    "mission": {
+      "min": 20
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e19",
+    "mission": {
+      "min": 21
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e20",
+    "mission": {
+      "min": 22
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e21",
+    "mission": {
+      "min": 23
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e22",
+    "mission": {
+      "min": 24
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e23",
+    "mission": {
+      "min": 25
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e24",
+    "mission": {
+      "min": 26
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e25",
+    "mission": {
+      "min": 27
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h0",
+    "skill": "power",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h1",
+    "skill": "faction",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h2",
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h3",
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h4",
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h5",
+    "skill": "power",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h6",
+    "skill": "faction",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h7",
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h8",
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h9",
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b0",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b1",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b2",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b3",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b4",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b5",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b6",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b7",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b8",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b9",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a0",
+    "power": 1,
+    "faction": 0,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a1",
+    "power": 2,
+    "faction": 0,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a2",
+    "power": 3,
+    "faction": 0,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a3",
+    "power": 4,
+    "faction": 0,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a4",
+    "power": 5,
+    "faction": 0,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a5",
+    "power": 6,
+    "faction": 0,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a6",
+    "power": 7,
+    "faction": 0,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a7",
+    "power": 8,
+    "faction": 0,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a8",
+    "power": 9,
+    "faction": 0,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a9",
+    "power": 1,
+    "faction": 1,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a10",
+    "power": 2,
+    "faction": 1,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a11",
+    "power": 3,
+    "faction": 1,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a12",
+    "power": 4,
+    "faction": 1,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a13",
+    "power": 5,
+    "faction": 1,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a14",
+    "power": 6,
+    "faction": 1,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a15",
+    "power": 7,
+    "faction": 1,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a16",
+    "power": 8,
+    "faction": 1,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a17",
+    "power": 9,
+    "faction": 1,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a18",
+    "power": 1,
+    "faction": 2,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a19",
+    "power": 2,
+    "faction": 2,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a20",
+    "power": 3,
+    "faction": 2,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a21",
+    "power": 4,
+    "faction": 2,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a22",
+    "power": 5,
+    "faction": 2,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a23",
+    "power": 6,
+    "faction": 2,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a24",
+    "power": 7,
+    "faction": 2,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a25",
+    "power": 8,
+    "faction": 2,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a26",
+    "power": 9,
+    "faction": 2,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a27",
+    "power": 1,
+    "faction": 3,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a28",
+    "power": 2,
+    "faction": 3,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a29",
+    "power": 3,
+    "faction": 3,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a30",
+    "power": 4,
+    "faction": 3,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a31",
+    "power": 5,
+    "faction": 3,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a32",
+    "power": 6,
+    "faction": 3,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a33",
+    "power": 7,
+    "faction": 3,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a34",
+    "power": 8,
+    "faction": 3,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a35",
+    "power": 9,
+    "faction": 3,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a36",
+    "power": 1,
+    "faction": 4,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a37",
+    "power": 2,
+    "faction": 4,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a38",
+    "power": 3,
+    "faction": 4,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a39",
+    "power": 4,
+    "faction": 4,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a40",
+    "power": 5,
+    "faction": 4,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a41",
+    "power": 6,
+    "faction": 4,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a42",
+    "power": 7,
+    "faction": 4,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a43",
+    "power": 8,
+    "faction": 4,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a44",
+    "power": 9,
+    "faction": 4,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a45",
+    "power": 1,
+    "faction": 5,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a46",
+    "power": 2,
+    "faction": 5,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a47",
+    "power": 3,
+    "faction": 5,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a48",
+    "power": 4,
+    "faction": 5,
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a49",
+    "power": 5,
+    "faction": 5,
+    "skill": "recruit",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a50",
+    "power": 6,
+    "faction": 5,
+    "skill": "exchange",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a51",
+    "power": 7,
+    "faction": 5,
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a52",
+    "power": 8,
+    "faction": 5,
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a53",
+    "power": 9,
+    "faction": 5,
+    "skill": null,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e0",
+    "mission": {
+      "min": 18
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e1",
+    "mission": {
+      "min": 19
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e2",
+    "mission": {
+      "min": 20
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e3",
+    "mission": {
+      "min": 21
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e4",
+    "mission": {
+      "min": 22
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e5",
+    "mission": {
+      "min": 23
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e6",
+    "mission": {
+      "min": 24
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e7",
+    "mission": {
+      "min": 25
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e8",
+    "mission": {
+      "min": 26
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e9",
+    "mission": {
+      "min": 27
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e10",
+    "mission": {
+      "min": 28
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e11",
+    "mission": {
+      "min": 29
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e12",
+    "mission": {
+      "min": 30
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e13",
+    "mission": {
+      "min": 31
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e14",
+    "mission": {
+      "min": 32
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e15",
+    "mission": {
+      "min": 33
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e16",
+    "mission": {
+      "min": 18
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e17",
+    "mission": {
+      "min": 19
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e18",
+    "mission": {
+      "min": 20
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e19",
+    "mission": {
+      "min": 21
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e20",
+    "mission": {
+      "min": 22
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e21",
+    "mission": {
+      "min": 23
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e22",
+    "mission": {
+      "min": 24
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e23",
+    "mission": {
+      "min": 25
+    },
+    "threat": 3,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e24",
+    "mission": {
+      "min": 26
+    },
+    "threat": 1,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e25",
+    "mission": {
+      "min": 27
+    },
+    "threat": 2,
+    "reward": 1000000,
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h0",
+    "skill": "power",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h1",
+    "skill": "faction",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h2",
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h3",
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h4",
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h5",
+    "skill": "power",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h6",
+    "skill": "faction",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h7",
+    "skill": "charge",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h8",
+    "skill": "move",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h9",
+    "skill": "block",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b0",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b1",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b2",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b3",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b4",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b5",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b6",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b7",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b8",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "structural": "pass"
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b9",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "structural": "pass"
+  }
+]

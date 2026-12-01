@@ -1,0 +1,5 @@
+import {integrity} from './audit.mjs';
+import {universes,rank} from './engine.mjs';
+export function decode(raw){const x=JSON.parse(raw);if(x?.schema!==1||!universes.includes(x.s?.u)||!Array.isArray(x.history)||!Number.isInteger(x.bots)||x.bots<0||x.bots>=x.s.players.length||![0,1,2].includes(x.level))throw Error('Copia incompatible');if(!x.history.every(h=>h&&universes.includes(h.u)&&['won','lost','exhausted'].includes(h.status)&&Number.isFinite(h.reward)&&h.reward>=0))throw Error('Historial inválido');if(x.discovered!==undefined&&(!Array.isArray(x.discovered)||!x.discovered.every(id=>typeof id==='string')))throw Error('Colección inválida');integrity(x.s);if(!['playing','won','lost','exhausted'].includes(x.s.status)||!Number.isInteger(x.s.turn)||!x.s.players[x.s.turn])throw Error('Estado inválido');return x;}
+export function record(history,s,date=new Date().toISOString(),level=1){return s.status==='playing'?history:[...history,{...rank(s),u:s.u,date,players:s.players.length,bosses:s.bossCount,level}];}
+export function isBot(s,bots){return s.status==='playing'&&bots>0&&s.turn>=s.players.length-bots;}

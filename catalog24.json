@@ -1,0 +1,3536 @@
+[
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a0",
+    "power": 1,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Brasa",
+    "name": "Guardián de Brasa",
+    "story": "En los santuarios elementales, guardián de brasa protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a1",
+    "power": 2,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Brasa",
+    "name": "Tejedora de Brasa",
+    "story": "En los santuarios elementales, tejedora de brasa descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a2",
+    "power": 3,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Brasa",
+    "name": "Vigía de Brasa",
+    "story": "En los santuarios elementales, vigía de brasa rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a3",
+    "power": 4,
+    "faction": 0,
+    "skill": "block",
+    "factionName": "Brasa",
+    "name": "Forjador de Brasa",
+    "story": "En los santuarios elementales, forjador de brasa repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a4",
+    "power": 5,
+    "faction": 0,
+    "skill": "charge",
+    "factionName": "Brasa",
+    "name": "Exploradora de Brasa",
+    "story": "En los santuarios elementales, exploradora de brasa busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a5",
+    "power": 6,
+    "faction": 0,
+    "skill": null,
+    "factionName": "Brasa",
+    "name": "Custodio de Brasa",
+    "story": "En los santuarios elementales, custodio de brasa vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a6",
+    "power": 7,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Brasa",
+    "name": "Oráculo de Brasa",
+    "story": "En los santuarios elementales, oráculo de brasa guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a7",
+    "power": 8,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Brasa",
+    "name": "Centinela de Brasa",
+    "story": "En los santuarios elementales, centinela de brasa mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a8",
+    "power": 9,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Brasa",
+    "name": "Maestra de Brasa",
+    "story": "En los santuarios elementales, maestra de brasa enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a9",
+    "power": 1,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Marea",
+    "name": "Guardián de Marea",
+    "story": "En los santuarios elementales, guardián de marea protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a10",
+    "power": 2,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Marea",
+    "name": "Tejedora de Marea",
+    "story": "En los santuarios elementales, tejedora de marea descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a11",
+    "power": 3,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Marea",
+    "name": "Vigía de Marea",
+    "story": "En los santuarios elementales, vigía de marea rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a12",
+    "power": 4,
+    "faction": 1,
+    "skill": "move",
+    "factionName": "Marea",
+    "name": "Forjador de Marea",
+    "story": "En los santuarios elementales, forjador de marea repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a13",
+    "power": 5,
+    "faction": 1,
+    "skill": "recruit",
+    "factionName": "Marea",
+    "name": "Exploradora de Marea",
+    "story": "En los santuarios elementales, exploradora de marea busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a14",
+    "power": 6,
+    "faction": 1,
+    "skill": "exchange",
+    "factionName": "Marea",
+    "name": "Custodio de Marea",
+    "story": "En los santuarios elementales, custodio de marea vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a15",
+    "power": 7,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Marea",
+    "name": "Oráculo de Marea",
+    "story": "En los santuarios elementales, oráculo de marea guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a16",
+    "power": 8,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Marea",
+    "name": "Centinela de Marea",
+    "story": "En los santuarios elementales, centinela de marea mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a17",
+    "power": 9,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Marea",
+    "name": "Maestra de Marea",
+    "story": "En los santuarios elementales, maestra de marea enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a18",
+    "power": 1,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Raíz",
+    "name": "Guardián de Raíz",
+    "story": "En los santuarios elementales, guardián de raíz protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a19",
+    "power": 2,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Raíz",
+    "name": "Tejedora de Raíz",
+    "story": "En los santuarios elementales, tejedora de raíz descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a20",
+    "power": 3,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Raíz",
+    "name": "Vigía de Raíz",
+    "story": "En los santuarios elementales, vigía de raíz rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a21",
+    "power": 4,
+    "faction": 2,
+    "skill": "block",
+    "factionName": "Raíz",
+    "name": "Forjador de Raíz",
+    "story": "En los santuarios elementales, forjador de raíz repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a22",
+    "power": 5,
+    "faction": 2,
+    "skill": "charge",
+    "factionName": "Raíz",
+    "name": "Exploradora de Raíz",
+    "story": "En los santuarios elementales, exploradora de raíz busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a23",
+    "power": 6,
+    "faction": 2,
+    "skill": null,
+    "factionName": "Raíz",
+    "name": "Custodio de Raíz",
+    "story": "En los santuarios elementales, custodio de raíz vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a24",
+    "power": 7,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Raíz",
+    "name": "Oráculo de Raíz",
+    "story": "En los santuarios elementales, oráculo de raíz guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a25",
+    "power": 8,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Raíz",
+    "name": "Centinela de Raíz",
+    "story": "En los santuarios elementales, centinela de raíz mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a26",
+    "power": 9,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Raíz",
+    "name": "Maestra de Raíz",
+    "story": "En los santuarios elementales, maestra de raíz enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a27",
+    "power": 1,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Vendaval",
+    "name": "Guardián de Vendaval",
+    "story": "En los santuarios elementales, guardián de vendaval protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a28",
+    "power": 2,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Vendaval",
+    "name": "Tejedora de Vendaval",
+    "story": "En los santuarios elementales, tejedora de vendaval descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a29",
+    "power": 3,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Vendaval",
+    "name": "Vigía de Vendaval",
+    "story": "En los santuarios elementales, vigía de vendaval rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a30",
+    "power": 4,
+    "faction": 3,
+    "skill": "move",
+    "factionName": "Vendaval",
+    "name": "Forjador de Vendaval",
+    "story": "En los santuarios elementales, forjador de vendaval repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a31",
+    "power": 5,
+    "faction": 3,
+    "skill": "recruit",
+    "factionName": "Vendaval",
+    "name": "Exploradora de Vendaval",
+    "story": "En los santuarios elementales, exploradora de vendaval busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a32",
+    "power": 6,
+    "faction": 3,
+    "skill": "exchange",
+    "factionName": "Vendaval",
+    "name": "Custodio de Vendaval",
+    "story": "En los santuarios elementales, custodio de vendaval vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a33",
+    "power": 7,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Vendaval",
+    "name": "Oráculo de Vendaval",
+    "story": "En los santuarios elementales, oráculo de vendaval guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a34",
+    "power": 8,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Vendaval",
+    "name": "Centinela de Vendaval",
+    "story": "En los santuarios elementales, centinela de vendaval mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a35",
+    "power": 9,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Vendaval",
+    "name": "Maestra de Vendaval",
+    "story": "En los santuarios elementales, maestra de vendaval enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a36",
+    "power": 1,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Cristal",
+    "name": "Guardián de Cristal",
+    "story": "En los santuarios elementales, guardián de cristal protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a37",
+    "power": 2,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Cristal",
+    "name": "Tejedora de Cristal",
+    "story": "En los santuarios elementales, tejedora de cristal descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a38",
+    "power": 3,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Cristal",
+    "name": "Vigía de Cristal",
+    "story": "En los santuarios elementales, vigía de cristal rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a39",
+    "power": 4,
+    "faction": 4,
+    "skill": "block",
+    "factionName": "Cristal",
+    "name": "Forjador de Cristal",
+    "story": "En los santuarios elementales, forjador de cristal repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a40",
+    "power": 5,
+    "faction": 4,
+    "skill": "charge",
+    "factionName": "Cristal",
+    "name": "Exploradora de Cristal",
+    "story": "En los santuarios elementales, exploradora de cristal busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a41",
+    "power": 6,
+    "faction": 4,
+    "skill": null,
+    "factionName": "Cristal",
+    "name": "Custodio de Cristal",
+    "story": "En los santuarios elementales, custodio de cristal vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a42",
+    "power": 7,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Cristal",
+    "name": "Oráculo de Cristal",
+    "story": "En los santuarios elementales, oráculo de cristal guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a43",
+    "power": 8,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Cristal",
+    "name": "Centinela de Cristal",
+    "story": "En los santuarios elementales, centinela de cristal mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a44",
+    "power": 9,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Cristal",
+    "name": "Maestra de Cristal",
+    "story": "En los santuarios elementales, maestra de cristal enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a45",
+    "power": 1,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Umbral",
+    "name": "Guardián de Umbral",
+    "story": "En los santuarios elementales, guardián de umbral protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a46",
+    "power": 2,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Umbral",
+    "name": "Tejedora de Umbral",
+    "story": "En los santuarios elementales, tejedora de umbral descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a47",
+    "power": 3,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Umbral",
+    "name": "Vigía de Umbral",
+    "story": "En los santuarios elementales, vigía de umbral rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a48",
+    "power": 4,
+    "faction": 5,
+    "skill": "move",
+    "factionName": "Umbral",
+    "name": "Forjador de Umbral",
+    "story": "En los santuarios elementales, forjador de umbral repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a49",
+    "power": 5,
+    "faction": 5,
+    "skill": "recruit",
+    "factionName": "Umbral",
+    "name": "Exploradora de Umbral",
+    "story": "En los santuarios elementales, exploradora de umbral busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a50",
+    "power": 6,
+    "faction": 5,
+    "skill": "exchange",
+    "factionName": "Umbral",
+    "name": "Custodio de Umbral",
+    "story": "En los santuarios elementales, custodio de umbral vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a51",
+    "power": 7,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Umbral",
+    "name": "Oráculo de Umbral",
+    "story": "En los santuarios elementales, oráculo de umbral guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a52",
+    "power": 8,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Umbral",
+    "name": "Centinela de Umbral",
+    "story": "En los santuarios elementales, centinela de umbral mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "allies",
+    "id": "elemental-a53",
+    "power": 9,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Umbral",
+    "name": "Maestra de Umbral",
+    "story": "En los santuarios elementales, maestra de umbral enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e0",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Incursión guardián de Brasa — frontera",
+    "story": "Una incursión de Brasa interrumpe la misión que protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e1",
+    "mission": {
+      "min": 19
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Incursión tejedora de Marea — frontera",
+    "story": "Una incursión de Marea interrumpe la misión que descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e2",
+    "mission": {
+      "min": 20
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Raíz",
+    "name": "Incursión vigía de Raíz — frontera",
+    "story": "Una incursión de Raíz interrumpe la misión que rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e3",
+    "mission": {
+      "faction": 3,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vendaval",
+    "name": "Incursión forjador de Vendaval — frontera",
+    "story": "Una incursión de Vendaval interrumpe la misión que repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e4",
+    "mission": {
+      "min": 22
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Cristal",
+    "name": "Incursión exploradora de Cristal — frontera",
+    "story": "Una incursión de Cristal interrumpe la misión que busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e5",
+    "mission": {
+      "min": 23
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Umbral",
+    "name": "Incursión custodio de Umbral — frontera",
+    "story": "Una incursión de Umbral interrumpe la misión que vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e6",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Incursión oráculo de Brasa — frontera",
+    "story": "Una incursión de Brasa interrumpe la misión que guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e7",
+    "mission": {
+      "min": 25
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Incursión centinela de Marea — frontera",
+    "story": "Una incursión de Marea interrumpe la misión que mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e8",
+    "mission": {
+      "min": 26
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Raíz",
+    "name": "Incursión maestra de Raíz — frontera",
+    "story": "Una incursión de Raíz interrumpe la misión que enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e9",
+    "mission": {
+      "faction": 3,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vendaval",
+    "name": "Incursión guardián de Vendaval — frontera",
+    "story": "Una incursión de Vendaval interrumpe la misión que protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e10",
+    "mission": {
+      "min": 28
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Cristal",
+    "name": "Incursión tejedora de Cristal — frontera",
+    "story": "Una incursión de Cristal interrumpe la misión que descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e11",
+    "mission": {
+      "min": 29
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Umbral",
+    "name": "Incursión vigía de Umbral — frontera",
+    "story": "Una incursión de Umbral interrumpe la misión que rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e12",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Incursión forjador de Brasa — frontera",
+    "story": "Una incursión de Brasa interrumpe la misión que repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e13",
+    "mission": {
+      "min": 31
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Incursión exploradora de Marea — frontera",
+    "story": "Una incursión de Marea interrumpe la misión que busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e14",
+    "mission": {
+      "min": 32
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Raíz",
+    "name": "Incursión custodio de Raíz — frontera",
+    "story": "Una incursión de Raíz interrumpe la misión que vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e15",
+    "mission": {
+      "faction": 3,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vendaval",
+    "name": "Incursión oráculo de Vendaval — frontera",
+    "story": "Una incursión de Vendaval interrumpe la misión que guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e16",
+    "mission": {
+      "min": 18
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Cristal",
+    "name": "Incursión centinela de Cristal — frontera",
+    "story": "Una incursión de Cristal interrumpe la misión que mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e17",
+    "mission": {
+      "min": 19
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Umbral",
+    "name": "Incursión maestra de Umbral — frontera",
+    "story": "Una incursión de Umbral interrumpe la misión que enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e18",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Incursión guardián de Brasa — interior",
+    "story": "Una incursión de Brasa interrumpe la misión que protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e19",
+    "mission": {
+      "min": 21
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Incursión tejedora de Marea — interior",
+    "story": "Una incursión de Marea interrumpe la misión que descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e20",
+    "mission": {
+      "min": 22
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Raíz",
+    "name": "Incursión vigía de Raíz — interior",
+    "story": "Una incursión de Raíz interrumpe la misión que rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e21",
+    "mission": {
+      "faction": 3,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vendaval",
+    "name": "Incursión forjador de Vendaval — interior",
+    "story": "Una incursión de Vendaval interrumpe la misión que repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e22",
+    "mission": {
+      "min": 24
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Cristal",
+    "name": "Incursión exploradora de Cristal — interior",
+    "story": "Una incursión de Cristal interrumpe la misión que busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e23",
+    "mission": {
+      "min": 25
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Umbral",
+    "name": "Incursión custodio de Umbral — interior",
+    "story": "Una incursión de Umbral interrumpe la misión que vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e24",
+    "mission": {
+      "faction": 0,
+      "count": 2
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Brasa",
+    "name": "Incursión oráculo de Brasa — interior",
+    "story": "Una incursión de Brasa interrumpe la misión que guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "enemies",
+    "id": "elemental-e25",
+    "mission": {
+      "min": 27
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Marea",
+    "name": "Incursión centinela de Marea — interior",
+    "story": "Una incursión de Marea interrumpe la misión que mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h0",
+    "skill": "power",
+    "factionName": "Brasa",
+    "name": "Arel",
+    "story": "Arel dirige la expedición de Brasa y protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h1",
+    "skill": "faction",
+    "factionName": "Marea",
+    "name": "Neria",
+    "story": "Neria dirige la expedición de Marea y descifra señales antiguas."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h2",
+    "skill": "charge",
+    "factionName": "Raíz",
+    "name": "Tavren",
+    "story": "Tavren dirige la expedición de Raíz y rescata exploradores perdidos."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h3",
+    "skill": "move",
+    "factionName": "Vendaval",
+    "name": "Silea",
+    "story": "Silea dirige la expedición de Vendaval y repara refugios dañados."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h4",
+    "skill": "block",
+    "factionName": "Cristal",
+    "name": "Odrin",
+    "story": "Odrin dirige la expedición de Cristal y busca recursos escasos."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h5",
+    "skill": "power",
+    "factionName": "Umbral",
+    "name": "Veyra",
+    "story": "Veyra dirige la expedición de Umbral y vigila fronteras inestables."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h6",
+    "skill": "faction",
+    "factionName": "Brasa",
+    "name": "Ilar",
+    "story": "Ilar dirige la expedición de Brasa y guía expediciones nocturnas."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h7",
+    "skill": "charge",
+    "factionName": "Marea",
+    "name": "Miren",
+    "story": "Miren dirige la expedición de Marea y mantiene abiertas las rutas."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h8",
+    "skill": "move",
+    "factionName": "Raíz",
+    "name": "Kael",
+    "story": "Kael dirige la expedición de Raíz y enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "elemental",
+    "type": "heroes",
+    "id": "elemental-h9",
+    "skill": "block",
+    "factionName": "Vendaval",
+    "name": "Zuria",
+    "story": "Zuria dirige la expedición de Vendaval y protege rutas de evacuación."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b0",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Brasa",
+    "name": "Caldera eterna",
+    "story": "Caldera eterna amenaza los santuarios elementales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b1",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Marea",
+    "name": "Abismo salino",
+    "story": "Abismo salino amenaza los santuarios elementales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b2",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Raíz",
+    "name": "Raíz sin cielo",
+    "story": "Raíz sin cielo amenaza los santuarios elementales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b3",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vendaval",
+    "name": "Huracán cautivo",
+    "story": "Huracán cautivo amenaza los santuarios elementales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b4",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Cristal",
+    "name": "Prisma roto",
+    "story": "Prisma roto amenaza los santuarios elementales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b5",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Umbral",
+    "name": "Noche mineral",
+    "story": "Noche mineral amenaza los santuarios elementales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b6",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Brasa",
+    "name": "Sol de ceniza",
+    "story": "Sol de ceniza amenaza los santuarios elementales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b7",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Marea",
+    "name": "Marea inversa",
+    "story": "Marea inversa amenaza los santuarios elementales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b8",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Raíz",
+    "name": "Bosque errante",
+    "story": "Bosque errante amenaza los santuarios elementales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "elemental",
+    "type": "bosses",
+    "id": "elemental-b9",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vendaval",
+    "name": "Trono del eclipse",
+    "story": "Trono del eclipse amenaza los santuarios elementales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a0",
+    "power": 1,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Órbita",
+    "name": "Piloto de Órbita",
+    "story": "En los estaciones dimensionales, piloto de órbita protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a1",
+    "power": 2,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Órbita",
+    "name": "Analista de Órbita",
+    "story": "En los estaciones dimensionales, analista de órbita descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a2",
+    "power": 3,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Órbita",
+    "name": "Ingeniera de Órbita",
+    "story": "En los estaciones dimensionales, ingeniera de órbita rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a3",
+    "power": 4,
+    "faction": 0,
+    "skill": "block",
+    "factionName": "Órbita",
+    "name": "Cartógrafo de Órbita",
+    "story": "En los estaciones dimensionales, cartógrafo de órbita repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a4",
+    "power": 5,
+    "faction": 0,
+    "skill": "charge",
+    "factionName": "Órbita",
+    "name": "Operadora de Órbita",
+    "story": "En los estaciones dimensionales, operadora de órbita busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a5",
+    "power": 6,
+    "faction": 0,
+    "skill": null,
+    "factionName": "Órbita",
+    "name": "Mensajero de Órbita",
+    "story": "En los estaciones dimensionales, mensajero de órbita vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a6",
+    "power": 7,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Órbita",
+    "name": "Técnica de Órbita",
+    "story": "En los estaciones dimensionales, técnica de órbita guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a7",
+    "power": 8,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Órbita",
+    "name": "Navegante de Órbita",
+    "story": "En los estaciones dimensionales, navegante de órbita mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a8",
+    "power": 9,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Órbita",
+    "name": "Arquitecta de Órbita",
+    "story": "En los estaciones dimensionales, arquitecta de órbita enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a9",
+    "power": 1,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Neón",
+    "name": "Piloto de Neón",
+    "story": "En los estaciones dimensionales, piloto de neón protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a10",
+    "power": 2,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Neón",
+    "name": "Analista de Neón",
+    "story": "En los estaciones dimensionales, analista de neón descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a11",
+    "power": 3,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Neón",
+    "name": "Ingeniera de Neón",
+    "story": "En los estaciones dimensionales, ingeniera de neón rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a12",
+    "power": 4,
+    "faction": 1,
+    "skill": "move",
+    "factionName": "Neón",
+    "name": "Cartógrafo de Neón",
+    "story": "En los estaciones dimensionales, cartógrafo de neón repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a13",
+    "power": 5,
+    "faction": 1,
+    "skill": "recruit",
+    "factionName": "Neón",
+    "name": "Operadora de Neón",
+    "story": "En los estaciones dimensionales, operadora de neón busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a14",
+    "power": 6,
+    "faction": 1,
+    "skill": "exchange",
+    "factionName": "Neón",
+    "name": "Mensajero de Neón",
+    "story": "En los estaciones dimensionales, mensajero de neón vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a15",
+    "power": 7,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Neón",
+    "name": "Técnica de Neón",
+    "story": "En los estaciones dimensionales, técnica de neón guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a16",
+    "power": 8,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Neón",
+    "name": "Navegante de Neón",
+    "story": "En los estaciones dimensionales, navegante de neón mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a17",
+    "power": 9,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Neón",
+    "name": "Arquitecta de Neón",
+    "story": "En los estaciones dimensionales, arquitecta de neón enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a18",
+    "power": 1,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Pulso",
+    "name": "Piloto de Pulso",
+    "story": "En los estaciones dimensionales, piloto de pulso protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a19",
+    "power": 2,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Pulso",
+    "name": "Analista de Pulso",
+    "story": "En los estaciones dimensionales, analista de pulso descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a20",
+    "power": 3,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Pulso",
+    "name": "Ingeniera de Pulso",
+    "story": "En los estaciones dimensionales, ingeniera de pulso rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a21",
+    "power": 4,
+    "faction": 2,
+    "skill": "block",
+    "factionName": "Pulso",
+    "name": "Cartógrafo de Pulso",
+    "story": "En los estaciones dimensionales, cartógrafo de pulso repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a22",
+    "power": 5,
+    "faction": 2,
+    "skill": "charge",
+    "factionName": "Pulso",
+    "name": "Operadora de Pulso",
+    "story": "En los estaciones dimensionales, operadora de pulso busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a23",
+    "power": 6,
+    "faction": 2,
+    "skill": null,
+    "factionName": "Pulso",
+    "name": "Mensajero de Pulso",
+    "story": "En los estaciones dimensionales, mensajero de pulso vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a24",
+    "power": 7,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Pulso",
+    "name": "Técnica de Pulso",
+    "story": "En los estaciones dimensionales, técnica de pulso guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a25",
+    "power": 8,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Pulso",
+    "name": "Navegante de Pulso",
+    "story": "En los estaciones dimensionales, navegante de pulso mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a26",
+    "power": 9,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Pulso",
+    "name": "Arquitecta de Pulso",
+    "story": "En los estaciones dimensionales, arquitecta de pulso enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a27",
+    "power": 1,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Vector",
+    "name": "Piloto de Vector",
+    "story": "En los estaciones dimensionales, piloto de vector protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a28",
+    "power": 2,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Vector",
+    "name": "Analista de Vector",
+    "story": "En los estaciones dimensionales, analista de vector descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a29",
+    "power": 3,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Vector",
+    "name": "Ingeniera de Vector",
+    "story": "En los estaciones dimensionales, ingeniera de vector rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a30",
+    "power": 4,
+    "faction": 3,
+    "skill": "move",
+    "factionName": "Vector",
+    "name": "Cartógrafo de Vector",
+    "story": "En los estaciones dimensionales, cartógrafo de vector repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a31",
+    "power": 5,
+    "faction": 3,
+    "skill": "recruit",
+    "factionName": "Vector",
+    "name": "Operadora de Vector",
+    "story": "En los estaciones dimensionales, operadora de vector busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a32",
+    "power": 6,
+    "faction": 3,
+    "skill": "exchange",
+    "factionName": "Vector",
+    "name": "Mensajero de Vector",
+    "story": "En los estaciones dimensionales, mensajero de vector vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a33",
+    "power": 7,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Vector",
+    "name": "Técnica de Vector",
+    "story": "En los estaciones dimensionales, técnica de vector guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a34",
+    "power": 8,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Vector",
+    "name": "Navegante de Vector",
+    "story": "En los estaciones dimensionales, navegante de vector mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a35",
+    "power": 9,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Vector",
+    "name": "Arquitecta de Vector",
+    "story": "En los estaciones dimensionales, arquitecta de vector enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a36",
+    "power": 1,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Nexo",
+    "name": "Piloto de Nexo",
+    "story": "En los estaciones dimensionales, piloto de nexo protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a37",
+    "power": 2,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Nexo",
+    "name": "Analista de Nexo",
+    "story": "En los estaciones dimensionales, analista de nexo descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a38",
+    "power": 3,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Nexo",
+    "name": "Ingeniera de Nexo",
+    "story": "En los estaciones dimensionales, ingeniera de nexo rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a39",
+    "power": 4,
+    "faction": 4,
+    "skill": "block",
+    "factionName": "Nexo",
+    "name": "Cartógrafo de Nexo",
+    "story": "En los estaciones dimensionales, cartógrafo de nexo repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a40",
+    "power": 5,
+    "faction": 4,
+    "skill": "charge",
+    "factionName": "Nexo",
+    "name": "Operadora de Nexo",
+    "story": "En los estaciones dimensionales, operadora de nexo busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a41",
+    "power": 6,
+    "faction": 4,
+    "skill": null,
+    "factionName": "Nexo",
+    "name": "Mensajero de Nexo",
+    "story": "En los estaciones dimensionales, mensajero de nexo vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a42",
+    "power": 7,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Nexo",
+    "name": "Técnica de Nexo",
+    "story": "En los estaciones dimensionales, técnica de nexo guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a43",
+    "power": 8,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Nexo",
+    "name": "Navegante de Nexo",
+    "story": "En los estaciones dimensionales, navegante de nexo mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a44",
+    "power": 9,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Nexo",
+    "name": "Arquitecta de Nexo",
+    "story": "En los estaciones dimensionales, arquitecta de nexo enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a45",
+    "power": 1,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Vacío",
+    "name": "Piloto de Vacío",
+    "story": "En los estaciones dimensionales, piloto de vacío protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a46",
+    "power": 2,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Vacío",
+    "name": "Analista de Vacío",
+    "story": "En los estaciones dimensionales, analista de vacío descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a47",
+    "power": 3,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Vacío",
+    "name": "Ingeniera de Vacío",
+    "story": "En los estaciones dimensionales, ingeniera de vacío rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a48",
+    "power": 4,
+    "faction": 5,
+    "skill": "move",
+    "factionName": "Vacío",
+    "name": "Cartógrafo de Vacío",
+    "story": "En los estaciones dimensionales, cartógrafo de vacío repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a49",
+    "power": 5,
+    "faction": 5,
+    "skill": "recruit",
+    "factionName": "Vacío",
+    "name": "Operadora de Vacío",
+    "story": "En los estaciones dimensionales, operadora de vacío busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a50",
+    "power": 6,
+    "faction": 5,
+    "skill": "exchange",
+    "factionName": "Vacío",
+    "name": "Mensajero de Vacío",
+    "story": "En los estaciones dimensionales, mensajero de vacío vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a51",
+    "power": 7,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Vacío",
+    "name": "Técnica de Vacío",
+    "story": "En los estaciones dimensionales, técnica de vacío guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a52",
+    "power": 8,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Vacío",
+    "name": "Navegante de Vacío",
+    "story": "En los estaciones dimensionales, navegante de vacío mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "allies",
+    "id": "multiverse-a53",
+    "power": 9,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Vacío",
+    "name": "Arquitecta de Vacío",
+    "story": "En los estaciones dimensionales, arquitecta de vacío enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e0",
+    "mission": {
+      "exact": 18
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Incursión piloto de Órbita — frontera",
+    "story": "Una incursión de Órbita interrumpe la misión que protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e1",
+    "mission": {
+      "min": 19
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Incursión analista de Neón — frontera",
+    "story": "Una incursión de Neón interrumpe la misión que descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e2",
+    "mission": {
+      "min": 20
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Pulso",
+    "name": "Incursión ingeniera de Pulso — frontera",
+    "story": "Una incursión de Pulso interrumpe la misión que rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e3",
+    "mission": {
+      "exact": 21
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vector",
+    "name": "Incursión cartógrafo de Vector — frontera",
+    "story": "Una incursión de Vector interrumpe la misión que repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e4",
+    "mission": {
+      "min": 22
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Nexo",
+    "name": "Incursión operadora de Nexo — frontera",
+    "story": "Una incursión de Nexo interrumpe la misión que busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e5",
+    "mission": {
+      "min": 23
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Vacío",
+    "name": "Incursión mensajero de Vacío — frontera",
+    "story": "Una incursión de Vacío interrumpe la misión que vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e6",
+    "mission": {
+      "exact": 24
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Incursión técnica de Órbita — frontera",
+    "story": "Una incursión de Órbita interrumpe la misión que guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e7",
+    "mission": {
+      "min": 25
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Incursión navegante de Neón — frontera",
+    "story": "Una incursión de Neón interrumpe la misión que mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e8",
+    "mission": {
+      "min": 26
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Pulso",
+    "name": "Incursión arquitecta de Pulso — frontera",
+    "story": "Una incursión de Pulso interrumpe la misión que enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e9",
+    "mission": {
+      "exact": 27
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vector",
+    "name": "Incursión piloto de Vector — frontera",
+    "story": "Una incursión de Vector interrumpe la misión que protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e10",
+    "mission": {
+      "min": 28
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Nexo",
+    "name": "Incursión analista de Nexo — frontera",
+    "story": "Una incursión de Nexo interrumpe la misión que descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e11",
+    "mission": {
+      "min": 29
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Vacío",
+    "name": "Incursión ingeniera de Vacío — frontera",
+    "story": "Una incursión de Vacío interrumpe la misión que rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e12",
+    "mission": {
+      "exact": 30
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Incursión cartógrafo de Órbita — frontera",
+    "story": "Una incursión de Órbita interrumpe la misión que repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e13",
+    "mission": {
+      "min": 31
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Incursión operadora de Neón — frontera",
+    "story": "Una incursión de Neón interrumpe la misión que busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e14",
+    "mission": {
+      "min": 32
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Pulso",
+    "name": "Incursión mensajero de Pulso — frontera",
+    "story": "Una incursión de Pulso interrumpe la misión que vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e15",
+    "mission": {
+      "exact": 33
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vector",
+    "name": "Incursión técnica de Vector — frontera",
+    "story": "Una incursión de Vector interrumpe la misión que guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e16",
+    "mission": {
+      "min": 18
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Nexo",
+    "name": "Incursión navegante de Nexo — frontera",
+    "story": "Una incursión de Nexo interrumpe la misión que mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e17",
+    "mission": {
+      "min": 19
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Vacío",
+    "name": "Incursión arquitecta de Vacío — frontera",
+    "story": "Una incursión de Vacío interrumpe la misión que enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e18",
+    "mission": {
+      "exact": 20
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Incursión piloto de Órbita — interior",
+    "story": "Una incursión de Órbita interrumpe la misión que protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e19",
+    "mission": {
+      "min": 21
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Incursión analista de Neón — interior",
+    "story": "Una incursión de Neón interrumpe la misión que descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e20",
+    "mission": {
+      "min": 22
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Pulso",
+    "name": "Incursión ingeniera de Pulso — interior",
+    "story": "Una incursión de Pulso interrumpe la misión que rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e21",
+    "mission": {
+      "exact": 23
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Vector",
+    "name": "Incursión cartógrafo de Vector — interior",
+    "story": "Una incursión de Vector interrumpe la misión que repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e22",
+    "mission": {
+      "min": 24
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Nexo",
+    "name": "Incursión operadora de Nexo — interior",
+    "story": "Una incursión de Nexo interrumpe la misión que busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e23",
+    "mission": {
+      "min": 25
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Vacío",
+    "name": "Incursión mensajero de Vacío — interior",
+    "story": "Una incursión de Vacío interrumpe la misión que vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e24",
+    "mission": {
+      "exact": 26
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Órbita",
+    "name": "Incursión técnica de Órbita — interior",
+    "story": "Una incursión de Órbita interrumpe la misión que guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "enemies",
+    "id": "multiverse-e25",
+    "mission": {
+      "min": 27
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Neón",
+    "name": "Incursión navegante de Neón — interior",
+    "story": "Una incursión de Neón interrumpe la misión que mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h0",
+    "skill": "power",
+    "factionName": "Órbita",
+    "name": "Axen",
+    "story": "Axen dirige la expedición de Órbita y protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h1",
+    "skill": "faction",
+    "factionName": "Neón",
+    "name": "Zivra",
+    "story": "Zivra dirige la expedición de Neón y descifra señales antiguas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h2",
+    "skill": "charge",
+    "factionName": "Pulso",
+    "name": "Torek",
+    "story": "Torek dirige la expedición de Pulso y rescata exploradores perdidos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h3",
+    "skill": "move",
+    "factionName": "Vector",
+    "name": "Nivex",
+    "story": "Nivex dirige la expedición de Vector y repara refugios dañados."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h4",
+    "skill": "block",
+    "factionName": "Nexo",
+    "name": "Elara",
+    "story": "Elara dirige la expedición de Nexo y busca recursos escasos."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h5",
+    "skill": "power",
+    "factionName": "Vacío",
+    "name": "Kiron",
+    "story": "Kiron dirige la expedición de Vacío y vigila fronteras inestables."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h6",
+    "skill": "faction",
+    "factionName": "Órbita",
+    "name": "Vexa",
+    "story": "Vexa dirige la expedición de Órbita y guía expediciones nocturnas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h7",
+    "skill": "charge",
+    "factionName": "Neón",
+    "name": "Darel",
+    "story": "Darel dirige la expedición de Neón y mantiene abiertas las rutas."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h8",
+    "skill": "move",
+    "factionName": "Pulso",
+    "name": "Orvix",
+    "story": "Orvix dirige la expedición de Pulso y enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "multiverse",
+    "type": "heroes",
+    "id": "multiverse-h9",
+    "skill": "block",
+    "factionName": "Vector",
+    "name": "Saren",
+    "story": "Saren dirige la expedición de Vector y protege rutas de evacuación."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b0",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Órbita",
+    "name": "Motor imposible",
+    "story": "Motor imposible amenaza los estaciones dimensionales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b1",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Neón",
+    "name": "Órbita cero",
+    "story": "Órbita cero amenaza los estaciones dimensionales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b2",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Pulso",
+    "name": "Núcleo fractal",
+    "story": "Núcleo fractal amenaza los estaciones dimensionales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b3",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vector",
+    "name": "Vector ciego",
+    "story": "Vector ciego amenaza los estaciones dimensionales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b4",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Nexo",
+    "name": "Paradoja azul",
+    "story": "Paradoja azul amenaza los estaciones dimensionales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b5",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vacío",
+    "name": "Nexo hostil",
+    "story": "Nexo hostil amenaza los estaciones dimensionales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b6",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Órbita",
+    "name": "Vacío resonante",
+    "story": "Vacío resonante amenaza los estaciones dimensionales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b7",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Neón",
+    "name": "Reloj inverso",
+    "story": "Reloj inverso amenaza los estaciones dimensionales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b8",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Pulso",
+    "name": "Coloso de fase",
+    "story": "Coloso de fase amenaza los estaciones dimensionales; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "multiverse",
+    "type": "bosses",
+    "id": "multiverse-b9",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Vector",
+    "name": "Horizonte cerrado",
+    "story": "Horizonte cerrado amenaza los estaciones dimensionales; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a0",
+    "power": 1,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Escama",
+    "name": "Cazador de Escama",
+    "story": "En los reservas salvajes, cazador de escama protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a1",
+    "power": 2,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Escama",
+    "name": "Rastreadora de Escama",
+    "story": "En los reservas salvajes, rastreadora de escama descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a2",
+    "power": 3,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Escama",
+    "name": "Acechador de Escama",
+    "story": "En los reservas salvajes, acechador de escama rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a3",
+    "power": 4,
+    "faction": 0,
+    "skill": "block",
+    "factionName": "Escama",
+    "name": "Vigía de Escama",
+    "story": "En los reservas salvajes, vigía de escama repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a4",
+    "power": 5,
+    "faction": 0,
+    "skill": "charge",
+    "factionName": "Escama",
+    "name": "Corredora de Escama",
+    "story": "En los reservas salvajes, corredora de escama busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a5",
+    "power": 6,
+    "faction": 0,
+    "skill": null,
+    "factionName": "Escama",
+    "name": "Protector de Escama",
+    "story": "En los reservas salvajes, protector de escama vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a6",
+    "power": 7,
+    "faction": 0,
+    "skill": "move",
+    "factionName": "Escama",
+    "name": "Recolectora de Escama",
+    "story": "En los reservas salvajes, recolectora de escama guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a7",
+    "power": 8,
+    "faction": 0,
+    "skill": "recruit",
+    "factionName": "Escama",
+    "name": "Saltador de Escama",
+    "story": "En los reservas salvajes, saltador de escama mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a8",
+    "power": 9,
+    "faction": 0,
+    "skill": "exchange",
+    "factionName": "Escama",
+    "name": "Guía de Escama",
+    "story": "En los reservas salvajes, guía de escama enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a9",
+    "power": 1,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Pluma",
+    "name": "Cazador de Pluma",
+    "story": "En los reservas salvajes, cazador de pluma protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a10",
+    "power": 2,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Pluma",
+    "name": "Rastreadora de Pluma",
+    "story": "En los reservas salvajes, rastreadora de pluma descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a11",
+    "power": 3,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Pluma",
+    "name": "Acechador de Pluma",
+    "story": "En los reservas salvajes, acechador de pluma rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a12",
+    "power": 4,
+    "faction": 1,
+    "skill": "move",
+    "factionName": "Pluma",
+    "name": "Vigía de Pluma",
+    "story": "En los reservas salvajes, vigía de pluma repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a13",
+    "power": 5,
+    "faction": 1,
+    "skill": "recruit",
+    "factionName": "Pluma",
+    "name": "Corredora de Pluma",
+    "story": "En los reservas salvajes, corredora de pluma busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a14",
+    "power": 6,
+    "faction": 1,
+    "skill": "exchange",
+    "factionName": "Pluma",
+    "name": "Protector de Pluma",
+    "story": "En los reservas salvajes, protector de pluma vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a15",
+    "power": 7,
+    "faction": 1,
+    "skill": "block",
+    "factionName": "Pluma",
+    "name": "Recolectora de Pluma",
+    "story": "En los reservas salvajes, recolectora de pluma guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a16",
+    "power": 8,
+    "faction": 1,
+    "skill": "charge",
+    "factionName": "Pluma",
+    "name": "Saltador de Pluma",
+    "story": "En los reservas salvajes, saltador de pluma mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a17",
+    "power": 9,
+    "faction": 1,
+    "skill": null,
+    "factionName": "Pluma",
+    "name": "Guía de Pluma",
+    "story": "En los reservas salvajes, guía de pluma enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a18",
+    "power": 1,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Colmillo",
+    "name": "Cazador de Colmillo",
+    "story": "En los reservas salvajes, cazador de colmillo protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a19",
+    "power": 2,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Colmillo",
+    "name": "Rastreadora de Colmillo",
+    "story": "En los reservas salvajes, rastreadora de colmillo descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a20",
+    "power": 3,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Colmillo",
+    "name": "Acechador de Colmillo",
+    "story": "En los reservas salvajes, acechador de colmillo rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a21",
+    "power": 4,
+    "faction": 2,
+    "skill": "block",
+    "factionName": "Colmillo",
+    "name": "Vigía de Colmillo",
+    "story": "En los reservas salvajes, vigía de colmillo repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a22",
+    "power": 5,
+    "faction": 2,
+    "skill": "charge",
+    "factionName": "Colmillo",
+    "name": "Corredora de Colmillo",
+    "story": "En los reservas salvajes, corredora de colmillo busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a23",
+    "power": 6,
+    "faction": 2,
+    "skill": null,
+    "factionName": "Colmillo",
+    "name": "Protector de Colmillo",
+    "story": "En los reservas salvajes, protector de colmillo vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a24",
+    "power": 7,
+    "faction": 2,
+    "skill": "move",
+    "factionName": "Colmillo",
+    "name": "Recolectora de Colmillo",
+    "story": "En los reservas salvajes, recolectora de colmillo guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a25",
+    "power": 8,
+    "faction": 2,
+    "skill": "recruit",
+    "factionName": "Colmillo",
+    "name": "Saltador de Colmillo",
+    "story": "En los reservas salvajes, saltador de colmillo mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a26",
+    "power": 9,
+    "faction": 2,
+    "skill": "exchange",
+    "factionName": "Colmillo",
+    "name": "Guía de Colmillo",
+    "story": "En los reservas salvajes, guía de colmillo enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a27",
+    "power": 1,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Caparazón",
+    "name": "Cazador de Caparazón",
+    "story": "En los reservas salvajes, cazador de caparazón protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a28",
+    "power": 2,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Caparazón",
+    "name": "Rastreadora de Caparazón",
+    "story": "En los reservas salvajes, rastreadora de caparazón descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a29",
+    "power": 3,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Caparazón",
+    "name": "Acechador de Caparazón",
+    "story": "En los reservas salvajes, acechador de caparazón rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a30",
+    "power": 4,
+    "faction": 3,
+    "skill": "move",
+    "factionName": "Caparazón",
+    "name": "Vigía de Caparazón",
+    "story": "En los reservas salvajes, vigía de caparazón repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a31",
+    "power": 5,
+    "faction": 3,
+    "skill": "recruit",
+    "factionName": "Caparazón",
+    "name": "Corredora de Caparazón",
+    "story": "En los reservas salvajes, corredora de caparazón busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a32",
+    "power": 6,
+    "faction": 3,
+    "skill": "exchange",
+    "factionName": "Caparazón",
+    "name": "Protector de Caparazón",
+    "story": "En los reservas salvajes, protector de caparazón vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a33",
+    "power": 7,
+    "faction": 3,
+    "skill": "block",
+    "factionName": "Caparazón",
+    "name": "Recolectora de Caparazón",
+    "story": "En los reservas salvajes, recolectora de caparazón guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a34",
+    "power": 8,
+    "faction": 3,
+    "skill": "charge",
+    "factionName": "Caparazón",
+    "name": "Saltador de Caparazón",
+    "story": "En los reservas salvajes, saltador de caparazón mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a35",
+    "power": 9,
+    "faction": 3,
+    "skill": null,
+    "factionName": "Caparazón",
+    "name": "Guía de Caparazón",
+    "story": "En los reservas salvajes, guía de caparazón enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a36",
+    "power": 1,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Aleta",
+    "name": "Cazador de Aleta",
+    "story": "En los reservas salvajes, cazador de aleta protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a37",
+    "power": 2,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Aleta",
+    "name": "Rastreadora de Aleta",
+    "story": "En los reservas salvajes, rastreadora de aleta descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a38",
+    "power": 3,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Aleta",
+    "name": "Acechador de Aleta",
+    "story": "En los reservas salvajes, acechador de aleta rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a39",
+    "power": 4,
+    "faction": 4,
+    "skill": "block",
+    "factionName": "Aleta",
+    "name": "Vigía de Aleta",
+    "story": "En los reservas salvajes, vigía de aleta repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a40",
+    "power": 5,
+    "faction": 4,
+    "skill": "charge",
+    "factionName": "Aleta",
+    "name": "Corredora de Aleta",
+    "story": "En los reservas salvajes, corredora de aleta busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a41",
+    "power": 6,
+    "faction": 4,
+    "skill": null,
+    "factionName": "Aleta",
+    "name": "Protector de Aleta",
+    "story": "En los reservas salvajes, protector de aleta vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a42",
+    "power": 7,
+    "faction": 4,
+    "skill": "move",
+    "factionName": "Aleta",
+    "name": "Recolectora de Aleta",
+    "story": "En los reservas salvajes, recolectora de aleta guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a43",
+    "power": 8,
+    "faction": 4,
+    "skill": "recruit",
+    "factionName": "Aleta",
+    "name": "Saltador de Aleta",
+    "story": "En los reservas salvajes, saltador de aleta mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a44",
+    "power": 9,
+    "faction": 4,
+    "skill": "exchange",
+    "factionName": "Aleta",
+    "name": "Guía de Aleta",
+    "story": "En los reservas salvajes, guía de aleta enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a45",
+    "power": 1,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Espora",
+    "name": "Cazador de Espora",
+    "story": "En los reservas salvajes, cazador de espora protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a46",
+    "power": 2,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Espora",
+    "name": "Rastreadora de Espora",
+    "story": "En los reservas salvajes, rastreadora de espora descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a47",
+    "power": 3,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Espora",
+    "name": "Acechador de Espora",
+    "story": "En los reservas salvajes, acechador de espora rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a48",
+    "power": 4,
+    "faction": 5,
+    "skill": "move",
+    "factionName": "Espora",
+    "name": "Vigía de Espora",
+    "story": "En los reservas salvajes, vigía de espora repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a49",
+    "power": 5,
+    "faction": 5,
+    "skill": "recruit",
+    "factionName": "Espora",
+    "name": "Corredora de Espora",
+    "story": "En los reservas salvajes, corredora de espora busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a50",
+    "power": 6,
+    "faction": 5,
+    "skill": "exchange",
+    "factionName": "Espora",
+    "name": "Protector de Espora",
+    "story": "En los reservas salvajes, protector de espora vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a51",
+    "power": 7,
+    "faction": 5,
+    "skill": "block",
+    "factionName": "Espora",
+    "name": "Recolectora de Espora",
+    "story": "En los reservas salvajes, recolectora de espora guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a52",
+    "power": 8,
+    "faction": 5,
+    "skill": "charge",
+    "factionName": "Espora",
+    "name": "Saltador de Espora",
+    "story": "En los reservas salvajes, saltador de espora mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "allies",
+    "id": "beasts-a53",
+    "power": 9,
+    "faction": 5,
+    "skill": null,
+    "factionName": "Espora",
+    "name": "Guía de Espora",
+    "story": "En los reservas salvajes, guía de espora enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e0",
+    "mission": {
+      "adjacent": true,
+      "min": 18
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Incursión cazador de Escama — frontera",
+    "story": "Una incursión de Escama interrumpe la misión que protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e1",
+    "mission": {
+      "min": 19
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Incursión rastreadora de Pluma — frontera",
+    "story": "Una incursión de Pluma interrumpe la misión que descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e2",
+    "mission": {
+      "min": 20
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Colmillo",
+    "name": "Incursión acechador de Colmillo — frontera",
+    "story": "Una incursión de Colmillo interrumpe la misión que rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e3",
+    "mission": {
+      "adjacent": true,
+      "min": 21
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Caparazón",
+    "name": "Incursión vigía de Caparazón — frontera",
+    "story": "Una incursión de Caparazón interrumpe la misión que repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e4",
+    "mission": {
+      "min": 22
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Aleta",
+    "name": "Incursión corredora de Aleta — frontera",
+    "story": "Una incursión de Aleta interrumpe la misión que busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e5",
+    "mission": {
+      "min": 23
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Espora",
+    "name": "Incursión protector de Espora — frontera",
+    "story": "Una incursión de Espora interrumpe la misión que vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e6",
+    "mission": {
+      "adjacent": true,
+      "min": 24
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Incursión recolectora de Escama — frontera",
+    "story": "Una incursión de Escama interrumpe la misión que guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e7",
+    "mission": {
+      "min": 25
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Incursión saltador de Pluma — frontera",
+    "story": "Una incursión de Pluma interrumpe la misión que mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e8",
+    "mission": {
+      "min": 26
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Colmillo",
+    "name": "Incursión guía de Colmillo — frontera",
+    "story": "Una incursión de Colmillo interrumpe la misión que enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e9",
+    "mission": {
+      "adjacent": true,
+      "min": 27
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Caparazón",
+    "name": "Incursión cazador de Caparazón — frontera",
+    "story": "Una incursión de Caparazón interrumpe la misión que protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e10",
+    "mission": {
+      "min": 28
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Aleta",
+    "name": "Incursión rastreadora de Aleta — frontera",
+    "story": "Una incursión de Aleta interrumpe la misión que descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e11",
+    "mission": {
+      "min": 29
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Espora",
+    "name": "Incursión acechador de Espora — frontera",
+    "story": "Una incursión de Espora interrumpe la misión que rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e12",
+    "mission": {
+      "adjacent": true,
+      "min": 30
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Incursión vigía de Escama — frontera",
+    "story": "Una incursión de Escama interrumpe la misión que repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e13",
+    "mission": {
+      "min": 31
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Incursión corredora de Pluma — frontera",
+    "story": "Una incursión de Pluma interrumpe la misión que busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e14",
+    "mission": {
+      "min": 32
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Colmillo",
+    "name": "Incursión protector de Colmillo — frontera",
+    "story": "Una incursión de Colmillo interrumpe la misión que vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e15",
+    "mission": {
+      "adjacent": true,
+      "min": 33
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Caparazón",
+    "name": "Incursión recolectora de Caparazón — frontera",
+    "story": "Una incursión de Caparazón interrumpe la misión que guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e16",
+    "mission": {
+      "min": 18
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Aleta",
+    "name": "Incursión saltador de Aleta — frontera",
+    "story": "Una incursión de Aleta interrumpe la misión que mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e17",
+    "mission": {
+      "min": 19
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Espora",
+    "name": "Incursión guía de Espora — frontera",
+    "story": "Una incursión de Espora interrumpe la misión que enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e18",
+    "mission": {
+      "adjacent": true,
+      "min": 20
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Incursión cazador de Escama — interior",
+    "story": "Una incursión de Escama interrumpe la misión que protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e19",
+    "mission": {
+      "min": 21
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Incursión rastreadora de Pluma — interior",
+    "story": "Una incursión de Pluma interrumpe la misión que descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e20",
+    "mission": {
+      "min": 22
+    },
+    "threat": 3,
+    "reward": 1500000,
+    "factionName": "Colmillo",
+    "name": "Incursión acechador de Colmillo — interior",
+    "story": "Una incursión de Colmillo interrumpe la misión que rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e21",
+    "mission": {
+      "adjacent": true,
+      "min": 23
+    },
+    "threat": 1,
+    "reward": 2000000,
+    "factionName": "Caparazón",
+    "name": "Incursión vigía de Caparazón — interior",
+    "story": "Una incursión de Caparazón interrumpe la misión que repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e22",
+    "mission": {
+      "min": 24
+    },
+    "threat": 2,
+    "reward": 1500000,
+    "factionName": "Aleta",
+    "name": "Incursión corredora de Aleta — interior",
+    "story": "Una incursión de Aleta interrumpe la misión que busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e23",
+    "mission": {
+      "min": 25
+    },
+    "threat": 3,
+    "reward": 2000000,
+    "factionName": "Espora",
+    "name": "Incursión protector de Espora — interior",
+    "story": "Una incursión de Espora interrumpe la misión que vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e24",
+    "mission": {
+      "adjacent": true,
+      "min": 26
+    },
+    "threat": 1,
+    "reward": 1500000,
+    "factionName": "Escama",
+    "name": "Incursión recolectora de Escama — interior",
+    "story": "Una incursión de Escama interrumpe la misión que guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "enemies",
+    "id": "beasts-e25",
+    "mission": {
+      "min": 27
+    },
+    "threat": 2,
+    "reward": 2000000,
+    "factionName": "Pluma",
+    "name": "Incursión saltador de Pluma — interior",
+    "story": "Una incursión de Pluma interrumpe la misión que mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h0",
+    "skill": "power",
+    "factionName": "Escama",
+    "name": "Brumak",
+    "story": "Brumak dirige la expedición de Escama y protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h1",
+    "skill": "faction",
+    "factionName": "Pluma",
+    "name": "Tirva",
+    "story": "Tirva dirige la expedición de Pluma y descifra señales antiguas."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h2",
+    "skill": "charge",
+    "factionName": "Colmillo",
+    "name": "Gorun",
+    "story": "Gorun dirige la expedición de Colmillo y rescata exploradores perdidos."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h3",
+    "skill": "move",
+    "factionName": "Caparazón",
+    "name": "Feralis",
+    "story": "Feralis dirige la expedición de Caparazón y repara refugios dañados."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h4",
+    "skill": "block",
+    "factionName": "Aleta",
+    "name": "Nokta",
+    "story": "Nokta dirige la expedición de Aleta y busca recursos escasos."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h5",
+    "skill": "power",
+    "factionName": "Espora",
+    "name": "Velun",
+    "story": "Velun dirige la expedición de Espora y vigila fronteras inestables."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h6",
+    "skill": "faction",
+    "factionName": "Escama",
+    "name": "Raska",
+    "story": "Raska dirige la expedición de Escama y guía expediciones nocturnas."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h7",
+    "skill": "charge",
+    "factionName": "Pluma",
+    "name": "Morga",
+    "story": "Morga dirige la expedición de Pluma y mantiene abiertas las rutas."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h8",
+    "skill": "move",
+    "factionName": "Colmillo",
+    "name": "Silvak",
+    "story": "Silvak dirige la expedición de Colmillo y enseña técnicas de supervivencia."
+  },
+  {
+    "universe": "beasts",
+    "type": "heroes",
+    "id": "beasts-h9",
+    "skill": "block",
+    "factionName": "Caparazón",
+    "name": "Druva",
+    "story": "Druva dirige la expedición de Caparazón y protege rutas de evacuación."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b0",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Escama",
+    "name": "Mandíbula lunar",
+    "story": "Mandíbula lunar amenaza los reservas salvajes; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b1",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Pluma",
+    "name": "Ala de tormenta",
+    "story": "Ala de tormenta amenaza los reservas salvajes; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b2",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Colmillo",
+    "name": "Colmillo de obsidiana",
+    "story": "Colmillo de obsidiana amenaza los reservas salvajes; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b3",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Caparazón",
+    "name": "Coraza errante",
+    "story": "Coraza errante amenaza los reservas salvajes; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b4",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Aleta",
+    "name": "Aleta abisal",
+    "story": "Aleta abisal amenaza los reservas salvajes; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b5",
+    "boss": true,
+    "mission": {
+      "min": 35
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Espora",
+    "name": "Espora gigante",
+    "story": "Espora gigante amenaza los reservas salvajes; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b6",
+    "boss": true,
+    "mission": {
+      "min": 36
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Escama",
+    "name": "Garra de niebla",
+    "story": "Garra de niebla amenaza los reservas salvajes; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b7",
+    "boss": true,
+    "mission": {
+      "min": 37
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Pluma",
+    "name": "Cuerno solar",
+    "story": "Cuerno solar amenaza los reservas salvajes; la expedición debe superar su desafío de descarte."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b8",
+    "boss": true,
+    "mission": {
+      "min": 38
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "remove",
+    "factionName": "Colmillo",
+    "name": "Bestia de coral",
+    "story": "Bestia de coral amenaza los reservas salvajes; la expedición debe superar su desafío de pérdida de aliado."
+  },
+  {
+    "universe": "beasts",
+    "type": "bosses",
+    "id": "beasts-b9",
+    "boss": true,
+    "mission": {
+      "min": 39
+    },
+    "threat": 5,
+    "reward": 5000000,
+    "challenge": "discard",
+    "factionName": "Caparazón",
+    "name": "Reina del musgo",
+    "story": "Reina del musgo amenaza los reservas salvajes; la expedición debe superar su desafío de descarte."
+  }
+]

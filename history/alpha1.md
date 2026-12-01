@@ -1,0 +1,2 @@
+# RIFT — Alfa 1
+Base técnica no jugable. Ejecutar `npm test` con Node 18+. Tres universos, configuración sin bloqueos comerciales y estado inicial independiente. La validación de cartas es estructural, no semántica. No incluye cartas definitivas, motor de combate, interfaz ni Firebase. Las banderas de funcionalidades representan disponibilidad comercial prevista, no implementación ni autorización de servidor. Próximo incremento: mazos, preparación determinista y conservación de cartas.

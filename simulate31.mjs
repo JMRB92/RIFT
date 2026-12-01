@@ -1,0 +1,4 @@
+import {start,act,universes} from './engine.mjs';import {choose,integrity} from './audit.mjs';import {writeFileSync} from 'node:fs';
+export function rng(seed){return ()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296}}
+export function simulate(u,n,level,seed,bosses=3){let r=rng(seed),s=start(u,n,r,bosses),steps=0;while(s.status==='playing'&&steps<500){s=act(s,choose(s,r,level,0),r);integrity(s);steps++}return {u,n,level,seed,bosses,steps,status:s.status,reward:s.reward}}
+if(process.argv[1]?.endsWith('simulate31.mjs')&&process.argv[2]){let rows=[];for(const u of universes)for(let n=1;n<=5;n++)for(let level=0;level<3;level++)for(let seed=1;seed<=2;seed++)rows.push(simulate(u,n,level,seed,seed===1?0:3));writeFileSync(process.argv[2],JSON.stringify(rows,null,2));console.log(rows.length, Object.fromEntries(['won','lost','exhausted','playing'].map(k=>[k,rows.filter(r=>r.status===k).length])));}

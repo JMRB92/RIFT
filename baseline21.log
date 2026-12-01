@@ -1,0 +1,3040 @@
+TAP version 13
+# Subtest: elemental pareja move/move
+ok 1 - elemental pareja move/move
+  ---
+  duration_ms: 8.107874
+  type: 'test'
+  ...
+# Subtest: elemental pareja move/recruit
+ok 2 - elemental pareja move/recruit
+  ---
+  duration_ms: 3.387279
+  type: 'test'
+  ...
+# Subtest: elemental pareja move/exchange
+ok 3 - elemental pareja move/exchange
+  ---
+  duration_ms: 1.483854
+  type: 'test'
+  ...
+# Subtest: elemental pareja move/block
+ok 4 - elemental pareja move/block
+  ---
+  duration_ms: 1.391154
+  type: 'test'
+  ...
+# Subtest: elemental pareja move/charge
+ok 5 - elemental pareja move/charge
+  ---
+  duration_ms: 2.197488
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/move
+ok 6 - elemental pareja recruit/move
+  ---
+  duration_ms: 1.853049
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/recruit
+ok 7 - elemental pareja recruit/recruit
+  ---
+  duration_ms: 1.879259
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/exchange
+ok 8 - elemental pareja recruit/exchange
+  ---
+  duration_ms: 1.826149
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/block
+ok 9 - elemental pareja recruit/block
+  ---
+  duration_ms: 2.350989
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/charge
+ok 10 - elemental pareja recruit/charge
+  ---
+  duration_ms: 2.100211
+  type: 'test'
+  ...
+# Subtest: elemental pareja exchange/move
+ok 11 - elemental pareja exchange/move
+  ---
+  duration_ms: 1.52118
+  type: 'test'
+  ...
+# Subtest: elemental pareja exchange/recruit
+ok 12 - elemental pareja exchange/recruit
+  ---
+  duration_ms: 1.342521
+  type: 'test'
+  ...
+# Subtest: elemental pareja exchange/exchange
+ok 13 - elemental pareja exchange/exchange
+  ---
+  duration_ms: 1.839809
+  type: 'test'
+  ...
+# Subtest: elemental pareja exchange/block
+ok 14 - elemental pareja exchange/block
+  ---
+  duration_ms: 2.702058
+  type: 'test'
+  ...
+# Subtest: elemental pareja exchange/charge
+ok 15 - elemental pareja exchange/charge
+  ---
+  duration_ms: 2.450168
+  type: 'test'
+  ...
+# Subtest: elemental pareja block/move
+ok 16 - elemental pareja block/move
+  ---
+  duration_ms: 3.562543
+  type: 'test'
+  ...
+# Subtest: elemental pareja block/recruit
+ok 17 - elemental pareja block/recruit
+  ---
+  duration_ms: 1.537495
+  type: 'test'
+  ...
+# Subtest: elemental pareja block/exchange
+ok 18 - elemental pareja block/exchange
+  ---
+  duration_ms: 1.225645
+  type: 'test'
+  ...
+# Subtest: elemental pareja block/block
+ok 19 - elemental pareja block/block
+  ---
+  duration_ms: 1.216802
+  type: 'test'
+  ...
+# Subtest: elemental pareja block/charge
+ok 20 - elemental pareja block/charge
+  ---
+  duration_ms: 1.268219
+  type: 'test'
+  ...
+# Subtest: elemental pareja charge/move
+ok 21 - elemental pareja charge/move
+  ---
+  duration_ms: 1.259085
+  type: 'test'
+  ...
+# Subtest: elemental pareja charge/recruit
+ok 22 - elemental pareja charge/recruit
+  ---
+  duration_ms: 1.233717
+  type: 'test'
+  ...
+# Subtest: elemental pareja charge/exchange
+ok 23 - elemental pareja charge/exchange
+  ---
+  duration_ms: 1.672719
+  type: 'test'
+  ...
+# Subtest: elemental pareja charge/block
+ok 24 - elemental pareja charge/block
+  ---
+  duration_ms: 1.234348
+  type: 'test'
+  ...
+# Subtest: elemental pareja charge/charge
+ok 25 - elemental pareja charge/charge
+  ---
+  duration_ms: 1.232445
+  type: 'test'
+  ...
+# Subtest: multiverse pareja move/move
+ok 26 - multiverse pareja move/move
+  ---
+  duration_ms: 1.055359
+  type: 'test'
+  ...
+# Subtest: multiverse pareja move/recruit
+ok 27 - multiverse pareja move/recruit
+  ---
+  duration_ms: 1.250212
+  type: 'test'
+  ...
+# Subtest: multiverse pareja move/exchange
+ok 28 - multiverse pareja move/exchange
+  ---
+  duration_ms: 1.487579
+  type: 'test'
+  ...
+# Subtest: multiverse pareja move/block
+ok 29 - multiverse pareja move/block
+  ---
+  duration_ms: 1.359366
+  type: 'test'
+  ...
+# Subtest: multiverse pareja move/charge
+ok 30 - multiverse pareja move/charge
+  ---
+  duration_ms: 1.848182
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/move
+ok 31 - multiverse pareja recruit/move
+  ---
+  duration_ms: 0.834887
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/recruit
+ok 32 - multiverse pareja recruit/recruit
+  ---
+  duration_ms: 0.825172
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/exchange
+ok 33 - multiverse pareja recruit/exchange
+  ---
+  duration_ms: 0.800685
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/block
+ok 34 - multiverse pareja recruit/block
+  ---
+  duration_ms: 0.895989
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/charge
+ok 35 - multiverse pareja recruit/charge
+  ---
+  duration_ms: 0.806614
+  type: 'test'
+  ...
+# Subtest: multiverse pareja exchange/move
+ok 36 - multiverse pareja exchange/move
+  ---
+  duration_ms: 1.350603
+  type: 'test'
+  ...
+# Subtest: multiverse pareja exchange/recruit
+ok 37 - multiverse pareja exchange/recruit
+  ---
+  duration_ms: 1.154809
+  type: 'test'
+  ...
+# Subtest: multiverse pareja exchange/exchange
+ok 38 - multiverse pareja exchange/exchange
+  ---
+  duration_ms: 2.433232
+  type: 'test'
+  ...
+# Subtest: multiverse pareja exchange/block
+ok 39 - multiverse pareja exchange/block
+  ---
+  duration_ms: 1.144173
+  type: 'test'
+  ...
+# Subtest: multiverse pareja exchange/charge
+ok 40 - multiverse pareja exchange/charge
+  ---
+  duration_ms: 1.382291
+  type: 'test'
+  ...
+# Subtest: multiverse pareja block/move
+ok 41 - multiverse pareja block/move
+  ---
+  duration_ms: 1.161648
+  type: 'test'
+  ...
+# Subtest: multiverse pareja block/recruit
+ok 42 - multiverse pareja block/recruit
+  ---
+  duration_ms: 1.132635
+  type: 'test'
+  ...
+# Subtest: multiverse pareja block/exchange
+ok 43 - multiverse pareja block/exchange
+  ---
+  duration_ms: 1.144924
+  type: 'test'
+  ...
+# Subtest: multiverse pareja block/block
+ok 44 - multiverse pareja block/block
+  ---
+  duration_ms: 1.12233
+  type: 'test'
+  ...
+# Subtest: multiverse pareja block/charge
+ok 45 - multiverse pareja block/charge
+  ---
+  duration_ms: 1.519668
+  type: 'test'
+  ...
+# Subtest: multiverse pareja charge/move
+ok 46 - multiverse pareja charge/move
+  ---
+  duration_ms: 1.115209
+  type: 'test'
+  ...
+# Subtest: multiverse pareja charge/recruit
+ok 47 - multiverse pareja charge/recruit
+  ---
+  duration_ms: 1.123691
+  type: 'test'
+  ...
+# Subtest: multiverse pareja charge/exchange
+ok 48 - multiverse pareja charge/exchange
+  ---
+  duration_ms: 1.198423
+  type: 'test'
+  ...
+# Subtest: multiverse pareja charge/block
+ok 49 - multiverse pareja charge/block
+  ---
+  duration_ms: 1.181338
+  type: 'test'
+  ...
+# Subtest: multiverse pareja charge/charge
+ok 50 - multiverse pareja charge/charge
+  ---
+  duration_ms: 1.191935
+  type: 'test'
+  ...
+# Subtest: beasts pareja move/move
+ok 51 - beasts pareja move/move
+  ---
+  duration_ms: 1.199085
+  type: 'test'
+  ...
+# Subtest: beasts pareja move/recruit
+ok 52 - beasts pareja move/recruit
+  ---
+  duration_ms: 1.456893
+  type: 'test'
+  ...
+# Subtest: beasts pareja move/exchange
+ok 53 - beasts pareja move/exchange
+  ---
+  duration_ms: 1.15626
+  type: 'test'
+  ...
+# Subtest: beasts pareja move/block
+ok 54 - beasts pareja move/block
+  ---
+  duration_ms: 1.170231
+  type: 'test'
+  ...
+# Subtest: beasts pareja move/charge
+ok 55 - beasts pareja move/charge
+  ---
+  duration_ms: 1.108368
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/move
+ok 56 - beasts pareja recruit/move
+  ---
+  duration_ms: 0.7906
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/recruit
+ok 57 - beasts pareja recruit/recruit
+  ---
+  duration_ms: 0.743669
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/exchange
+ok 58 - beasts pareja recruit/exchange
+  ---
+  duration_ms: 0.734165
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/block
+ok 59 - beasts pareja recruit/block
+  ---
+  duration_ms: 0.787285
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/charge
+ok 60 - beasts pareja recruit/charge
+  ---
+  duration_ms: 0.7707
+  type: 'test'
+  ...
+# Subtest: beasts pareja exchange/move
+ok 61 - beasts pareja exchange/move
+  ---
+  duration_ms: 1.526348
+  type: 'test'
+  ...
+# Subtest: beasts pareja exchange/recruit
+ok 62 - beasts pareja exchange/recruit
+  ---
+  duration_ms: 1.209731
+  type: 'test'
+  ...
+# Subtest: beasts pareja exchange/exchange
+ok 63 - beasts pareja exchange/exchange
+  ---
+  duration_ms: 1.161118
+  type: 'test'
+  ...
+# Subtest: beasts pareja exchange/block
+ok 64 - beasts pareja exchange/block
+  ---
+  duration_ms: 1.163422
+  type: 'test'
+  ...
+# Subtest: beasts pareja exchange/charge
+ok 65 - beasts pareja exchange/charge
+  ---
+  duration_ms: 1.207598
+  type: 'test'
+  ...
+# Subtest: beasts pareja block/move
+ok 66 - beasts pareja block/move
+  ---
+  duration_ms: 1.27494
+  type: 'test'
+  ...
+# Subtest: beasts pareja block/recruit
+ok 67 - beasts pareja block/recruit
+  ---
+  duration_ms: 1.218224
+  type: 'test'
+  ...
+# Subtest: beasts pareja block/exchange
+ok 68 - beasts pareja block/exchange
+  ---
+  duration_ms: 1.479828
+  type: 'test'
+  ...
+# Subtest: beasts pareja block/block
+ok 69 - beasts pareja block/block
+  ---
+  duration_ms: 1.274739
+  type: 'test'
+  ...
+# Subtest: beasts pareja block/charge
+ok 70 - beasts pareja block/charge
+  ---
+  duration_ms: 1.209711
+  type: 'test'
+  ...
+# Subtest: beasts pareja charge/move
+ok 71 - beasts pareja charge/move
+  ---
+  duration_ms: 1.202059
+  type: 'test'
+  ...
+# Subtest: beasts pareja charge/recruit
+ok 72 - beasts pareja charge/recruit
+  ---
+  duration_ms: 1.233547
+  type: 'test'
+  ...
+# Subtest: beasts pareja charge/exchange
+ok 73 - beasts pareja charge/exchange
+  ---
+  duration_ms: 1.175209
+  type: 'test'
+  ...
+# Subtest: beasts pareja charge/block
+ok 74 - beasts pareja charge/block
+  ---
+  duration_ms: 1.223192
+  type: 'test'
+  ...
+# Subtest: beasts pareja charge/charge
+ok 75 - beasts pareja charge/charge
+  ---
+  duration_ms: 1.650915
+  type: 'test'
+  ...
+# Subtest: elemental 1 amenaza dado y transición
+ok 76 - elemental 1 amenaza dado y transición
+  ---
+  duration_ms: 1.358024
+  type: 'test'
+  ...
+# Subtest: elemental 2 amenaza dado y transición
+ok 77 - elemental 2 amenaza dado y transición
+  ---
+  duration_ms: 1.039945
+  type: 'test'
+  ...
+# Subtest: elemental 3 amenaza dado y transición
+ok 78 - elemental 3 amenaza dado y transición
+  ---
+  duration_ms: 1.035719
+  type: 'test'
+  ...
+# Subtest: elemental 4 amenaza dado y transición
+ok 79 - elemental 4 amenaza dado y transición
+  ---
+  duration_ms: 1.018864
+  type: 'test'
+  ...
+# Subtest: elemental 5 amenaza dado y transición
+ok 80 - elemental 5 amenaza dado y transición
+  ---
+  duration_ms: 1.000556
+  type: 'test'
+  ...
+# Subtest: multiverse 1 amenaza dado y transición
+ok 81 - multiverse 1 amenaza dado y transición
+  ---
+  duration_ms: 0.981217
+  type: 'test'
+  ...
+# Subtest: multiverse 2 amenaza dado y transición
+ok 82 - multiverse 2 amenaza dado y transición
+  ---
+  duration_ms: 0.868767
+  type: 'test'
+  ...
+# Subtest: multiverse 3 amenaza dado y transición
+ok 83 - multiverse 3 amenaza dado y transición
+  ---
+  duration_ms: 0.91054
+  type: 'test'
+  ...
+# Subtest: multiverse 4 amenaza dado y transición
+ok 84 - multiverse 4 amenaza dado y transición
+  ---
+  duration_ms: 0.929449
+  type: 'test'
+  ...
+# Subtest: multiverse 5 amenaza dado y transición
+ok 85 - multiverse 5 amenaza dado y transición
+  ---
+  duration_ms: 1.038654
+  type: 'test'
+  ...
+# Subtest: beasts 1 amenaza dado y transición
+ok 86 - beasts 1 amenaza dado y transición
+  ---
+  duration_ms: 1.001278
+  type: 'test'
+  ...
+# Subtest: beasts 2 amenaza dado y transición
+ok 87 - beasts 2 amenaza dado y transición
+  ---
+  duration_ms: 0.972424
+  type: 'test'
+  ...
+# Subtest: beasts 3 amenaza dado y transición
+ok 88 - beasts 3 amenaza dado y transición
+  ---
+  duration_ms: 1.004492
+  type: 'test'
+  ...
+# Subtest: beasts 4 amenaza dado y transición
+ok 89 - beasts 4 amenaza dado y transición
+  ---
+  duration_ms: 1.46104
+  type: 'test'
+  ...
+# Subtest: beasts 5 amenaza dado y transición
+ok 90 - beasts 5 amenaza dado y transición
+  ---
+  duration_ms: 1.022679
+  type: 'test'
+  ...
+# Subtest: elemental ciclo triple
+ok 91 - elemental ciclo triple
+  ---
+  duration_ms: 0.792222
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo triple
+ok 92 - multiverse ciclo triple
+  ---
+  duration_ms: 0.586733
+  type: 'test'
+  ...
+# Subtest: beasts ciclo triple
+ok 93 - beasts ciclo triple
+  ---
+  duration_ms: 0.558321
+  type: 'test'
+  ...
+# Subtest: elemental habilidad move + héroe power
+ok 94 - elemental habilidad move + héroe power
+  ---
+  duration_ms: 6.478772
+  type: 'test'
+  ...
+# Subtest: elemental habilidad move + héroe faction
+ok 95 - elemental habilidad move + héroe faction
+  ---
+  duration_ms: 1.058273
+  type: 'test'
+  ...
+# Subtest: elemental habilidad move + héroe charge
+ok 96 - elemental habilidad move + héroe charge
+  ---
+  duration_ms: 2.603619
+  type: 'test'
+  ...
+# Subtest: elemental habilidad move + héroe move
+ok 97 - elemental habilidad move + héroe move
+  ---
+  duration_ms: 1.121769
+  type: 'test'
+  ...
+# Subtest: elemental habilidad move + héroe block
+ok 98 - elemental habilidad move + héroe block
+  ---
+  duration_ms: 0.855668
+  type: 'test'
+  ...
+# Subtest: elemental habilidad recruit + héroe power
+ok 99 - elemental habilidad recruit + héroe power
+  ---
+  duration_ms: 0.809518
+  type: 'test'
+  ...
+# Subtest: elemental habilidad recruit + héroe faction
+ok 100 - elemental habilidad recruit + héroe faction
+  ---
+  duration_ms: 1.066496
+  type: 'test'
+  ...
+# Subtest: elemental habilidad recruit + héroe charge
+ok 101 - elemental habilidad recruit + héroe charge
+  ---
+  duration_ms: 1.658196
+  type: 'test'
+  ...
+# Subtest: elemental habilidad recruit + héroe move
+ok 102 - elemental habilidad recruit + héroe move
+  ---
+  duration_ms: 2.199501
+  type: 'test'
+  ...
+# Subtest: elemental habilidad recruit + héroe block
+ok 103 - elemental habilidad recruit + héroe block
+  ---
+  duration_ms: 2.148754
+  type: 'test'
+  ...
+# Subtest: elemental habilidad exchange + héroe power
+ok 104 - elemental habilidad exchange + héroe power
+  ---
+  duration_ms: 1.916915
+  type: 'test'
+  ...
+# Subtest: elemental habilidad exchange + héroe faction
+ok 105 - elemental habilidad exchange + héroe faction
+  ---
+  duration_ms: 2.229786
+  type: 'test'
+  ...
+# Subtest: elemental habilidad exchange + héroe charge
+ok 106 - elemental habilidad exchange + héroe charge
+  ---
+  duration_ms: 0.809088
+  type: 'test'
+  ...
+# Subtest: elemental habilidad exchange + héroe move
+ok 107 - elemental habilidad exchange + héroe move
+  ---
+  duration_ms: 0.721116
+  type: 'test'
+  ...
+# Subtest: elemental habilidad exchange + héroe block
+ok 108 - elemental habilidad exchange + héroe block
+  ---
+  duration_ms: 0.754445
+  type: 'test'
+  ...
+# Subtest: elemental habilidad block + héroe power
+ok 109 - elemental habilidad block + héroe power
+  ---
+  duration_ms: 0.785182
+  type: 'test'
+  ...
+# Subtest: elemental habilidad block + héroe faction
+ok 110 - elemental habilidad block + héroe faction
+  ---
+  duration_ms: 1.333447
+  type: 'test'
+  ...
+# Subtest: elemental habilidad block + héroe charge
+ok 111 - elemental habilidad block + héroe charge
+  ---
+  duration_ms: 1.558065
+  type: 'test'
+  ...
+# Subtest: elemental habilidad block + héroe move
+ok 112 - elemental habilidad block + héroe move
+  ---
+  duration_ms: 1.526417
+  type: 'test'
+  ...
+# Subtest: elemental habilidad block + héroe block
+ok 113 - elemental habilidad block + héroe block
+  ---
+  duration_ms: 1.537685
+  type: 'test'
+  ...
+# Subtest: elemental habilidad charge + héroe power
+ok 114 - elemental habilidad charge + héroe power
+  ---
+  duration_ms: 1.554179
+  type: 'test'
+  ...
+# Subtest: elemental habilidad charge + héroe faction
+ok 115 - elemental habilidad charge + héroe faction
+  ---
+  duration_ms: 1.305685
+  type: 'test'
+  ...
+# Subtest: elemental habilidad charge + héroe charge
+ok 116 - elemental habilidad charge + héroe charge
+  ---
+  duration_ms: 0.889679
+  type: 'test'
+  ...
+# Subtest: elemental habilidad charge + héroe move
+ok 117 - elemental habilidad charge + héroe move
+  ---
+  duration_ms: 0.758772
+  type: 'test'
+  ...
+# Subtest: elemental habilidad charge + héroe block
+ok 118 - elemental habilidad charge + héroe block
+  ---
+  duration_ms: 0.73054
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad move + héroe power
+ok 119 - multiverse habilidad move + héroe power
+  ---
+  duration_ms: 0.732553
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad move + héroe faction
+ok 120 - multiverse habilidad move + héroe faction
+  ---
+  duration_ms: 0.736628
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad move + héroe charge
+ok 121 - multiverse habilidad move + héroe charge
+  ---
+  duration_ms: 1.80709
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad move + héroe move
+ok 122 - multiverse habilidad move + héroe move
+  ---
+  duration_ms: 0.740084
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad move + héroe block
+ok 123 - multiverse habilidad move + héroe block
+  ---
+  duration_ms: 0.774686
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad recruit + héroe power
+ok 124 - multiverse habilidad recruit + héroe power
+  ---
+  duration_ms: 0.734296
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad recruit + héroe faction
+ok 125 - multiverse habilidad recruit + héroe faction
+  ---
+  duration_ms: 0.727425
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad recruit + héroe charge
+ok 126 - multiverse habilidad recruit + héroe charge
+  ---
+  duration_ms: 0.691401
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad recruit + héroe move
+ok 127 - multiverse habilidad recruit + héroe move
+  ---
+  duration_ms: 0.775257
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad recruit + héroe block
+ok 128 - multiverse habilidad recruit + héroe block
+  ---
+  duration_ms: 0.723259
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad exchange + héroe power
+ok 129 - multiverse habilidad exchange + héroe power
+  ---
+  duration_ms: 0.754005
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad exchange + héroe faction
+ok 130 - multiverse habilidad exchange + héroe faction
+  ---
+  duration_ms: 0.715608
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad exchange + héroe charge
+ok 131 - multiverse habilidad exchange + héroe charge
+  ---
+  duration_ms: 0.7439
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad exchange + héroe move
+ok 132 - multiverse habilidad exchange + héroe move
+  ---
+  duration_ms: 0.719724
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad exchange + héroe block
+ok 133 - multiverse habilidad exchange + héroe block
+  ---
+  duration_ms: 0.889339
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad block + héroe power
+ok 134 - multiverse habilidad block + héroe power
+  ---
+  duration_ms: 1.60128
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad block + héroe faction
+ok 135 - multiverse habilidad block + héroe faction
+  ---
+  duration_ms: 0.73723
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad block + héroe charge
+ok 136 - multiverse habilidad block + héroe charge
+  ---
+  duration_ms: 0.755036
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad block + héroe move
+ok 137 - multiverse habilidad block + héroe move
+  ---
+  duration_ms: 0.719853
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad block + héroe block
+ok 138 - multiverse habilidad block + héroe block
+  ---
+  duration_ms: 0.867075
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad charge + héroe power
+ok 139 - multiverse habilidad charge + héroe power
+  ---
+  duration_ms: 0.658351
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad charge + héroe faction
+ok 140 - multiverse habilidad charge + héroe faction
+  ---
+  duration_ms: 0.716228
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad charge + héroe charge
+ok 141 - multiverse habilidad charge + héroe charge
+  ---
+  duration_ms: 0.752122
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad charge + héroe move
+ok 142 - multiverse habilidad charge + héroe move
+  ---
+  duration_ms: 0.700855
+  type: 'test'
+  ...
+# Subtest: multiverse habilidad charge + héroe block
+ok 143 - multiverse habilidad charge + héroe block
+  ---
+  duration_ms: 0.676098
+  type: 'test'
+  ...
+# Subtest: beasts habilidad move + héroe power
+ok 144 - beasts habilidad move + héroe power
+  ---
+  duration_ms: 0.736919
+  type: 'test'
+  ...
+# Subtest: beasts habilidad move + héroe faction
+ok 145 - beasts habilidad move + héroe faction
+  ---
+  duration_ms: 1.234538
+  type: 'test'
+  ...
+# Subtest: beasts habilidad move + héroe charge
+ok 146 - beasts habilidad move + héroe charge
+  ---
+  duration_ms: 0.700274
+  type: 'test'
+  ...
+# Subtest: beasts habilidad move + héroe move
+ok 147 - beasts habilidad move + héroe move
+  ---
+  duration_ms: 0.726313
+  type: 'test'
+  ...
+# Subtest: beasts habilidad move + héroe block
+ok 148 - beasts habilidad move + héroe block
+  ---
+  duration_ms: 0.682287
+  type: 'test'
+  ...
+# Subtest: beasts habilidad recruit + héroe power
+ok 149 - beasts habilidad recruit + héroe power
+  ---
+  duration_ms: 0.772653
+  type: 'test'
+  ...
+# Subtest: beasts habilidad recruit + héroe faction
+ok 150 - beasts habilidad recruit + héroe faction
+  ---
+  duration_ms: 0.685893
+  type: 'test'
+  ...
+# Subtest: beasts habilidad recruit + héroe charge
+ok 151 - beasts habilidad recruit + héroe charge
+  ---
+  duration_ms: 0.687495
+  type: 'test'
+  ...
+# Subtest: beasts habilidad recruit + héroe move
+ok 152 - beasts habilidad recruit + héroe move
+  ---
+  duration_ms: 0.383998
+  type: 'test'
+  ...
+# Subtest: beasts habilidad recruit + héroe block
+ok 153 - beasts habilidad recruit + héroe block
+  ---
+  duration_ms: 0.506873
+  type: 'test'
+  ...
+# Subtest: beasts habilidad exchange + héroe power
+ok 154 - beasts habilidad exchange + héroe power
+  ---
+  duration_ms: 0.66414
+  type: 'test'
+  ...
+# Subtest: beasts habilidad exchange + héroe faction
+ok 155 - beasts habilidad exchange + héroe faction
+  ---
+  duration_ms: 0.753985
+  type: 'test'
+  ...
+# Subtest: beasts habilidad exchange + héroe charge
+ok 156 - beasts habilidad exchange + héroe charge
+  ---
+  duration_ms: 1.29482
+  type: 'test'
+  ...
+# Subtest: beasts habilidad exchange + héroe move
+ok 157 - beasts habilidad exchange + héroe move
+  ---
+  duration_ms: 0.690379
+  type: 'test'
+  ...
+# Subtest: beasts habilidad exchange + héroe block
+ok 158 - beasts habilidad exchange + héroe block
+  ---
+  duration_ms: 0.705873
+  type: 'test'
+  ...
+# Subtest: beasts habilidad block + héroe power
+ok 159 - beasts habilidad block + héroe power
+  ---
+  duration_ms: 0.700685
+  type: 'test'
+  ...
+# Subtest: beasts habilidad block + héroe faction
+ok 160 - beasts habilidad block + héroe faction
+  ---
+  duration_ms: 0.674034
+  type: 'test'
+  ...
+# Subtest: beasts habilidad block + héroe charge
+ok 161 - beasts habilidad block + héroe charge
+  ---
+  duration_ms: 0.700144
+  type: 'test'
+  ...
+# Subtest: beasts habilidad block + héroe move
+ok 162 - beasts habilidad block + héroe move
+  ---
+  duration_ms: 0.691521
+  type: 'test'
+  ...
+# Subtest: beasts habilidad block + héroe block
+ok 163 - beasts habilidad block + héroe block
+  ---
+  duration_ms: 0.646053
+  type: 'test'
+  ...
+# Subtest: beasts habilidad charge + héroe power
+ok 164 - beasts habilidad charge + héroe power
+  ---
+  duration_ms: 0.674646
+  type: 'test'
+  ...
+# Subtest: beasts habilidad charge + héroe faction
+ok 165 - beasts habilidad charge + héroe faction
+  ---
+  duration_ms: 0.734997
+  type: 'test'
+  ...
+# Subtest: beasts habilidad charge + héroe charge
+ok 166 - beasts habilidad charge + héroe charge
+  ---
+  duration_ms: 0.697109
+  type: 'test'
+  ...
+# Subtest: beasts habilidad charge + héroe move
+ok 167 - beasts habilidad charge + héroe move
+  ---
+  duration_ms: 1.139045
+  type: 'test'
+  ...
+# Subtest: beasts habilidad charge + héroe block
+ok 168 - beasts habilidad charge + héroe block
+  ---
+  duration_ms: 0.680003
+  type: 'test'
+  ...
+# Subtest: elemental desafío real remove
+ok 169 - elemental desafío real remove
+  ---
+  duration_ms: 2.419151
+  type: 'test'
+  ...
+# Subtest: elemental desafío real discard
+ok 170 - elemental desafío real discard
+  ---
+  duration_ms: 1.014376
+  type: 'test'
+  ...
+# Subtest: multiverse desafío real remove
+ok 171 - multiverse desafío real remove
+  ---
+  duration_ms: 1.125805
+  type: 'test'
+  ...
+# Subtest: multiverse desafío real discard
+ok 172 - multiverse desafío real discard
+  ---
+  duration_ms: 1.031582
+  type: 'test'
+  ...
+# Subtest: beasts desafío real remove
+ok 173 - beasts desafío real remove
+  ---
+  duration_ms: 0.966565
+  type: 'test'
+  ...
+# Subtest: beasts desafío real discard
+ok 174 - beasts desafío real discard
+  ---
+  duration_ms: 0.945042
+  type: 'test'
+  ...
+# Subtest: elemental caducidad terminal victoria
+ok 175 - elemental caducidad terminal victoria
+  ---
+  duration_ms: 0.745862
+  type: 'test'
+  ...
+# Subtest: multiverse caducidad terminal victoria
+ok 176 - multiverse caducidad terminal victoria
+  ---
+  duration_ms: 0.61778
+  type: 'test'
+  ...
+# Subtest: beasts caducidad terminal victoria
+ok 177 - beasts caducidad terminal victoria
+  ---
+  duration_ms: 1.1163
+  type: 'test'
+  ...
+# Subtest: elemental ciclo de cinco héroes
+ok 178 - elemental ciclo de cinco héroes
+  ---
+  duration_ms: 1.851116
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo de cinco héroes
+ok 179 - multiverse ciclo de cinco héroes
+  ---
+  duration_ms: 1.180497
+  type: 'test'
+  ...
+# Subtest: beasts ciclo de cinco héroes
+ok 180 - beasts ciclo de cinco héroes
+  ---
+  duration_ms: 1.10983
+  type: 'test'
+  ...
+# Subtest: elemental caducidad terminal lost
+ok 181 - elemental caducidad terminal lost
+  ---
+  duration_ms: 0.518281
+  type: 'test'
+  ...
+# Subtest: elemental caducidad terminal exhausted
+ok 182 - elemental caducidad terminal exhausted
+  ---
+  duration_ms: 0.392872
+  type: 'test'
+  ...
+# Subtest: multiverse caducidad terminal lost
+ok 183 - multiverse caducidad terminal lost
+  ---
+  duration_ms: 0.559272
+  type: 'test'
+  ...
+# Subtest: multiverse caducidad terminal exhausted
+ok 184 - multiverse caducidad terminal exhausted
+  ---
+  duration_ms: 0.422116
+  type: 'test'
+  ...
+# Subtest: beasts caducidad terminal lost
+ok 185 - beasts caducidad terminal lost
+  ---
+  duration_ms: 0.356006
+  type: 'test'
+  ...
+# Subtest: beasts caducidad terminal exhausted
+ok 186 - beasts caducidad terminal exhausted
+  ---
+  duration_ms: 0.536377
+  type: 'test'
+  ...
+# Subtest: elemental inversa power/move
+ok 187 - elemental inversa power/move
+  ---
+  duration_ms: 5.630084
+  type: 'test'
+  ...
+# Subtest: elemental inversa faction/move
+ok 188 - elemental inversa faction/move
+  ---
+  duration_ms: 0.5444
+  type: 'test'
+  ...
+# Subtest: elemental inversa charge/move
+ok 189 - elemental inversa charge/move
+  ---
+  duration_ms: 0.621665
+  type: 'test'
+  ...
+# Subtest: elemental inversa move/move
+ok 190 - elemental inversa move/move
+  ---
+  duration_ms: 1.075579
+  type: 'test'
+  ...
+# Subtest: elemental inversa block/move
+ok 191 - elemental inversa block/move
+  ---
+  duration_ms: 0.881146
+  type: 'test'
+  ...
+# Subtest: elemental inversa power/recruit
+ok 192 - elemental inversa power/recruit
+  ---
+  duration_ms: 0.868558
+  type: 'test'
+  ...
+# Subtest: elemental inversa faction/recruit
+ok 193 - elemental inversa faction/recruit
+  ---
+  duration_ms: 1.207789
+  type: 'test'
+  ...
+# Subtest: elemental inversa charge/recruit
+ok 194 - elemental inversa charge/recruit
+  ---
+  duration_ms: 0.921187
+  type: 'test'
+  ...
+# Subtest: elemental inversa move/recruit
+ok 195 - elemental inversa move/recruit
+  ---
+  duration_ms: 5.213287
+  type: 'test'
+  ...
+# Subtest: elemental inversa block/recruit
+ok 196 - elemental inversa block/recruit
+  ---
+  duration_ms: 4.227223
+  type: 'test'
+  ...
+# Subtest: elemental inversa power/exchange
+ok 197 - elemental inversa power/exchange
+  ---
+  duration_ms: 0.490308
+  type: 'test'
+  ...
+# Subtest: elemental inversa faction/exchange
+ok 198 - elemental inversa faction/exchange
+  ---
+  duration_ms: 0.341354
+  type: 'test'
+  ...
+# Subtest: elemental inversa charge/exchange
+ok 199 - elemental inversa charge/exchange
+  ---
+  duration_ms: 0.313442
+  type: 'test'
+  ...
+# Subtest: elemental inversa move/exchange
+ok 200 - elemental inversa move/exchange
+  ---
+  duration_ms: 0.568566
+  type: 'test'
+  ...
+# Subtest: elemental inversa block/exchange
+ok 201 - elemental inversa block/exchange
+  ---
+  duration_ms: 2.871102
+  type: 'test'
+  ...
+# Subtest: elemental inversa power/block
+ok 202 - elemental inversa power/block
+  ---
+  duration_ms: 0.847826
+  type: 'test'
+  ...
+# Subtest: elemental inversa faction/block
+ok 203 - elemental inversa faction/block
+  ---
+  duration_ms: 0.843369
+  type: 'test'
+  ...
+# Subtest: elemental inversa charge/block
+ok 204 - elemental inversa charge/block
+  ---
+  duration_ms: 0.772372
+  type: 'test'
+  ...
+# Subtest: elemental inversa move/block
+ok 205 - elemental inversa move/block
+  ---
+  duration_ms: 4.870081
+  type: 'test'
+  ...
+# Subtest: elemental inversa block/block
+ok 206 - elemental inversa block/block
+  ---
+  duration_ms: 2.27196
+  type: 'test'
+  ...
+# Subtest: elemental inversa power/charge
+ok 207 - elemental inversa power/charge
+  ---
+  duration_ms: 0.370457
+  type: 'test'
+  ...
+# Subtest: elemental inversa faction/charge
+ok 208 - elemental inversa faction/charge
+  ---
+  duration_ms: 0.320943
+  type: 'test'
+  ...
+# Subtest: elemental inversa charge/charge
+ok 209 - elemental inversa charge/charge
+  ---
+  duration_ms: 0.380413
+  type: 'test'
+  ...
+# Subtest: elemental inversa move/charge
+ok 210 - elemental inversa move/charge
+  ---
+  duration_ms: 0.314374
+  type: 'test'
+  ...
+# Subtest: elemental inversa block/charge
+ok 211 - elemental inversa block/charge
+  ---
+  duration_ms: 0.298059
+  type: 'test'
+  ...
+# Subtest: multiverse inversa power/move
+ok 212 - multiverse inversa power/move
+  ---
+  duration_ms: 2.426953
+  type: 'test'
+  ...
+# Subtest: multiverse inversa faction/move
+ok 213 - multiverse inversa faction/move
+  ---
+  duration_ms: 0.325189
+  type: 'test'
+  ...
+# Subtest: multiverse inversa charge/move
+ok 214 - multiverse inversa charge/move
+  ---
+  duration_ms: 0.474024
+  type: 'test'
+  ...
+# Subtest: multiverse inversa move/move
+ok 215 - multiverse inversa move/move
+  ---
+  duration_ms: 0.31222
+  type: 'test'
+  ...
+# Subtest: multiverse inversa block/move
+ok 216 - multiverse inversa block/move
+  ---
+  duration_ms: 0.307693
+  type: 'test'
+  ...
+# Subtest: multiverse inversa power/recruit
+ok 217 - multiverse inversa power/recruit
+  ---
+  duration_ms: 2.618001
+  type: 'test'
+  ...
+# Subtest: multiverse inversa faction/recruit
+ok 218 - multiverse inversa faction/recruit
+  ---
+  duration_ms: 0.847115
+  type: 'test'
+  ...
+# Subtest: multiverse inversa charge/recruit
+ok 219 - multiverse inversa charge/recruit
+  ---
+  duration_ms: 0.318579
+  type: 'test'
+  ...
+# Subtest: multiverse inversa move/recruit
+ok 220 - multiverse inversa move/recruit
+  ---
+  duration_ms: 0.302846
+  type: 'test'
+  ...
+# Subtest: multiverse inversa block/recruit
+ok 221 - multiverse inversa block/recruit
+  ---
+  duration_ms: 3.608202
+  type: 'test'
+  ...
+# Subtest: multiverse inversa power/exchange
+ok 222 - multiverse inversa power/exchange
+  ---
+  duration_ms: 0.306792
+  type: 'test'
+  ...
+# Subtest: multiverse inversa faction/exchange
+ok 223 - multiverse inversa faction/exchange
+  ---
+  duration_ms: 0.343027
+  type: 'test'
+  ...
+# Subtest: multiverse inversa charge/exchange
+ok 224 - multiverse inversa charge/exchange
+  ---
+  duration_ms: 0.308685
+  type: 'test'
+  ...
+# Subtest: multiverse inversa move/exchange
+ok 225 - multiverse inversa move/exchange
+  ---
+  duration_ms: 0.290768
+  type: 'test'
+  ...
+# Subtest: multiverse inversa block/exchange
+ok 226 - multiverse inversa block/exchange
+  ---
+  duration_ms: 0.320412
+  type: 'test'
+  ...
+# Subtest: multiverse inversa power/block
+ok 227 - multiverse inversa power/block
+  ---
+  duration_ms: 0.68435
+  type: 'test'
+  ...
+# Subtest: multiverse inversa faction/block
+ok 228 - multiverse inversa faction/block
+  ---
+  duration_ms: 0.561325
+  type: 'test'
+  ...
+# Subtest: multiverse inversa charge/block
+ok 229 - multiverse inversa charge/block
+  ---
+  duration_ms: 0.554815
+  type: 'test'
+  ...
+# Subtest: multiverse inversa move/block
+ok 230 - multiverse inversa move/block
+  ---
+  duration_ms: 0.530909
+  type: 'test'
+  ...
+# Subtest: multiverse inversa block/block
+ok 231 - multiverse inversa block/block
+  ---
+  duration_ms: 1.095248
+  type: 'test'
+  ...
+# Subtest: multiverse inversa power/charge
+ok 232 - multiverse inversa power/charge
+  ---
+  duration_ms: 0.542637
+  type: 'test'
+  ...
+# Subtest: multiverse inversa faction/charge
+ok 233 - multiverse inversa faction/charge
+  ---
+  duration_ms: 0.678361
+  type: 'test'
+  ...
+# Subtest: multiverse inversa charge/charge
+ok 234 - multiverse inversa charge/charge
+  ---
+  duration_ms: 0.49873
+  type: 'test'
+  ...
+# Subtest: multiverse inversa move/charge
+ok 235 - multiverse inversa move/charge
+  ---
+  duration_ms: 0.588806
+  type: 'test'
+  ...
+# Subtest: multiverse inversa block/charge
+ok 236 - multiverse inversa block/charge
+  ---
+  duration_ms: 0.572031
+  type: 'test'
+  ...
+# Subtest: beasts inversa power/move
+ok 237 - beasts inversa power/move
+  ---
+  duration_ms: 0.550108
+  type: 'test'
+  ...
+# Subtest: beasts inversa faction/move
+ok 238 - beasts inversa faction/move
+  ---
+  duration_ms: 0.598391
+  type: 'test'
+  ...
+# Subtest: beasts inversa charge/move
+ok 239 - beasts inversa charge/move
+  ---
+  duration_ms: 0.568726
+  type: 'test'
+  ...
+# Subtest: beasts inversa move/move
+ok 240 - beasts inversa move/move
+  ---
+  duration_ms: 0.576818
+  type: 'test'
+  ...
+# Subtest: beasts inversa block/move
+ok 241 - beasts inversa block/move
+  ---
+  duration_ms: 0.562326
+  type: 'test'
+  ...
+# Subtest: beasts inversa power/recruit
+ok 242 - beasts inversa power/recruit
+  ---
+  duration_ms: 0.836669
+  type: 'test'
+  ...
+# Subtest: beasts inversa faction/recruit
+ok 243 - beasts inversa faction/recruit
+  ---
+  duration_ms: 0.673934
+  type: 'test'
+  ...
+# Subtest: beasts inversa charge/recruit
+ok 244 - beasts inversa charge/recruit
+  ---
+  duration_ms: 0.61767
+  type: 'test'
+  ...
+# Subtest: beasts inversa move/recruit
+ok 245 - beasts inversa move/recruit
+  ---
+  duration_ms: 1.16271
+  type: 'test'
+  ...
+# Subtest: beasts inversa block/recruit
+ok 246 - beasts inversa block/recruit
+  ---
+  duration_ms: 0.573012
+  type: 'test'
+  ...
+# Subtest: beasts inversa power/exchange
+ok 247 - beasts inversa power/exchange
+  ---
+  duration_ms: 0.556868
+  type: 'test'
+  ...
+# Subtest: beasts inversa faction/exchange
+ok 248 - beasts inversa faction/exchange
+  ---
+  duration_ms: 0.561856
+  type: 'test'
+  ...
+# Subtest: beasts inversa charge/exchange
+ok 249 - beasts inversa charge/exchange
+  ---
+  duration_ms: 0.537919
+  type: 'test'
+  ...
+# Subtest: beasts inversa move/exchange
+ok 250 - beasts inversa move/exchange
+  ---
+  duration_ms: 0.590409
+  type: 'test'
+  ...
+# Subtest: beasts inversa block/exchange
+ok 251 - beasts inversa block/exchange
+  ---
+  duration_ms: 0.560814
+  type: 'test'
+  ...
+# Subtest: beasts inversa power/block
+ok 252 - beasts inversa power/block
+  ---
+  duration_ms: 0.529948
+  type: 'test'
+  ...
+# Subtest: beasts inversa faction/block
+ok 253 - beasts inversa faction/block
+  ---
+  duration_ms: 0.548706
+  type: 'test'
+  ...
+# Subtest: beasts inversa charge/block
+ok 254 - beasts inversa charge/block
+  ---
+  duration_ms: 0.493023
+  type: 'test'
+  ...
+# Subtest: beasts inversa move/block
+ok 255 - beasts inversa move/block
+  ---
+  duration_ms: 0.349156
+  type: 'test'
+  ...
+# Subtest: beasts inversa block/block
+ok 256 - beasts inversa block/block
+  ---
+  duration_ms: 0.289176
+  type: 'test'
+  ...
+# Subtest: beasts inversa power/charge
+ok 257 - beasts inversa power/charge
+  ---
+  duration_ms: 0.326011
+  type: 'test'
+  ...
+# Subtest: beasts inversa faction/charge
+ok 258 - beasts inversa faction/charge
+  ---
+  duration_ms: 0.368565
+  type: 'test'
+  ...
+# Subtest: beasts inversa charge/charge
+ok 259 - beasts inversa charge/charge
+  ---
+  duration_ms: 0.817621
+  type: 'test'
+  ...
+# Subtest: beasts inversa move/charge
+ok 260 - beasts inversa move/charge
+  ---
+  duration_ms: 0.335305
+  type: 'test'
+  ...
+# Subtest: beasts inversa block/charge
+ok 261 - beasts inversa block/charge
+  ---
+  duration_ms: 0.280262
+  type: 'test'
+  ...
+# Subtest: elemental intercambio solo move
+ok 262 - elemental intercambio solo move
+  ---
+  duration_ms: 1.205334
+  type: 'test'
+  ...
+# Subtest: elemental intercambio solo recruit
+ok 263 - elemental intercambio solo recruit
+  ---
+  duration_ms: 0.366882
+  type: 'test'
+  ...
+# Subtest: multiverse intercambio solo move
+ok 264 - multiverse intercambio solo move
+  ---
+  duration_ms: 0.289186
+  type: 'test'
+  ...
+# Subtest: multiverse intercambio solo recruit
+ok 265 - multiverse intercambio solo recruit
+  ---
+  duration_ms: 0.275314
+  type: 'test'
+  ...
+# Subtest: beasts intercambio solo move
+ok 266 - beasts intercambio solo move
+  ---
+  duration_ms: 0.580974
+  type: 'test'
+  ...
+# Subtest: beasts intercambio solo recruit
+ok 267 - beasts intercambio solo recruit
+  ---
+  duration_ms: 0.390928
+  type: 'test'
+  ...
+# Subtest: elemental ventana recruit power
+ok 268 - elemental ventana recruit power
+  ---
+  duration_ms: 0.409066
+  type: 'test'
+  ...
+# Subtest: elemental ventana recruit faction
+ok 269 - elemental ventana recruit faction
+  ---
+  duration_ms: 0.234062
+  type: 'test'
+  ...
+# Subtest: elemental ventana recruit charge
+ok 270 - elemental ventana recruit charge
+  ---
+  duration_ms: 0.363777
+  type: 'test'
+  ...
+# Subtest: elemental ventana recruit move
+ok 271 - elemental ventana recruit move
+  ---
+  duration_ms: 0.316717
+  type: 'test'
+  ...
+# Subtest: elemental ventana recruit block
+ok 272 - elemental ventana recruit block
+  ---
+  duration_ms: 0.233392
+  type: 'test'
+  ...
+# Subtest: elemental ventana skills power
+ok 273 - elemental ventana skills power
+  ---
+  duration_ms: 0.221293
+  type: 'test'
+  ...
+# Subtest: elemental ventana skills faction
+ok 274 - elemental ventana skills faction
+  ---
+  duration_ms: 0.711862
+  type: 'test'
+  ...
+# Subtest: elemental ventana skills charge
+ok 275 - elemental ventana skills charge
+  ---
+  duration_ms: 0.266431
+  type: 'test'
+  ...
+# Subtest: elemental ventana skills move
+ok 276 - elemental ventana skills move
+  ---
+  duration_ms: 0.251098
+  type: 'test'
+  ...
+# Subtest: elemental ventana skills block
+ok 277 - elemental ventana skills block
+  ---
+  duration_ms: 0.25918
+  type: 'test'
+  ...
+# Subtest: elemental ventana reaction power
+ok 278 - elemental ventana reaction power
+  ---
+  duration_ms: 0.222636
+  type: 'test'
+  ...
+# Subtest: elemental ventana reaction faction
+ok 279 - elemental ventana reaction faction
+  ---
+  duration_ms: 0.322135
+  type: 'test'
+  ...
+# Subtest: elemental ventana reaction charge
+ok 280 - elemental ventana reaction charge
+  ---
+  duration_ms: 0.297668
+  type: 'test'
+  ...
+# Subtest: elemental ventana reaction move
+ok 281 - elemental ventana reaction move
+  ---
+  duration_ms: 0.21913
+  type: 'test'
+  ...
+# Subtest: elemental ventana reaction block
+ok 282 - elemental ventana reaction block
+  ---
+  duration_ms: 0.217517
+  type: 'test'
+  ...
+# Subtest: elemental ventana die power
+ok 283 - elemental ventana die power
+  ---
+  duration_ms: 0.23912
+  type: 'test'
+  ...
+# Subtest: elemental ventana die faction
+ok 284 - elemental ventana die faction
+  ---
+  duration_ms: 0.272019
+  type: 'test'
+  ...
+# Subtest: elemental ventana die charge
+ok 285 - elemental ventana die charge
+  ---
+  duration_ms: 0.221874
+  type: 'test'
+  ...
+# Subtest: elemental ventana die move
+ok 286 - elemental ventana die move
+  ---
+  duration_ms: 0.211839
+  type: 'test'
+  ...
+# Subtest: elemental ventana die block
+ok 287 - elemental ventana die block
+  ---
+  duration_ms: 0.214733
+  type: 'test'
+  ...
+# Subtest: elemental ventana challenge power
+ok 288 - elemental ventana challenge power
+  ---
+  duration_ms: 0.313622
+  type: 'test'
+  ...
+# Subtest: elemental ventana challenge faction
+ok 289 - elemental ventana challenge faction
+  ---
+  duration_ms: 0.420513
+  type: 'test'
+  ...
+# Subtest: elemental ventana challenge charge
+ok 290 - elemental ventana challenge charge
+  ---
+  duration_ms: 0.47141
+  type: 'test'
+  ...
+# Subtest: elemental ventana challenge move
+ok 291 - elemental ventana challenge move
+  ---
+  duration_ms: 0.743809
+  type: 'test'
+  ...
+# Subtest: elemental ventana challenge block
+ok 292 - elemental ventana challenge block
+  ---
+  duration_ms: 0.422175
+  type: 'test'
+  ...
+# Subtest: elemental ventana rest power
+ok 293 - elemental ventana rest power
+  ---
+  duration_ms: 0.405891
+  type: 'test'
+  ...
+# Subtest: elemental ventana rest faction
+ok 294 - elemental ventana rest faction
+  ---
+  duration_ms: 0.430658
+  type: 'test'
+  ...
+# Subtest: elemental ventana rest charge
+ok 295 - elemental ventana rest charge
+  ---
+  duration_ms: 0.4055
+  type: 'test'
+  ...
+# Subtest: elemental ventana rest move
+ok 296 - elemental ventana rest move
+  ---
+  duration_ms: 0.355556
+  type: 'test'
+  ...
+# Subtest: elemental ventana rest block
+ok 297 - elemental ventana rest block
+  ---
+  duration_ms: 0.232731
+  type: 'test'
+  ...
+# Subtest: multiverse ventana recruit power
+ok 298 - multiverse ventana recruit power
+  ---
+  duration_ms: 0.326672
+  type: 'test'
+  ...
+# Subtest: multiverse ventana recruit faction
+ok 299 - multiverse ventana recruit faction
+  ---
+  duration_ms: 0.49828
+  type: 'test'
+  ...
+# Subtest: multiverse ventana recruit charge
+ok 300 - multiverse ventana recruit charge
+  ---
+  duration_ms: 0.423448
+  type: 'test'
+  ...
+# Subtest: multiverse ventana recruit move
+ok 301 - multiverse ventana recruit move
+  ---
+  duration_ms: 0.442686
+  type: 'test'
+  ...
+# Subtest: multiverse ventana recruit block
+ok 302 - multiverse ventana recruit block
+  ---
+  duration_ms: 0.477759
+  type: 'test'
+  ...
+# Subtest: multiverse ventana skills power
+ok 303 - multiverse ventana skills power
+  ---
+  duration_ms: 0.439241
+  type: 'test'
+  ...
+# Subtest: multiverse ventana skills faction
+ok 304 - multiverse ventana skills faction
+  ---
+  duration_ms: 0.417769
+  type: 'test'
+  ...
+# Subtest: multiverse ventana skills charge
+ok 305 - multiverse ventana skills charge
+  ---
+  duration_ms: 0.401093
+  type: 'test'
+  ...
+# Subtest: multiverse ventana skills move
+ok 306 - multiverse ventana skills move
+  ---
+  duration_ms: 0.421785
+  type: 'test'
+  ...
+# Subtest: multiverse ventana skills block
+ok 307 - multiverse ventana skills block
+  ---
+  duration_ms: 0.422196
+  type: 'test'
+  ...
+# Subtest: multiverse ventana reaction power
+ok 308 - multiverse ventana reaction power
+  ---
+  duration_ms: 0.899033
+  type: 'test'
+  ...
+# Subtest: multiverse ventana reaction faction
+ok 309 - multiverse ventana reaction faction
+  ---
+  duration_ms: 0.449837
+  type: 'test'
+  ...
+# Subtest: multiverse ventana reaction charge
+ok 310 - multiverse ventana reaction charge
+  ---
+  duration_ms: 0.413923
+  type: 'test'
+  ...
+# Subtest: multiverse ventana reaction move
+ok 311 - multiverse ventana reaction move
+  ---
+  duration_ms: 0.436217
+  type: 'test'
+  ...
+# Subtest: multiverse ventana reaction block
+ok 312 - multiverse ventana reaction block
+  ---
+  duration_ms: 0.434674
+  type: 'test'
+  ...
+# Subtest: multiverse ventana die power
+ok 313 - multiverse ventana die power
+  ---
+  duration_ms: 0.407163
+  type: 'test'
+  ...
+# Subtest: multiverse ventana die faction
+ok 314 - multiverse ventana die faction
+  ---
+  duration_ms: 0.640294
+  type: 'test'
+  ...
+# Subtest: multiverse ventana die charge
+ok 315 - multiverse ventana die charge
+  ---
+  duration_ms: 0.476387
+  type: 'test'
+  ...
+# Subtest: multiverse ventana die move
+ok 316 - multiverse ventana die move
+  ---
+  duration_ms: 0.404519
+  type: 'test'
+  ...
+# Subtest: multiverse ventana die block
+ok 317 - multiverse ventana die block
+  ---
+  duration_ms: 0.429677
+  type: 'test'
+  ...
+# Subtest: multiverse ventana challenge power
+ok 318 - multiverse ventana challenge power
+  ---
+  duration_ms: 0.402405
+  type: 'test'
+  ...
+# Subtest: multiverse ventana challenge faction
+ok 319 - multiverse ventana challenge faction
+  ---
+  duration_ms: 0.434074
+  type: 'test'
+  ...
+# Subtest: multiverse ventana challenge charge
+ok 320 - multiverse ventana challenge charge
+  ---
+  duration_ms: 0.370017
+  type: 'test'
+  ...
+# Subtest: multiverse ventana challenge move
+ok 321 - multiverse ventana challenge move
+  ---
+  duration_ms: 0.377889
+  type: 'test'
+  ...
+# Subtest: multiverse ventana challenge block
+ok 322 - multiverse ventana challenge block
+  ---
+  duration_ms: 0.432401
+  type: 'test'
+  ...
+# Subtest: multiverse ventana rest power
+ok 323 - multiverse ventana rest power
+  ---
+  duration_ms: 0.429647
+  type: 'test'
+  ...
+# Subtest: multiverse ventana rest faction
+ok 324 - multiverse ventana rest faction
+  ---
+  duration_ms: 0.481625
+  type: 'test'
+  ...
+# Subtest: multiverse ventana rest charge
+ok 325 - multiverse ventana rest charge
+  ---
+  duration_ms: 0.892944
+  type: 'test'
+  ...
+# Subtest: multiverse ventana rest move
+ok 326 - multiverse ventana rest move
+  ---
+  duration_ms: 0.419582
+  type: 'test'
+  ...
+# Subtest: multiverse ventana rest block
+ok 327 - multiverse ventana rest block
+  ---
+  duration_ms: 0.451069
+  type: 'test'
+  ...
+# Subtest: beasts ventana recruit power
+ok 328 - beasts ventana recruit power
+  ---
+  duration_ms: 0.42571
+  type: 'test'
+  ...
+# Subtest: beasts ventana recruit faction
+ok 329 - beasts ventana recruit faction
+  ---
+  duration_ms: 0.417138
+  type: 'test'
+  ...
+# Subtest: beasts ventana recruit charge
+ok 330 - beasts ventana recruit charge
+  ---
+  duration_ms: 0.413943
+  type: 'test'
+  ...
+# Subtest: beasts ventana recruit move
+ok 331 - beasts ventana recruit move
+  ---
+  duration_ms: 0.415505
+  type: 'test'
+  ...
+# Subtest: beasts ventana recruit block
+ok 332 - beasts ventana recruit block
+  ---
+  duration_ms: 0.470788
+  type: 'test'
+  ...
+# Subtest: beasts ventana skills power
+ok 333 - beasts ventana skills power
+  ---
+  duration_ms: 0.402235
+  type: 'test'
+  ...
+# Subtest: beasts ventana skills faction
+ok 334 - beasts ventana skills faction
+  ---
+  duration_ms: 0.431219
+  type: 'test'
+  ...
+# Subtest: beasts ventana skills charge
+ok 335 - beasts ventana skills charge
+  ---
+  duration_ms: 0.395185
+  type: 'test'
+  ...
+# Subtest: beasts ventana skills move
+ok 336 - beasts ventana skills move
+  ---
+  duration_ms: 0.430528
+  type: 'test'
+  ...
+# Subtest: beasts ventana skills block
+ok 337 - beasts ventana skills block
+  ---
+  duration_ms: 0.457038
+  type: 'test'
+  ...
+# Subtest: beasts ventana reaction power
+ok 338 - beasts ventana reaction power
+  ---
+  duration_ms: 0.432792
+  type: 'test'
+  ...
+# Subtest: beasts ventana reaction faction
+ok 339 - beasts ventana reaction faction
+  ---
+  duration_ms: 0.403077
+  type: 'test'
+  ...
+# Subtest: beasts ventana reaction charge
+ok 340 - beasts ventana reaction charge
+  ---
+  duration_ms: 0.382195
+  type: 'test'
+  ...
+# Subtest: beasts ventana reaction move
+ok 341 - beasts ventana reaction move
+  ---
+  duration_ms: 0.473202
+  type: 'test'
+  ...
+# Subtest: beasts ventana reaction block
+ok 342 - beasts ventana reaction block
+  ---
+  duration_ms: 0.391219
+  type: 'test'
+  ...
+# Subtest: beasts ventana die power
+ok 343 - beasts ventana die power
+  ---
+  duration_ms: 1.791797
+  type: 'test'
+  ...
+# Subtest: beasts ventana die faction
+ok 344 - beasts ventana die faction
+  ---
+  duration_ms: 0.442086
+  type: 'test'
+  ...
+# Subtest: beasts ventana die charge
+ok 345 - beasts ventana die charge
+  ---
+  duration_ms: 0.587374
+  type: 'test'
+  ...
+# Subtest: beasts ventana die move
+ok 346 - beasts ventana die move
+  ---
+  duration_ms: 0.466563
+  type: 'test'
+  ...
+# Subtest: beasts ventana die block
+ok 347 - beasts ventana die block
+  ---
+  duration_ms: 0.416797
+  type: 'test'
+  ...
+# Subtest: beasts ventana challenge power
+ok 348 - beasts ventana challenge power
+  ---
+  duration_ms: 0.372781
+  type: 'test'
+  ...
+# Subtest: beasts ventana challenge faction
+ok 349 - beasts ventana challenge faction
+  ---
+  duration_ms: 0.241404
+  type: 'test'
+  ...
+# Subtest: beasts ventana challenge charge
+ok 350 - beasts ventana challenge charge
+  ---
+  duration_ms: 0.215424
+  type: 'test'
+  ...
+# Subtest: beasts ventana challenge move
+ok 351 - beasts ventana challenge move
+  ---
+  duration_ms: 0.211649
+  type: 'test'
+  ...
+# Subtest: beasts ventana challenge block
+ok 352 - beasts ventana challenge block
+  ---
+  duration_ms: 0.383778
+  type: 'test'
+  ...
+# Subtest: beasts ventana rest power
+ok 353 - beasts ventana rest power
+  ---
+  duration_ms: 0.288734
+  type: 'test'
+  ...
+# Subtest: beasts ventana rest faction
+ok 354 - beasts ventana rest faction
+  ---
+  duration_ms: 0.409867
+  type: 'test'
+  ...
+# Subtest: beasts ventana rest charge
+ok 355 - beasts ventana rest charge
+  ---
+  duration_ms: 0.722427
+  type: 'test'
+  ...
+# Subtest: beasts ventana rest move
+ok 356 - beasts ventana rest move
+  ---
+  duration_ms: 0.479982
+  type: 'test'
+  ...
+# Subtest: beasts ventana rest block
+ok 357 - beasts ventana rest block
+  ---
+  duration_ms: 0.384228
+  type: 'test'
+  ...
+# Subtest: elemental IA evita pérdida segura
+ok 358 - elemental IA evita pérdida segura
+  ---
+  duration_ms: 56.079985
+  type: 'test'
+  ...
+# Subtest: multiverse IA evita pérdida segura
+ok 359 - multiverse IA evita pérdida segura
+  ---
+  duration_ms: 34.091883
+  type: 'test'
+  ...
+# Subtest: beasts IA evita pérdida segura
+ok 360 - beasts IA evita pérdida segura
+  ---
+  duration_ms: 29.455858
+  type: 'test'
+  ...
+# Subtest: elemental recarga múltiple real
+ok 361 - elemental recarga múltiple real
+  ---
+  duration_ms: 1.035058
+  type: 'test'
+  ...
+# Subtest: multiverse recarga múltiple real
+ok 362 - multiverse recarga múltiple real
+  ---
+  duration_ms: 0.987827
+  type: 'test'
+  ...
+# Subtest: beasts recarga múltiple real
+ok 363 - beasts recarga múltiple real
+  ---
+  duration_ms: 1.10293
+  type: 'test'
+  ...
+# Subtest: elemental catálogo
+ok 364 - elemental catálogo
+  ---
+  duration_ms: 1.734772
+  type: 'test'
+  ...
+# Subtest: elemental preparación 1
+ok 365 - elemental preparación 1
+  ---
+  duration_ms: 1.345675
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 1
+ok 366 - elemental ciclo 1
+  ---
+  duration_ms: 51.662236
+  type: 'test'
+  ...
+# Subtest: elemental preparación 2
+ok 367 - elemental preparación 2
+  ---
+  duration_ms: 0.373663
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 2
+ok 368 - elemental ciclo 2
+  ---
+  duration_ms: 38.884962
+  type: 'test'
+  ...
+# Subtest: elemental preparación 3
+ok 369 - elemental preparación 3
+  ---
+  duration_ms: 0.443858
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 3
+ok 370 - elemental ciclo 3
+  ---
+  duration_ms: 45.768995
+  type: 'test'
+  ...
+# Subtest: elemental preparación 4
+ok 371 - elemental preparación 4
+  ---
+  duration_ms: 0.334012
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 4
+ok 372 - elemental ciclo 4
+  ---
+  duration_ms: 82.680186
+  type: 'test'
+  ...
+# Subtest: elemental preparación 5
+ok 373 - elemental preparación 5
+  ---
+  duration_ms: 1.049961
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 5
+ok 374 - elemental ciclo 5
+  ---
+  duration_ms: 93.620163
+  type: 'test'
+  ...
+# Subtest: elemental acción inválida inmutable
+ok 375 - elemental acción inválida inmutable
+  ---
+  duration_ms: 0.569417
+  type: 'test'
+  ...
+# Subtest: elemental recarga legítima
+ok 376 - elemental recarga legítima
+  ---
+  duration_ms: 0.242034
+  type: 'test'
+  ...
+# Subtest: multiverse catálogo
+ok 377 - multiverse catálogo
+  ---
+  duration_ms: 0.108113
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 1
+ok 378 - multiverse preparación 1
+  ---
+  duration_ms: 0.105559
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 1
+ok 379 - multiverse ciclo 1
+  ---
+  duration_ms: 38.205279
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 2
+ok 380 - multiverse preparación 2
+  ---
+  duration_ms: 0.496687
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 2
+ok 381 - multiverse ciclo 2
+  ---
+  duration_ms: 41.782324
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 3
+ok 382 - multiverse preparación 3
+  ---
+  duration_ms: 0.429467
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 3
+ok 383 - multiverse ciclo 3
+  ---
+  duration_ms: 44.464251
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 4
+ok 384 - multiverse preparación 4
+  ---
+  duration_ms: 0.258709
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 4
+ok 385 - multiverse ciclo 4
+  ---
+  duration_ms: 73.968954
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 5
+ok 386 - multiverse preparación 5
+  ---
+  duration_ms: 0.253251
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 5
+ok 387 - multiverse ciclo 5
+  ---
+  duration_ms: 73.625215
+  type: 'test'
+  ...
+# Subtest: multiverse acción inválida inmutable
+ok 388 - multiverse acción inválida inmutable
+  ---
+  duration_ms: 0.255154
+  type: 'test'
+  ...
+# Subtest: multiverse recarga legítima
+ok 389 - multiverse recarga legítima
+  ---
+  duration_ms: 0.167242
+  type: 'test'
+  ...
+# Subtest: beasts catálogo
+ok 390 - beasts catálogo
+  ---
+  duration_ms: 0.068514
+  type: 'test'
+  ...
+# Subtest: beasts preparación 1
+ok 391 - beasts preparación 1
+  ---
+  duration_ms: 0.078678
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 1
+ok 392 - beasts ciclo 1
+  ---
+  duration_ms: 33.924305
+  type: 'test'
+  ...
+# Subtest: beasts preparación 2
+ok 393 - beasts preparación 2
+  ---
+  duration_ms: 0.27897
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 2
+ok 394 - beasts ciclo 2
+  ---
+  duration_ms: 36.659933
+  type: 'test'
+  ...
+# Subtest: beasts preparación 3
+ok 395 - beasts preparación 3
+  ---
+  duration_ms: 0.203907
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 3
+ok 396 - beasts ciclo 3
+  ---
+  duration_ms: 43.583976
+  type: 'test'
+  ...
+# Subtest: beasts preparación 4
+ok 397 - beasts preparación 4
+  ---
+  duration_ms: 0.195364
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 4
+ok 398 - beasts ciclo 4
+  ---
+  duration_ms: 66.033207
+  type: 'test'
+  ...
+# Subtest: beasts preparación 5
+ok 399 - beasts preparación 5
+  ---
+  duration_ms: 0.201403
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 5
+ok 400 - beasts ciclo 5
+  ---
+  duration_ms: 72.900294
+  type: 'test'
+  ...
+# Subtest: beasts acción inválida inmutable
+ok 401 - beasts acción inválida inmutable
+  ---
+  duration_ms: 0.327733
+  type: 'test'
+  ...
+# Subtest: beasts recarga legítima
+ok 402 - beasts recarga legítima
+  ---
+  duration_ms: 0.155904
+  type: 'test'
+  ...
+# Subtest: misión exacta y adyacencia
+ok 403 - misión exacta y adyacencia
+  ---
+  duration_ms: 0.175203
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción recruit
+ok 404 - elemental 1 reacción recruit
+  ---
+  duration_ms: 0.284168
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción skills
+ok 405 - elemental 1 reacción skills
+  ---
+  duration_ms: 0.201353
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción reaction
+ok 406 - elemental 1 reacción reaction
+  ---
+  duration_ms: 0.153791
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción die
+ok 407 - elemental 1 reacción die
+  ---
+  duration_ms: 0.14622
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción challenge
+ok 408 - elemental 1 reacción challenge
+  ---
+  duration_ms: 0.143005
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción rest
+ok 409 - elemental 1 reacción rest
+  ---
+  duration_ms: 0.1396
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción recruit
+ok 410 - elemental 2 reacción recruit
+  ---
+  duration_ms: 0.140802
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción skills
+ok 411 - elemental 2 reacción skills
+  ---
+  duration_ms: 0.252019
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción reaction
+ok 412 - elemental 2 reacción reaction
+  ---
+  duration_ms: 0.145739
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción die
+ok 413 - elemental 2 reacción die
+  ---
+  duration_ms: 0.153071
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción challenge
+ok 414 - elemental 2 reacción challenge
+  ---
+  duration_ms: 0.14004
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción rest
+ok 415 - elemental 2 reacción rest
+  ---
+  duration_ms: 0.166451
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción recruit
+ok 416 - elemental 3 reacción recruit
+  ---
+  duration_ms: 0.170196
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción skills
+ok 417 - elemental 3 reacción skills
+  ---
+  duration_ms: 0.142695
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción reaction
+ok 418 - elemental 3 reacción reaction
+  ---
+  duration_ms: 0.135374
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción die
+ok 419 - elemental 3 reacción die
+  ---
+  duration_ms: 0.133772
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción challenge
+ok 420 - elemental 3 reacción challenge
+  ---
+  duration_ms: 0.324849
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción rest
+ok 421 - elemental 3 reacción rest
+  ---
+  duration_ms: 0.296426
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción recruit
+ok 422 - elemental 4 reacción recruit
+  ---
+  duration_ms: 0.251779
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción skills
+ok 423 - elemental 4 reacción skills
+  ---
+  duration_ms: 0.247383
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción reaction
+ok 424 - elemental 4 reacción reaction
+  ---
+  duration_ms: 0.286582
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción die
+ok 425 - elemental 4 reacción die
+  ---
+  duration_ms: 0.289265
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción challenge
+ok 426 - elemental 4 reacción challenge
+  ---
+  duration_ms: 0.164317
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción rest
+ok 427 - elemental 4 reacción rest
+  ---
+  duration_ms: 0.142625
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción recruit
+ok 428 - elemental 5 reacción recruit
+  ---
+  duration_ms: 0.141563
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción skills
+ok 429 - elemental 5 reacción skills
+  ---
+  duration_ms: 0.21971
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción reaction
+ok 430 - elemental 5 reacción reaction
+  ---
+  duration_ms: 0.209375
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción die
+ok 431 - elemental 5 reacción die
+  ---
+  duration_ms: 0.156275
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción challenge
+ok 432 - elemental 5 reacción challenge
+  ---
+  duration_ms: 0.348685
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción rest
+ok 433 - elemental 5 reacción rest
+  ---
+  duration_ms: 0.216175
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción recruit
+ok 434 - multiverse 1 reacción recruit
+  ---
+  duration_ms: 0.153511
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción skills
+ok 435 - multiverse 1 reacción skills
+  ---
+  duration_ms: 0.141263
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción reaction
+ok 436 - multiverse 1 reacción reaction
+  ---
+  duration_ms: 0.135904
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción die
+ok 437 - multiverse 1 reacción die
+  ---
+  duration_ms: 0.134673
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción challenge
+ok 438 - multiverse 1 reacción challenge
+  ---
+  duration_ms: 0.163917
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción rest
+ok 439 - multiverse 1 reacción rest
+  ---
+  duration_ms: 0.171759
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción recruit
+ok 440 - multiverse 2 reacción recruit
+  ---
+  duration_ms: 0.23856
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción skills
+ok 441 - multiverse 2 reacción skills
+  ---
+  duration_ms: 0.152099
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción reaction
+ok 442 - multiverse 2 reacción reaction
+  ---
+  duration_ms: 0.137878
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción die
+ok 443 - multiverse 2 reacción die
+  ---
+  duration_ms: 0.242615
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción challenge
+ok 444 - multiverse 2 reacción challenge
+  ---
+  duration_ms: 0.265379
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción rest
+ok 445 - multiverse 2 reacción rest
+  ---
+  duration_ms: 0.243557
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción recruit
+ok 446 - multiverse 3 reacción recruit
+  ---
+  duration_ms: 0.310497
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción skills
+ok 447 - multiverse 3 reacción skills
+  ---
+  duration_ms: 0.263516
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción reaction
+ok 448 - multiverse 3 reacción reaction
+  ---
+  duration_ms: 0.246281
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción die
+ok 449 - multiverse 3 reacción die
+  ---
+  duration_ms: 0.242555
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción challenge
+ok 450 - multiverse 3 reacción challenge
+  ---
+  duration_ms: 0.204257
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción rest
+ok 451 - multiverse 3 reacción rest
+  ---
+  duration_ms: 0.16615
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción recruit
+ok 452 - multiverse 4 reacción recruit
+  ---
+  duration_ms: 0.143015
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción skills
+ok 453 - multiverse 4 reacción skills
+  ---
+  duration_ms: 0.132019
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción reaction
+ok 454 - multiverse 4 reacción reaction
+  ---
+  duration_ms: 0.130116
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción die
+ok 455 - multiverse 4 reacción die
+  ---
+  duration_ms: 0.129445
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción challenge
+ok 456 - multiverse 4 reacción challenge
+  ---
+  duration_ms: 0.162214
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción rest
+ok 457 - multiverse 4 reacción rest
+  ---
+  duration_ms: 0.130186
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción recruit
+ok 458 - multiverse 5 reacción recruit
+  ---
+  duration_ms: 0.135714
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción skills
+ok 459 - multiverse 5 reacción skills
+  ---
+  duration_ms: 0.130757
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción reaction
+ok 460 - multiverse 5 reacción reaction
+  ---
+  duration_ms: 0.127072
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción die
+ok 461 - multiverse 5 reacción die
+  ---
+  duration_ms: 0.131478
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción challenge
+ok 462 - multiverse 5 reacción challenge
+  ---
+  duration_ms: 0.129064
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción rest
+ok 463 - multiverse 5 reacción rest
+  ---
+  duration_ms: 0.163516
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción recruit
+ok 464 - beasts 1 reacción recruit
+  ---
+  duration_ms: 0.126139
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción skills
+ok 465 - beasts 1 reacción skills
+  ---
+  duration_ms: 0.122445
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción reaction
+ok 466 - beasts 1 reacción reaction
+  ---
+  duration_ms: 0.122805
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción die
+ok 467 - beasts 1 reacción die
+  ---
+  duration_ms: 0.118188
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción challenge
+ok 468 - beasts 1 reacción challenge
+  ---
+  duration_ms: 0.117367
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción rest
+ok 469 - beasts 1 reacción rest
+  ---
+  duration_ms: 0.117787
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción recruit
+ok 470 - beasts 2 reacción recruit
+  ---
+  duration_ms: 0.219741
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción skills
+ok 471 - beasts 2 reacción skills
+  ---
+  duration_ms: 0.141653
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción reaction
+ok 472 - beasts 2 reacción reaction
+  ---
+  duration_ms: 0.127201
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción die
+ok 473 - beasts 2 reacción die
+  ---
+  duration_ms: 0.122675
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción challenge
+ok 474 - beasts 2 reacción challenge
+  ---
+  duration_ms: 0.120461
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción rest
+ok 475 - beasts 2 reacción rest
+  ---
+  duration_ms: 0.120291
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción recruit
+ok 476 - beasts 3 reacción recruit
+  ---
+  duration_ms: 0.217437
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción skills
+ok 477 - beasts 3 reacción skills
+  ---
+  duration_ms: 0.260041
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción reaction
+ok 478 - beasts 3 reacción reaction
+  ---
+  duration_ms: 0.248825
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción die
+ok 479 - beasts 3 reacción die
+  ---
+  duration_ms: 0.235174
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción challenge
+ok 480 - beasts 3 reacción challenge
+  ---
+  duration_ms: 0.321064
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción rest
+ok 481 - beasts 3 reacción rest
+  ---
+  duration_ms: 0.238098
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción recruit
+ok 482 - beasts 4 reacción recruit
+  ---
+  duration_ms: 0.28597
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción skills
+ok 483 - beasts 4 reacción skills
+  ---
+  duration_ms: 0.296016
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción reaction
+ok 484 - beasts 4 reacción reaction
+  ---
+  duration_ms: 0.317999
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción die
+ok 485 - beasts 4 reacción die
+  ---
+  duration_ms: 0.285469
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción challenge
+ok 486 - beasts 4 reacción challenge
+  ---
+  duration_ms: 0.258559
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción rest
+ok 487 - beasts 4 reacción rest
+  ---
+  duration_ms: 0.280403
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción recruit
+ok 488 - beasts 5 reacción recruit
+  ---
+  duration_ms: 0.254544
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción skills
+ok 489 - beasts 5 reacción skills
+  ---
+  duration_ms: 0.243907
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción reaction
+ok 490 - beasts 5 reacción reaction
+  ---
+  duration_ms: 0.23207
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción die
+ok 491 - beasts 5 reacción die
+  ---
+  duration_ms: 0.274623
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción challenge
+ok 492 - beasts 5 reacción challenge
+  ---
+  duration_ms: 0.246521
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción rest
+ok 493 - beasts 5 reacción rest
+  ---
+  duration_ms: 0.24599
+  type: 'test'
+  ...
+# Subtest: elemental IA 0 selecciona poder
+ok 494 - elemental IA 0 selecciona poder
+  ---
+  duration_ms: 289.544462
+  type: 'test'
+  ...
+# Subtest: elemental IA 1 selecciona poder
+ok 495 - elemental IA 1 selecciona poder
+  ---
+  duration_ms: 287.081358
+  type: 'test'
+  ...
+# Subtest: elemental IA 2 selecciona poder
+ok 496 - elemental IA 2 selecciona poder
+  ---
+  duration_ms: 3783.255251
+  type: 'test'
+  ...
+# Subtest: multiverse IA 0 selecciona poder
+ok 497 - multiverse IA 0 selecciona poder
+  ---
+  duration_ms: 278.961396
+  type: 'test'
+  ...
+# Subtest: multiverse IA 1 selecciona poder
+ok 498 - multiverse IA 1 selecciona poder
+  ---
+  duration_ms: 281.908582
+  type: 'test'
+  ...
+# Subtest: multiverse IA 2 selecciona poder
+ok 499 - multiverse IA 2 selecciona poder
+  ---
+  duration_ms: 3937.776177
+  type: 'test'
+  ...
+# Subtest: beasts IA 0 selecciona poder
+ok 500 - beasts IA 0 selecciona poder
+  ---
+  duration_ms: 309.638538
+  type: 'test'
+  ...
+# Subtest: beasts IA 1 selecciona poder
+ok 501 - beasts IA 1 selecciona poder
+  ---
+  duration_ms: 284.825145
+  type: 'test'
+  ...
+# Subtest: beasts IA 2 selecciona poder
+ok 502 - beasts IA 2 selecciona poder
+  ---
+  duration_ms: 3836.780789
+  type: 'test'
+  ...
+# Subtest: elemental recarga repetida por carta y ciclo
+ok 503 - elemental recarga repetida por carta y ciclo
+  ---
+  duration_ms: 0.661776
+  type: 'test'
+  ...
+# Subtest: multiverse recarga repetida por carta y ciclo
+ok 504 - multiverse recarga repetida por carta y ciclo
+  ---
+  duration_ms: 0.403197
+  type: 'test'
+  ...
+# Subtest: beasts recarga repetida por carta y ciclo
+ok 505 - beasts recarga repetida por carta y ciclo
+  ---
+  duration_ms: 0.35915
+  type: 'test'
+  ...
+1..505
+# tests 505
+# suites 0
+# pass 505
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 14543.74817

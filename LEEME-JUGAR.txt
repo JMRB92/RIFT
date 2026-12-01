@@ -1,0 +1,6 @@
+RIFT Alfa 33 — edición jugable local
+Extrae todo el ZIP. En Windows, ejecuta JUGAR.bat (requiere Python 3).
+Alternativa: python iniciar.py. Mantén abierta la consola mientras juegas.
+El juego abre el navegador y guarda los datos localmente.
+Los gráficos son emblemas vectoriales originales, no ilustraciones de personajes.
+Multijugador por Internet y publicación GitHub pendientes. No es la versión definitiva de los 71 requisitos.

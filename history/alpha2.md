@@ -1,0 +1,2 @@
+# RIFT — Alfa 2
+Base técnica no jugable. Ejecutar `npm test` con Node 18+. 26 pruebas superadas en Node 22. Conserva Alfa 1 y añade preparación de partidas, barajado, reparto, reserva, reclutamiento básico y comprobación de conservación. Catálogos de prueba únicamente. Héroes asignados por orden provisional. No permite avanzar tras reclutamiento hasta implementar combate y habilidades. Sin interfaz ni Firebase. Próximo incremento: misiones, amenaza, dado y resolución de combate; después descanso y rotación.

@@ -1,0 +1,4 @@
+# RIFT v1.00 Alfa 5
+Derivado directamente de Alfa 4. Node: `node --test engine.test.mjs`; simulación: `node simulate.mjs`.
+32/32 pruebas, 300 partidas terminadas (288 derrota, 9 victoria, 3 agotamiento). Simulación aleatoria sin habilidades opcionales; no valida equilibrio.
+Roadmap: 7/7 fundamentos, 8/12 motor (turnos básicos, amenaza, dado básico, misiones básicas, preparación, mazos, columnas, enemigos); 0 en demás fases. 15/71. Pendientes: habilidades completas, modificadores completos, desafíos completos, finalización exhaustiva. Vista privada no equivale a seguridad servidor. Configuración de funciones no equivale a implementación online. Catálogos provisionales. Dado aún exige elección anticipada; poderes fuera de turno limitados a reclutamiento y habilidades sin pendiente. Pruebas de límites y conservación de enemigos pendientes.

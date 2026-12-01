@@ -1,0 +1,1600 @@
+TAP version 13
+# Subtest: elemental pareja move/move
+ok 1 - elemental pareja move/move
+  ---
+  duration_ms: 4.754298
+  type: 'test'
+  ...
+# Subtest: elemental pareja move/recruit
+ok 2 - elemental pareja move/recruit
+  ---
+  duration_ms: 1.769097
+  type: 'test'
+  ...
+# Subtest: elemental pareja move/exchange
+not ok 3 - elemental pareja move/exchange
+  ---
+  duration_ms: 0.864359
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: elemental pareja move/block
+ok 4 - elemental pareja move/block
+  ---
+  duration_ms: 1.068799
+  type: 'test'
+  ...
+# Subtest: elemental pareja move/charge
+ok 5 - elemental pareja move/charge
+  ---
+  duration_ms: 1.098232
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/move
+ok 6 - elemental pareja recruit/move
+  ---
+  duration_ms: 0.680238
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/recruit
+ok 7 - elemental pareja recruit/recruit
+  ---
+  duration_ms: 0.63392
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/exchange
+ok 8 - elemental pareja recruit/exchange
+  ---
+  duration_ms: 0.637876
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/block
+ok 9 - elemental pareja recruit/block
+  ---
+  duration_ms: 0.840384
+  type: 'test'
+  ...
+# Subtest: elemental pareja recruit/charge
+ok 10 - elemental pareja recruit/charge
+  ---
+  duration_ms: 0.805302
+  type: 'test'
+  ...
+# Subtest: elemental pareja exchange/move
+ok 11 - elemental pareja exchange/move
+  ---
+  duration_ms: 0.829217
+  type: 'test'
+  ...
+# Subtest: elemental pareja exchange/recruit
+ok 12 - elemental pareja exchange/recruit
+  ---
+  duration_ms: 0.703643
+  type: 'test'
+  ...
+# Subtest: elemental pareja exchange/exchange
+not ok 13 - elemental pareja exchange/exchange
+  ---
+  duration_ms: 0.781157
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: elemental pareja exchange/block
+ok 14 - elemental pareja exchange/block
+  ---
+  duration_ms: 0.801226
+  type: 'test'
+  ...
+# Subtest: elemental pareja exchange/charge
+ok 15 - elemental pareja exchange/charge
+  ---
+  duration_ms: 0.793325
+  type: 'test'
+  ...
+# Subtest: elemental pareja block/move
+ok 16 - elemental pareja block/move
+  ---
+  duration_ms: 1.386105
+  type: 'test'
+  ...
+# Subtest: elemental pareja block/recruit
+ok 17 - elemental pareja block/recruit
+  ---
+  duration_ms: 0.758263
+  type: 'test'
+  ...
+# Subtest: elemental pareja block/exchange
+not ok 18 - elemental pareja block/exchange
+  ---
+  duration_ms: 0.70202
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: elemental pareja block/block
+ok 19 - elemental pareja block/block
+  ---
+  duration_ms: 0.724864
+  type: 'test'
+  ...
+# Subtest: elemental pareja block/charge
+ok 20 - elemental pareja block/charge
+  ---
+  duration_ms: 0.798643
+  type: 'test'
+  ...
+# Subtest: elemental pareja charge/move
+ok 21 - elemental pareja charge/move
+  ---
+  duration_ms: 0.767256
+  type: 'test'
+  ...
+# Subtest: elemental pareja charge/recruit
+ok 22 - elemental pareja charge/recruit
+  ---
+  duration_ms: 0.740797
+  type: 'test'
+  ...
+# Subtest: elemental pareja charge/exchange
+not ok 23 - elemental pareja charge/exchange
+  ---
+  duration_ms: 1.729743
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: elemental pareja charge/block
+ok 24 - elemental pareja charge/block
+  ---
+  duration_ms: 0.696222
+  type: 'test'
+  ...
+# Subtest: elemental pareja charge/charge
+ok 25 - elemental pareja charge/charge
+  ---
+  duration_ms: 0.671415
+  type: 'test'
+  ...
+# Subtest: multiverse pareja move/move
+ok 26 - multiverse pareja move/move
+  ---
+  duration_ms: 0.670975
+  type: 'test'
+  ...
+# Subtest: multiverse pareja move/recruit
+ok 27 - multiverse pareja move/recruit
+  ---
+  duration_ms: 0.854755
+  type: 'test'
+  ...
+# Subtest: multiverse pareja move/exchange
+not ok 28 - multiverse pareja move/exchange
+  ---
+  duration_ms: 0.748018
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: multiverse pareja move/block
+ok 29 - multiverse pareja move/block
+  ---
+  duration_ms: 0.866722
+  type: 'test'
+  ...
+# Subtest: multiverse pareja move/charge
+ok 30 - multiverse pareja move/charge
+  ---
+  duration_ms: 0.750531
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/move
+ok 31 - multiverse pareja recruit/move
+  ---
+  duration_ms: 0.740908
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/recruit
+ok 32 - multiverse pareja recruit/recruit
+  ---
+  duration_ms: 0.597177
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/exchange
+ok 33 - multiverse pareja recruit/exchange
+  ---
+  duration_ms: 0.430442
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/block
+ok 34 - multiverse pareja recruit/block
+  ---
+  duration_ms: 0.4769
+  type: 'test'
+  ...
+# Subtest: multiverse pareja recruit/charge
+ok 35 - multiverse pareja recruit/charge
+  ---
+  duration_ms: 0.399386
+  type: 'test'
+  ...
+# Subtest: multiverse pareja exchange/move
+ok 36 - multiverse pareja exchange/move
+  ---
+  duration_ms: 0.671105
+  type: 'test'
+  ...
+# Subtest: multiverse pareja exchange/recruit
+ok 37 - multiverse pareja exchange/recruit
+  ---
+  duration_ms: 0.700549
+  type: 'test'
+  ...
+# Subtest: multiverse pareja exchange/exchange
+not ok 38 - multiverse pareja exchange/exchange
+  ---
+  duration_ms: 0.999256
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: multiverse pareja exchange/block
+ok 39 - multiverse pareja exchange/block
+  ---
+  duration_ms: 0.793124
+  type: 'test'
+  ...
+# Subtest: multiverse pareja exchange/charge
+ok 40 - multiverse pareja exchange/charge
+  ---
+  duration_ms: 0.823539
+  type: 'test'
+  ...
+# Subtest: multiverse pareja block/move
+ok 41 - multiverse pareja block/move
+  ---
+  duration_ms: 0.759264
+  type: 'test'
+  ...
+# Subtest: multiverse pareja block/recruit
+ok 42 - multiverse pareja block/recruit
+  ---
+  duration_ms: 0.690474
+  type: 'test'
+  ...
+# Subtest: multiverse pareja block/exchange
+not ok 43 - multiverse pareja block/exchange
+  ---
+  duration_ms: 0.649523
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: multiverse pareja block/block
+ok 44 - multiverse pareja block/block
+  ---
+  duration_ms: 0.64008
+  type: 'test'
+  ...
+# Subtest: multiverse pareja block/charge
+ok 45 - multiverse pareja block/charge
+  ---
+  duration_ms: 0.83851
+  type: 'test'
+  ...
+# Subtest: multiverse pareja charge/move
+ok 46 - multiverse pareja charge/move
+  ---
+  duration_ms: 0.78339
+  type: 'test'
+  ...
+# Subtest: multiverse pareja charge/recruit
+ok 47 - multiverse pareja charge/recruit
+  ---
+  duration_ms: 0.859792
+  type: 'test'
+  ...
+# Subtest: multiverse pareja charge/exchange
+not ok 48 - multiverse pareja charge/exchange
+  ---
+  duration_ms: 0.62006
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: multiverse pareja charge/block
+ok 49 - multiverse pareja charge/block
+  ---
+  duration_ms: 0.731032
+  type: 'test'
+  ...
+# Subtest: multiverse pareja charge/charge
+ok 50 - multiverse pareja charge/charge
+  ---
+  duration_ms: 0.671405
+  type: 'test'
+  ...
+# Subtest: beasts pareja move/move
+ok 51 - beasts pareja move/move
+  ---
+  duration_ms: 0.616254
+  type: 'test'
+  ...
+# Subtest: beasts pareja move/recruit
+ok 52 - beasts pareja move/recruit
+  ---
+  duration_ms: 0.857939
+  type: 'test'
+  ...
+# Subtest: beasts pareja move/exchange
+not ok 53 - beasts pareja move/exchange
+  ---
+  duration_ms: 0.693307
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: beasts pareja move/block
+ok 54 - beasts pareja move/block
+  ---
+  duration_ms: 0.734778
+  type: 'test'
+  ...
+# Subtest: beasts pareja move/charge
+ok 55 - beasts pareja move/charge
+  ---
+  duration_ms: 0.720828
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/move
+ok 56 - beasts pareja recruit/move
+  ---
+  duration_ms: 0.582444
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/recruit
+ok 57 - beasts pareja recruit/recruit
+  ---
+  duration_ms: 0.397934
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/exchange
+ok 58 - beasts pareja recruit/exchange
+  ---
+  duration_ms: 0.441378
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/block
+ok 59 - beasts pareja recruit/block
+  ---
+  duration_ms: 0.38855
+  type: 'test'
+  ...
+# Subtest: beasts pareja recruit/charge
+ok 60 - beasts pareja recruit/charge
+  ---
+  duration_ms: 0.453345
+  type: 'test'
+  ...
+# Subtest: beasts pareja exchange/move
+ok 61 - beasts pareja exchange/move
+  ---
+  duration_ms: 0.906972
+  type: 'test'
+  ...
+# Subtest: beasts pareja exchange/recruit
+ok 62 - beasts pareja exchange/recruit
+  ---
+  duration_ms: 0.666648
+  type: 'test'
+  ...
+# Subtest: beasts pareja exchange/exchange
+not ok 63 - beasts pareja exchange/exchange
+  ---
+  duration_ms: 0.658867
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: beasts pareja exchange/block
+ok 64 - beasts pareja exchange/block
+  ---
+  duration_ms: 0.634302
+  type: 'test'
+  ...
+# Subtest: beasts pareja exchange/charge
+ok 65 - beasts pareja exchange/charge
+  ---
+  duration_ms: 0.598539
+  type: 'test'
+  ...
+# Subtest: beasts pareja block/move
+ok 66 - beasts pareja block/move
+  ---
+  duration_ms: 0.624086
+  type: 'test'
+  ...
+# Subtest: beasts pareja block/recruit
+ok 67 - beasts pareja block/recruit
+  ---
+  duration_ms: 0.704705
+  type: 'test'
+  ...
+# Subtest: beasts pareja block/exchange
+not ok 68 - beasts pareja block/exchange
+  ---
+  duration_ms: 0.606891
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: beasts pareja block/block
+ok 69 - beasts pareja block/block
+  ---
+  duration_ms: 0.632048
+  type: 'test'
+  ...
+# Subtest: beasts pareja block/charge
+ok 70 - beasts pareja block/charge
+  ---
+  duration_ms: 0.63359
+  type: 'test'
+  ...
+# Subtest: beasts pareja charge/move
+ok 71 - beasts pareja charge/move
+  ---
+  duration_ms: 0.787726
+  type: 'test'
+  ...
+# Subtest: beasts pareja charge/recruit
+ok 72 - beasts pareja charge/recruit
+  ---
+  duration_ms: 0.645027
+  type: 'test'
+  ...
+# Subtest: beasts pareja charge/exchange
+not ok 73 - beasts pareja charge/exchange
+  ---
+  duration_ms: 0.727388
+  type: 'test'
+  location: '/mnt/data/rift-alpha18/acceptance18.test.mjs:5:70'
+  failureType: 'testCodeFailure'
+  error: 'acción inválida'
+  code: 'ERR_TEST_FAILURE'
+  stack: |-
+    need (file:///mnt/data/rift-alpha18/engine.mjs:7:30)
+    effect (file:///mnt/data/rift-alpha18/engine.mjs:16:373)
+    act (file:///mnt/data/rift-alpha18/engine.mjs:19:503)
+    TestContext.<anonymous> (file:///mnt/data/rift-alpha18/acceptance18.test.mjs:7:194)
+    Test.runInAsyncScope (node:async_hooks:214:14)
+    Test.run (node:internal/test_runner/test:1047:25)
+    Test.processPendingSubtests (node:internal/test_runner/test:744:18)
+    Test.postRun (node:internal/test_runner/test:1173:19)
+    Test.run (node:internal/test_runner/test:1101:12)
+    async Test.processPendingSubtests (node:internal/test_runner/test:744:7)
+  ...
+# Subtest: beasts pareja charge/block
+ok 74 - beasts pareja charge/block
+  ---
+  duration_ms: 0.6333
+  type: 'test'
+  ...
+# Subtest: beasts pareja charge/charge
+ok 75 - beasts pareja charge/charge
+  ---
+  duration_ms: 0.835416
+  type: 'test'
+  ...
+# Subtest: elemental 1 amenaza dado y transición
+ok 76 - elemental 1 amenaza dado y transición
+  ---
+  duration_ms: 0.988852
+  type: 'test'
+  ...
+# Subtest: elemental 2 amenaza dado y transición
+ok 77 - elemental 2 amenaza dado y transición
+  ---
+  duration_ms: 0.541755
+  type: 'test'
+  ...
+# Subtest: elemental 3 amenaza dado y transición
+ok 78 - elemental 3 amenaza dado y transición
+  ---
+  duration_ms: 0.707608
+  type: 'test'
+  ...
+# Subtest: elemental 4 amenaza dado y transición
+ok 79 - elemental 4 amenaza dado y transición
+  ---
+  duration_ms: 0.511581
+  type: 'test'
+  ...
+# Subtest: elemental 5 amenaza dado y transición
+ok 80 - elemental 5 amenaza dado y transición
+  ---
+  duration_ms: 0.624607
+  type: 'test'
+  ...
+# Subtest: multiverse 1 amenaza dado y transición
+ok 81 - multiverse 1 amenaza dado y transición
+  ---
+  duration_ms: 0.538491
+  type: 'test'
+  ...
+# Subtest: multiverse 2 amenaza dado y transición
+ok 82 - multiverse 2 amenaza dado y transición
+  ---
+  duration_ms: 0.56594
+  type: 'test'
+  ...
+# Subtest: multiverse 3 amenaza dado y transición
+ok 83 - multiverse 3 amenaza dado y transición
+  ---
+  duration_ms: 0.638407
+  type: 'test'
+  ...
+# Subtest: multiverse 4 amenaza dado y transición
+ok 84 - multiverse 4 amenaza dado y transición
+  ---
+  duration_ms: 0.6198
+  type: 'test'
+  ...
+# Subtest: multiverse 5 amenaza dado y transición
+ok 85 - multiverse 5 amenaza dado y transición
+  ---
+  duration_ms: 0.795518
+  type: 'test'
+  ...
+# Subtest: beasts 1 amenaza dado y transición
+ok 86 - beasts 1 amenaza dado y transición
+  ---
+  duration_ms: 1.108097
+  type: 'test'
+  ...
+# Subtest: beasts 2 amenaza dado y transición
+ok 87 - beasts 2 amenaza dado y transición
+  ---
+  duration_ms: 0.532181
+  type: 'test'
+  ...
+# Subtest: beasts 3 amenaza dado y transición
+ok 88 - beasts 3 amenaza dado y transición
+  ---
+  duration_ms: 0.652638
+  type: 'test'
+  ...
+# Subtest: beasts 4 amenaza dado y transición
+ok 89 - beasts 4 amenaza dado y transición
+  ---
+  duration_ms: 0.706687
+  type: 'test'
+  ...
+# Subtest: beasts 5 amenaza dado y transición
+ok 90 - beasts 5 amenaza dado y transición
+  ---
+  duration_ms: 0.60599
+  type: 'test'
+  ...
+# Subtest: elemental ciclo triple
+ok 91 - elemental ciclo triple
+  ---
+  duration_ms: 0.451062
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo triple
+ok 92 - multiverse ciclo triple
+  ---
+  duration_ms: 0.383362
+  type: 'test'
+  ...
+# Subtest: beasts ciclo triple
+ok 93 - beasts ciclo triple
+  ---
+  duration_ms: 0.296635
+  type: 'test'
+  ...
+# Subtest: elemental catálogo
+ok 94 - elemental catálogo
+  ---
+  duration_ms: 1.544427
+  type: 'test'
+  ...
+# Subtest: elemental preparación 1
+ok 95 - elemental preparación 1
+  ---
+  duration_ms: 1.194072
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 1
+ok 96 - elemental ciclo 1
+  ---
+  duration_ms: 37.067135
+  type: 'test'
+  ...
+# Subtest: elemental preparación 2
+ok 97 - elemental preparación 2
+  ---
+  duration_ms: 0.366949
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 2
+ok 98 - elemental ciclo 2
+  ---
+  duration_ms: 37.320506
+  type: 'test'
+  ...
+# Subtest: elemental preparación 3
+ok 99 - elemental preparación 3
+  ---
+  duration_ms: 0.370844
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 3
+ok 100 - elemental ciclo 3
+  ---
+  duration_ms: 49.141196
+  type: 'test'
+  ...
+# Subtest: elemental preparación 4
+ok 101 - elemental preparación 4
+  ---
+  duration_ms: 0.283336
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 4
+ok 102 - elemental ciclo 4
+  ---
+  duration_ms: 75.093446
+  type: 'test'
+  ...
+# Subtest: elemental preparación 5
+ok 103 - elemental preparación 5
+  ---
+  duration_ms: 0.593571
+  type: 'test'
+  ...
+# Subtest: elemental ciclo 5
+ok 104 - elemental ciclo 5
+  ---
+  duration_ms: 80.882063
+  type: 'test'
+  ...
+# Subtest: elemental acción inválida inmutable
+ok 105 - elemental acción inválida inmutable
+  ---
+  duration_ms: 0.650014
+  type: 'test'
+  ...
+# Subtest: elemental recarga legítima
+ok 106 - elemental recarga legítima
+  ---
+  duration_ms: 0.412916
+  type: 'test'
+  ...
+# Subtest: multiverse catálogo
+ok 107 - multiverse catálogo
+  ---
+  duration_ms: 0.075411
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 1
+ok 108 - multiverse preparación 1
+  ---
+  duration_ms: 0.095139
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 1
+ok 109 - multiverse ciclo 1
+  ---
+  duration_ms: 35.168837
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 2
+ok 110 - multiverse preparación 2
+  ---
+  duration_ms: 0.209217
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 2
+ok 111 - multiverse ciclo 2
+  ---
+  duration_ms: 40.10964
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 3
+ok 112 - multiverse preparación 3
+  ---
+  duration_ms: 0.233403
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 3
+ok 113 - multiverse ciclo 3
+  ---
+  duration_ms: 47.766007
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 4
+ok 114 - multiverse preparación 4
+  ---
+  duration_ms: 0.223728
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 4
+ok 115 - multiverse ciclo 4
+  ---
+  duration_ms: 70.174697
+  type: 'test'
+  ...
+# Subtest: multiverse preparación 5
+ok 116 - multiverse preparación 5
+  ---
+  duration_ms: 0.276446
+  type: 'test'
+  ...
+# Subtest: multiverse ciclo 5
+ok 117 - multiverse ciclo 5
+  ---
+  duration_ms: 78.443083
+  type: 'test'
+  ...
+# Subtest: multiverse acción inválida inmutable
+ok 118 - multiverse acción inválida inmutable
+  ---
+  duration_ms: 0.317486
+  type: 'test'
+  ...
+# Subtest: multiverse recarga legítima
+ok 119 - multiverse recarga legítima
+  ---
+  duration_ms: 0.159434
+  type: 'test'
+  ...
+# Subtest: beasts catálogo
+ok 120 - beasts catálogo
+  ---
+  duration_ms: 0.065657
+  type: 'test'
+  ...
+# Subtest: beasts preparación 1
+ok 121 - beasts preparación 1
+  ---
+  duration_ms: 0.078886
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 1
+ok 122 - beasts ciclo 1
+  ---
+  duration_ms: 35.621613
+  type: 'test'
+  ...
+# Subtest: beasts preparación 2
+ok 123 - beasts preparación 2
+  ---
+  duration_ms: 0.287371
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 2
+ok 124 - beasts ciclo 2
+  ---
+  duration_ms: 39.499253
+  type: 'test'
+  ...
+# Subtest: beasts preparación 3
+ok 125 - beasts preparación 3
+  ---
+  duration_ms: 0.233403
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 3
+ok 126 - beasts ciclo 3
+  ---
+  duration_ms: 47.326653
+  type: 'test'
+  ...
+# Subtest: beasts preparación 4
+ok 127 - beasts preparación 4
+  ---
+  duration_ms: 0.930276
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 4
+ok 128 - beasts ciclo 4
+  ---
+  duration_ms: 72.289009
+  type: 'test'
+  ...
+# Subtest: beasts preparación 5
+ok 129 - beasts preparación 5
+  ---
+  duration_ms: 0.408991
+  type: 'test'
+  ...
+# Subtest: beasts ciclo 5
+ok 130 - beasts ciclo 5
+  ---
+  duration_ms: 77.734352
+  type: 'test'
+  ...
+# Subtest: beasts acción inválida inmutable
+ok 131 - beasts acción inválida inmutable
+  ---
+  duration_ms: 0.265659
+  type: 'test'
+  ...
+# Subtest: beasts recarga legítima
+ok 132 - beasts recarga legítima
+  ---
+  duration_ms: 0.175027
+  type: 'test'
+  ...
+# Subtest: misión exacta y adyacencia
+ok 133 - misión exacta y adyacencia
+  ---
+  duration_ms: 0.202186
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción recruit
+ok 134 - elemental 1 reacción recruit
+  ---
+  duration_ms: 0.351305
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción skills
+ok 135 - elemental 1 reacción skills
+  ---
+  duration_ms: 0.166414
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción reaction
+ok 136 - elemental 1 reacción reaction
+  ---
+  duration_ms: 0.257959
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción die
+ok 137 - elemental 1 reacción die
+  ---
+  duration_ms: 0.159014
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción challenge
+ok 138 - elemental 1 reacción challenge
+  ---
+  duration_ms: 0.209988
+  type: 'test'
+  ...
+# Subtest: elemental 1 reacción rest
+ok 139 - elemental 1 reacción rest
+  ---
+  duration_ms: 0.154186
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción recruit
+ok 140 - elemental 2 reacción recruit
+  ---
+  duration_ms: 0.147426
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción skills
+ok 141 - elemental 2 reacción skills
+  ---
+  duration_ms: 0.283716
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción reaction
+ok 142 - elemental 2 reacción reaction
+  ---
+  duration_ms: 0.164602
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción die
+ok 143 - elemental 2 reacción die
+  ---
+  duration_ms: 0.208486
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción challenge
+ok 144 - elemental 2 reacción challenge
+  ---
+  duration_ms: 0.144602
+  type: 'test'
+  ...
+# Subtest: elemental 2 reacción rest
+ok 145 - elemental 2 reacción rest
+  ---
+  duration_ms: 0.138734
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción recruit
+ok 146 - elemental 3 reacción recruit
+  ---
+  duration_ms: 0.136331
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción skills
+ok 147 - elemental 3 reacción skills
+  ---
+  duration_ms: 0.232842
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción reaction
+ok 148 - elemental 3 reacción reaction
+  ---
+  duration_ms: 0.310656
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción die
+ok 149 - elemental 3 reacción die
+  ---
+  duration_ms: 0.160115
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción challenge
+ok 150 - elemental 3 reacción challenge
+  ---
+  duration_ms: 0.226413
+  type: 'test'
+  ...
+# Subtest: elemental 3 reacción rest
+ok 151 - elemental 3 reacción rest
+  ---
+  duration_ms: 0.156249
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción recruit
+ok 152 - elemental 4 reacción recruit
+  ---
+  duration_ms: 0.273702
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción skills
+ok 153 - elemental 4 reacción skills
+  ---
+  duration_ms: 0.161758
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción reaction
+ok 154 - elemental 4 reacción reaction
+  ---
+  duration_ms: 0.151973
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción die
+ok 155 - elemental 4 reacción die
+  ---
+  duration_ms: 0.179233
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción challenge
+ok 156 - elemental 4 reacción challenge
+  ---
+  duration_ms: 0.22464
+  type: 'test'
+  ...
+# Subtest: elemental 4 reacción rest
+ok 157 - elemental 4 reacción rest
+  ---
+  duration_ms: 0.182538
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción recruit
+ok 158 - elemental 5 reacción recruit
+  ---
+  duration_ms: 0.151372
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción skills
+ok 159 - elemental 5 reacción skills
+  ---
+  duration_ms: 0.473715
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción reaction
+ok 160 - elemental 5 reacción reaction
+  ---
+  duration_ms: 0.226192
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción die
+ok 161 - elemental 5 reacción die
+  ---
+  duration_ms: 0.162459
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción challenge
+ok 162 - elemental 5 reacción challenge
+  ---
+  duration_ms: 0.228866
+  type: 'test'
+  ...
+# Subtest: elemental 5 reacción rest
+ok 163 - elemental 5 reacción rest
+  ---
+  duration_ms: 0.20431
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción recruit
+ok 164 - multiverse 1 reacción recruit
+  ---
+  duration_ms: 0.141908
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción skills
+ok 165 - multiverse 1 reacción skills
+  ---
+  duration_ms: 0.181677
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción reaction
+ok 166 - multiverse 1 reacción reaction
+  ---
+  duration_ms: 0.142309
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción die
+ok 167 - multiverse 1 reacción die
+  ---
+  duration_ms: 0.134868
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción challenge
+ok 168 - multiverse 1 reacción challenge
+  ---
+  duration_ms: 0.131743
+  type: 'test'
+  ...
+# Subtest: multiverse 1 reacción rest
+ok 169 - multiverse 1 reacción rest
+  ---
+  duration_ms: 0.133396
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción recruit
+ok 170 - multiverse 2 reacción recruit
+  ---
+  duration_ms: 0.215025
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción skills
+ok 171 - multiverse 2 reacción skills
+  ---
+  duration_ms: 0.172463
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción reaction
+ok 172 - multiverse 2 reacción reaction
+  ---
+  duration_ms: 0.13643
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción die
+ok 173 - multiverse 2 reacción die
+  ---
+  duration_ms: 0.16361
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción challenge
+ok 174 - multiverse 2 reacción challenge
+  ---
+  duration_ms: 0.138293
+  type: 'test'
+  ...
+# Subtest: multiverse 2 reacción rest
+ok 175 - multiverse 2 reacción rest
+  ---
+  duration_ms: 0.223198
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción recruit
+ok 176 - multiverse 3 reacción recruit
+  ---
+  duration_ms: 0.194055
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción skills
+ok 177 - multiverse 3 reacción skills
+  ---
+  duration_ms: 0.147055
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción reaction
+ok 178 - multiverse 3 reacción reaction
+  ---
+  duration_ms: 0.135339
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción die
+ok 179 - multiverse 3 reacción die
+  ---
+  duration_ms: 0.145894
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción challenge
+ok 180 - multiverse 3 reacción challenge
+  ---
+  duration_ms: 0.249326
+  type: 'test'
+  ...
+# Subtest: multiverse 3 reacción rest
+ok 181 - multiverse 3 reacción rest
+  ---
+  duration_ms: 0.158543
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción recruit
+ok 182 - multiverse 4 reacción recruit
+  ---
+  duration_ms: 0.203208
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción skills
+ok 183 - multiverse 4 reacción skills
+  ---
+  duration_ms: 0.141227
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción reaction
+ok 184 - multiverse 4 reacción reaction
+  ---
+  duration_ms: 0.130271
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción die
+ok 185 - multiverse 4 reacción die
+  ---
+  duration_ms: 0.130361
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción challenge
+ok 186 - multiverse 4 reacción challenge
+  ---
+  duration_ms: 0.128599
+  type: 'test'
+  ...
+# Subtest: multiverse 4 reacción rest
+ok 187 - multiverse 4 reacción rest
+  ---
+  duration_ms: 0.127748
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción recruit
+ok 188 - multiverse 5 reacción recruit
+  ---
+  duration_ms: 0.185502
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción skills
+ok 189 - multiverse 5 reacción skills
+  ---
+  duration_ms: 0.139645
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción reaction
+ok 190 - multiverse 5 reacción reaction
+  ---
+  duration_ms: 0.133135
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción die
+ok 191 - multiverse 5 reacción die
+  ---
+  duration_ms: 0.231871
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción challenge
+ok 192 - multiverse 5 reacción challenge
+  ---
+  duration_ms: 0.140657
+  type: 'test'
+  ...
+# Subtest: multiverse 5 reacción rest
+ok 193 - multiverse 5 reacción rest
+  ---
+  duration_ms: 0.214475
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción recruit
+ok 194 - beasts 1 reacción recruit
+  ---
+  duration_ms: 0.143791
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción skills
+ok 195 - beasts 1 reacción skills
+  ---
+  duration_ms: 0.132955
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción reaction
+ok 196 - beasts 1 reacción reaction
+  ---
+  duration_ms: 0.181196
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción die
+ok 197 - beasts 1 reacción die
+  ---
+  duration_ms: 0.144632
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción challenge
+ok 198 - beasts 1 reacción challenge
+  ---
+  duration_ms: 0.12942
+  type: 'test'
+  ...
+# Subtest: beasts 1 reacción rest
+ok 199 - beasts 1 reacción rest
+  ---
+  duration_ms: 0.125204
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción recruit
+ok 200 - beasts 2 reacción recruit
+  ---
+  duration_ms: 0.142879
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción skills
+ok 201 - beasts 2 reacción skills
+  ---
+  duration_ms: 0.12975
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción reaction
+ok 202 - beasts 2 reacción reaction
+  ---
+  duration_ms: 0.219232
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción die
+ok 203 - beasts 2 reacción die
+  ---
+  duration_ms: 0.138784
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción challenge
+ok 204 - beasts 2 reacción challenge
+  ---
+  duration_ms: 0.560223
+  type: 'test'
+  ...
+# Subtest: beasts 2 reacción rest
+ok 205 - beasts 2 reacción rest
+  ---
+  duration_ms: 0.141738
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción recruit
+ok 206 - beasts 3 reacción recruit
+  ---
+  duration_ms: 0.166364
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción skills
+ok 207 - beasts 3 reacción skills
+  ---
+  duration_ms: 0.138043
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción reaction
+ok 208 - beasts 3 reacción reaction
+  ---
+  duration_ms: 0.128919
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción die
+ok 209 - beasts 3 reacción die
+  ---
+  duration_ms: 0.157101
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción challenge
+ok 210 - beasts 3 reacción challenge
+  ---
+  duration_ms: 0.182327
+  type: 'test'
+  ...
+# Subtest: beasts 3 reacción rest
+ok 211 - beasts 3 reacción rest
+  ---
+  duration_ms: 0.132124
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción recruit
+ok 212 - beasts 4 reacción recruit
+  ---
+  duration_ms: 0.15022
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción skills
+ok 213 - beasts 4 reacción skills
+  ---
+  duration_ms: 0.13579
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción reaction
+ok 214 - beasts 4 reacción reaction
+  ---
+  duration_ms: 0.281183
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción die
+ok 215 - beasts 4 reacción die
+  ---
+  duration_ms: 0.17012
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción challenge
+ok 216 - beasts 4 reacción challenge
+  ---
+  duration_ms: 0.160135
+  type: 'test'
+  ...
+# Subtest: beasts 4 reacción rest
+ok 217 - beasts 4 reacción rest
+  ---
+  duration_ms: 0.132004
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción recruit
+ok 218 - beasts 5 reacción recruit
+  ---
+  duration_ms: 0.124482
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción skills
+ok 219 - beasts 5 reacción skills
+  ---
+  duration_ms: 0.124182
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción reaction
+ok 220 - beasts 5 reacción reaction
+  ---
+  duration_ms: 0.125784
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción die
+ok 221 - beasts 5 reacción die
+  ---
+  duration_ms: 0.157271
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción challenge
+ok 222 - beasts 5 reacción challenge
+  ---
+  duration_ms: 0.12989
+  type: 'test'
+  ...
+# Subtest: beasts 5 reacción rest
+ok 223 - beasts 5 reacción rest
+  ---
+  duration_ms: 0.128698
+  type: 'test'
+  ...
+# Subtest: elemental IA 0 selecciona poder
+ok 224 - elemental IA 0 selecciona poder
+  ---
+  duration_ms: 301.277892
+  type: 'test'
+  ...
+# Subtest: elemental IA 1 selecciona poder
+ok 225 - elemental IA 1 selecciona poder
+  ---
+  duration_ms: 294.632298
+  type: 'test'
+  ...
+# Subtest: elemental IA 2 selecciona poder
+ok 226 - elemental IA 2 selecciona poder
+  ---
+  duration_ms: 420.334633
+  type: 'test'
+  ...
+# Subtest: multiverse IA 0 selecciona poder
+ok 227 - multiverse IA 0 selecciona poder
+  ---
+  duration_ms: 309.072582
+  type: 'test'
+  ...
+# Subtest: multiverse IA 1 selecciona poder
+ok 228 - multiverse IA 1 selecciona poder
+  ---
+  duration_ms: 297.533606
+  type: 'test'
+  ...
+# Subtest: multiverse IA 2 selecciona poder
+ok 229 - multiverse IA 2 selecciona poder
+  ---
+  duration_ms: 428.736264
+  type: 'test'
+  ...
+# Subtest: beasts IA 0 selecciona poder
+ok 230 - beasts IA 0 selecciona poder
+  ---
+  duration_ms: 288.433129
+  type: 'test'
+  ...
+# Subtest: beasts IA 1 selecciona poder
+ok 231 - beasts IA 1 selecciona poder
+  ---
+  duration_ms: 285.461647
+  type: 'test'
+  ...
+# Subtest: beasts IA 2 selecciona poder
+ok 232 - beasts IA 2 selecciona poder
+  ---
+  duration_ms: 384.939674
+  type: 'test'
+  ...
+# Subtest: elemental recarga repetida por carta y ciclo
+ok 233 - elemental recarga repetida por carta y ciclo
+  ---
+  duration_ms: 0.619089
+  type: 'test'
+  ...
+# Subtest: multiverse recarga repetida por carta y ciclo
+ok 234 - multiverse recarga repetida por carta y ciclo
+  ---
+  duration_ms: 0.414889
+  type: 'test'
+  ...
+# Subtest: beasts recarga repetida por carta y ciclo
+ok 235 - beasts recarga repetida por carta y ciclo
+  ---
+  duration_ms: 0.354771
+  type: 'test'
+  ...
+1..235
+# tests 235
+# suites 0
+# pass 223
+# fail 12
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3985.748316

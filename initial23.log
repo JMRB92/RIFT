@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: elemental 1 tres jefes consecutivos
+ok 1 - elemental 1 tres jefes consecutivos
+  ---
+  duration_ms: 4.282677
+  type: 'test'
+  ...
+# Subtest: elemental 2 tres jefes consecutivos
+ok 2 - elemental 2 tres jefes consecutivos
+  ---
+  duration_ms: 1.860951
+  type: 'test'
+  ...
+# Subtest: elemental 3 tres jefes consecutivos
+ok 3 - elemental 3 tres jefes consecutivos
+  ---
+  duration_ms: 1.334399
+  type: 'test'
+  ...
+# Subtest: elemental 4 tres jefes consecutivos
+ok 4 - elemental 4 tres jefes consecutivos
+  ---
+  duration_ms: 1.388029
+  type: 'test'
+  ...
+# Subtest: elemental 5 tres jefes consecutivos
+ok 5 - elemental 5 tres jefes consecutivos
+  ---
+  duration_ms: 1.977837
+  type: 'test'
+  ...
+# Subtest: elemental bloqueo de jefe por carta y héroe
+ok 6 - elemental bloqueo de jefe por carta y héroe
+  ---
+  duration_ms: 2.595377
+  type: 'test'
+  ...
+# Subtest: elemental desafío con power
+ok 7 - elemental desafío con power
+  ---
+  duration_ms: 0.69092
+  type: 'test'
+  ...
+# Subtest: elemental desafío con faction
+ok 8 - elemental desafío con faction
+  ---
+  duration_ms: 0.596318
+  type: 'test'
+  ...
+# Subtest: elemental desafío con move
+ok 9 - elemental desafío con move
+  ---
+  duration_ms: 0.736879
+  type: 'test'
+  ...
+# Subtest: elemental desafío con charge
+ok 10 - elemental desafío con charge
+  ---
+  duration_ms: 0.855067
+  type: 'test'
+  ...
+# Subtest: elemental final durante desafío lost
+ok 11 - elemental final durante desafío lost
+  ---
+  duration_ms: 0.772482
+  type: 'test'
+  ...
+# Subtest: elemental final durante desafío exhausted
+ok 12 - elemental final durante desafío exhausted
+  ---
+  duration_ms: 0.612963
+  type: 'test'
+  ...
+# Subtest: elemental victoria inmediata último jefe
+ok 13 - elemental victoria inmediata último jefe
+  ---
+  duration_ms: 0.481925
+  type: 'test'
+  ...
+# Subtest: elemental prioridad quinta pérdida frente a última carta
+ok 14 - elemental prioridad quinta pérdida frente a última carta
+  ---
+  duration_ms: 0.282996
+  type: 'test'
+  ...
+# Subtest: elemental última carta en movimiento
+ok 15 - elemental última carta en movimiento
+  ---
+  duration_ms: 0.323757
+  type: 'test'
+  ...
+# Subtest: multiverse 1 tres jefes consecutivos
+ok 16 - multiverse 1 tres jefes consecutivos
+  ---
+  duration_ms: 1.453989
+  type: 'test'
+  ...
+# Subtest: multiverse 2 tres jefes consecutivos
+ok 17 - multiverse 2 tres jefes consecutivos
+  ---
+  duration_ms: 1.172444
+  type: 'test'
+  ...
+# Subtest: multiverse 3 tres jefes consecutivos
+ok 18 - multiverse 3 tres jefes consecutivos
+  ---
+  duration_ms: 1.178153
+  type: 'test'
+  ...
+# Subtest: multiverse 4 tres jefes consecutivos
+ok 19 - multiverse 4 tres jefes consecutivos
+  ---
+  duration_ms: 1.165915
+  type: 'test'
+  ...
+# Subtest: multiverse 5 tres jefes consecutivos
+ok 20 - multiverse 5 tres jefes consecutivos
+  ---
+  duration_ms: 1.534279
+  type: 'test'
+  ...
+# Subtest: multiverse bloqueo de jefe por carta y héroe
+ok 21 - multiverse bloqueo de jefe por carta y héroe
+  ---
+  duration_ms: 1.157242
+  type: 'test'
+  ...
+# Subtest: multiverse desafío con power
+ok 22 - multiverse desafío con power
+  ---
+  duration_ms: 0.481514
+  type: 'test'
+  ...
+# Subtest: multiverse desafío con faction
+ok 23 - multiverse desafío con faction
+  ---
+  duration_ms: 0.627555
+  type: 'test'
+  ...
+# Subtest: multiverse desafío con move
+ok 24 - multiverse desafío con move
+  ---
+  duration_ms: 0.560463
+  type: 'test'
+  ...
+# Subtest: multiverse desafío con charge
+ok 25 - multiverse desafío con charge
+  ---
+  duration_ms: 0.576608
+  type: 'test'
+  ...
+# Subtest: multiverse final durante desafío lost
+ok 26 - multiverse final durante desafío lost
+  ---
+  duration_ms: 1.094748
+  type: 'test'
+  ...
+# Subtest: multiverse final durante desafío exhausted
+ok 27 - multiverse final durante desafío exhausted
+  ---
+  duration_ms: 0.803299
+  type: 'test'
+  ...
+# Subtest: multiverse victoria inmediata último jefe
+ok 28 - multiverse victoria inmediata último jefe
+  ---
+  duration_ms: 0.549517
+  type: 'test'
+  ...
+# Subtest: multiverse prioridad quinta pérdida frente a última carta
+ok 29 - multiverse prioridad quinta pérdida frente a última carta
+  ---
+  duration_ms: 0.248073
+  type: 'test'
+  ...
+# Subtest: multiverse última carta en movimiento
+ok 30 - multiverse última carta en movimiento
+  ---
+  duration_ms: 0.198949
+  type: 'test'
+  ...
+# Subtest: beasts 1 tres jefes consecutivos
+ok 31 - beasts 1 tres jefes consecutivos
+  ---
+  duration_ms: 1.201689
+  type: 'test'
+  ...
+# Subtest: beasts 2 tres jefes consecutivos
+ok 32 - beasts 2 tres jefes consecutivos
+  ---
+  duration_ms: 2.125119
+  type: 'test'
+  ...
+# Subtest: beasts 3 tres jefes consecutivos
+ok 33 - beasts 3 tres jefes consecutivos
+  ---
+  duration_ms: 1.786238
+  type: 'test'
+  ...
+# Subtest: beasts 4 tres jefes consecutivos
+ok 34 - beasts 4 tres jefes consecutivos
+  ---
+  duration_ms: 1.260828
+  type: 'test'
+  ...
+# Subtest: beasts 5 tres jefes consecutivos
+ok 35 - beasts 5 tres jefes consecutivos
+  ---
+  duration_ms: 1.165695
+  type: 'test'
+  ...
+# Subtest: beasts bloqueo de jefe por carta y héroe
+ok 36 - beasts bloqueo de jefe por carta y héroe
+  ---
+  duration_ms: 1.217603
+  type: 'test'
+  ...
+# Subtest: beasts desafío con power
+ok 37 - beasts desafío con power
+  ---
+  duration_ms: 0.57188
+  type: 'test'
+  ...
+# Subtest: beasts desafío con faction
+ok 38 - beasts desafío con faction
+  ---
+  duration_ms: 0.678481
+  type: 'test'
+  ...
+# Subtest: beasts desafío con move
+ok 39 - beasts desafío con move
+  ---
+  duration_ms: 0.515005
+  type: 'test'
+  ...
+# Subtest: beasts desafío con charge
+ok 40 - beasts desafío con charge
+  ---
+  duration_ms: 0.516007
+  type: 'test'
+  ...
+# Subtest: beasts final durante desafío lost
+ok 41 - beasts final durante desafío lost
+  ---
+  duration_ms: 0.473443
+  type: 'test'
+  ...
+# Subtest: beasts final durante desafío exhausted
+ok 42 - beasts final durante desafío exhausted
+  ---
+  duration_ms: 0.443127
+  type: 'test'
+  ...
+# Subtest: beasts victoria inmediata último jefe
+ok 43 - beasts victoria inmediata último jefe
+  ---
+  duration_ms: 0.386742
+  type: 'test'
+  ...
+# Subtest: beasts prioridad quinta pérdida frente a última carta
+ok 44 - beasts prioridad quinta pérdida frente a última carta
+  ---
+  duration_ms: 0.147752
+  type: 'test'
+  ...
+# Subtest: beasts última carta en movimiento
+ok 45 - beasts última carta en movimiento
+  ---
+  duration_ms: 0.136245
+  type: 'test'
+  ...
+# Subtest: clasificación frontera 0
+ok 46 - clasificación frontera 0
+  ---
+  duration_ms: 0.15944
+  type: 'test'
+  ...
+# Subtest: clasificación frontera 1
+ok 47 - clasificación frontera 1
+  ---
+  duration_ms: 0.043436
+  type: 'test'
+  ...
+# Subtest: clasificación frontera 2
+ok 48 - clasificación frontera 2
+  ---
+  duration_ms: 0.034512
+  type: 'test'
+  ...
+# Subtest: clasificación frontera 3
+ok 49 - clasificación frontera 3
+  ---
+  duration_ms: 0.032799
+  type: 'test'
+  ...
+# Subtest: clasificación frontera 4
+ok 50 - clasificación frontera 4
+  ---
+  duration_ms: 0.066169
+  type: 'test'
+  ...
+# Subtest: clasificación frontera 5
+ok 51 - clasificación frontera 5
+  ---
+  duration_ms: 0.044637
+  type: 'test'
+  ...
+# Subtest: clasificación frontera 6
+ok 52 - clasificación frontera 6
+  ---
+  duration_ms: 0.035123
+  type: 'test'
+  ...
+# Subtest: clasificación frontera 7
+ok 53 - clasificación frontera 7
+  ---
+  duration_ms: 0.031167
+  type: 'test'
+  ...
+# Subtest: clasificación frontera 8
+ok 54 - clasificación frontera 8
+  ---
+  duration_ms: 0.087182
+  type: 'test'
+  ...
+# Subtest: clasificación rechaza partida activa y valores inválidos
+ok 55 - clasificación rechaza partida activa y valores inválidos
+  ---
+  duration_ms: 0.128273
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 121.676452

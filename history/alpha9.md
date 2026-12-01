@@ -1,0 +1,2 @@
+# RIFT 1.00 Alfa 7
+Derivado de Alfa 6. 39 pruebas superadas. Dado interactivo y preservación de habilidad pendiente durante poder de héroe. Tres políticas de IA experimentales. Simulación extensa interrumpida por límite de ejecución; no se certifica el objetivo de 3000. Pendientes: poderes durante combate y descanso, auditoría de jefes, clasificación y validación de IA. Roadmap histórico 15/71, sin nuevas tareas maestras cerradas.
