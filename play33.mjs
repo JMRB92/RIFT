@@ -1,0 +1,3 @@
+import {start, catalog} from './engine.mjs';
+import {validateCustom} from './local33.mjs';
+export function customStart(u,n,r,bosses,cards){const s=start(u,n,r,bosses);const selected=cards.map(validateCustom).filter(c=>c.u===u);if(selected.length>54)throw Error('Máximo 54 cartas por universo');const base=catalog(u).allies;const replacements=new Map(selected.map((c,i)=>[base[i].id,{...base[i],name:c.name,power:c.power,faction:c.faction,story:c.story,custom:true}]));const replace=c=>replacements.get(c.id)??c;s.deck=s.deck.map(replace);s.columns=s.columns.map(a=>a.map(replace));s.players.forEach(p=>p.hand=p.hand.map(replace));s.customGame=selected.length>0;return s;}
