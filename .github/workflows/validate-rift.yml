@@ -1,0 +1,22 @@
+name: Validate RIFT
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test
+      - run: node scripts/build.mjs
+      - run: find dist -name '*.mjs' -exec node --check {} \;
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rift-production
+          path: dist/
