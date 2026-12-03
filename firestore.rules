@@ -11,12 +11,26 @@ service cloud.firestore {
     request.resource.data.members == [request.auth.uid] &&
     request.resource.data.status == 'waiting' &&
     request.resource.data.created == request.time;
-   allow update: if signed() && resource.data.status == 'waiting' &&
+   allow update: if (signed() && resource.data.host == request.auth.uid && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']) && request.resource.data.status == 'playing') || signed() && resource.data.status == 'waiting' &&
     request.resource.data.diff(resource.data).affectedKeys().hasOnly(['members']) &&
     !(request.auth.uid in resource.data.members) &&
     request.resource.data.members == resource.data.members.concat([request.auth.uid]) &&
     request.resource.data.members.size() <= 5;
-   allow delete: if signed() && resource.data.host == request.auth.uid;
+   allow delete: if false;
+   function roomData() { return get(/databases/$(database)/documents/rooms/$(room)).data; }
+   function member() { return signed() && request.auth.uid in roomData().members; }
+   function host() { return member() && roomData().host == request.auth.uid; }
+   match /private/{id} { allow read, write: if host(); }
+   match /game/{id} { allow read: if member(); allow write: if host(); }
+   match /hands/{uid} { allow read: if member() && (request.auth.uid == uid || host()); allow write: if host(); }
+   match /moves/{uid} {
+    allow read: if member() && (request.auth.uid == uid || host());
+    allow create, update: if member() && request.auth.uid == uid &&
+      request.resource.data.keys().hasOnly(['action','rev']) &&
+      request.resource.data.action is string && request.resource.data.action.size() <= 2048 &&
+      request.resource.data.rev is int && request.resource.data.rev >= 0;
+    allow delete: if host();
+   }
   }
  }
 }
