@@ -51,3 +51,5 @@ $('customUpdate').onclick=()=>{try{commitCustom(customReplace(custom,customIndex
 $('customDelete').onclick=()=>{try{if(confirm('¿Eliminar esta carta?'))commitCustom(customRemove(custom,customIndex()))}catch(e){$('error').textContent=e.message}};
 
 installSound();
+
+import('./online.mjs').then(m=>m.installOnline()).catch(()=>{});
