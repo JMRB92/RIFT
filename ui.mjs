@@ -1,4 +1,4 @@
-import {sound,installSound} from './sound.mjs';
+import {sound,installSound,installMusic} from './sound.mjs';
 import {cardArt} from './art.mjs';
 import {campaignSetup,historyFilter,botHeroes,customRemove,customReplace} from './local-complete.mjs';
 import {customStart} from './play33.mjs';
@@ -50,6 +50,6 @@ $('customEdit').onclick=()=>{const c=custom[customIndex()];if(!c)return;$('world
 $('customUpdate').onclick=()=>{try{commitCustom(customReplace(custom,customIndex(),customForm()))}catch(e){$('error').textContent=e.message}};
 $('customDelete').onclick=()=>{try{if(confirm('¿Eliminar esta carta?'))commitCustom(customRemove(custom,customIndex()))}catch(e){$('error').textContent=e.message}};
 
-installSound();
+installSound();installMusic();
 
 import('./online.mjs').then(m=>m.installOnline()).catch(()=>{});
