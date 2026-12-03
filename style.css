@@ -11,3 +11,5 @@ body[data-world=beasts]{--realm:#68c994}
 #board{padding:12px;border:1px solid var(--realm,#aab4ca);border-radius:16px;background:radial-gradient(ellipse at center,#ffffff12,transparent)}
 @keyframes rift-enter{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){#board article,#enemies article,#hand article{animation:none;transition:none}}
+
+@media(max-width:600px){main{padding:8px}section{padding:10px}button,input,select{min-height:44px;max-width:100%;font-size:16px}#board,#hand,#enemies{display:flex;overflow-x:auto;scroll-snap-type:x proximity;gap:8px}#board article,#hand article,#enemies article{flex:0 0 145px;scroll-snap-align:start}#actions{display:flex;flex-wrap:wrap;gap:8px}#actions button{flex:1 1 130px}pre{white-space:pre-wrap;overflow-wrap:anywhere}header nav{display:flex;flex-wrap:wrap;gap:12px}}
