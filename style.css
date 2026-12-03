@@ -2,3 +2,12 @@
 article[data-type]{border-top:5px solid var(--accent);min-height:110px}article[data-type=enemy]{border-top-color:#f08a80}article[data-type=boss]{border-top-color:#d4a0ff}article[data-type=hero]{border-top-color:#f7d96c}article[data-type=ally]{border-top-color:#8ad6ad}#board{padding:1rem;border-radius:12px;background:radial-gradient(ellipse at center,#594024,#17202a)}body[data-world=multiverse] #board{background:repeating-linear-gradient(45deg,#16283c,#16283c 20px,#233650 21px,#233650 22px)}body[data-world=beasts] #board{background:radial-gradient(ellipse at center,#405b32,#17291d)}article button{font-size:.85rem}button:active{transform:translateY(1px)}@media(prefers-reduced-motion:no-preference){article{animation:appear .18s ease-out}@keyframes appear{from{opacity:.5;transform:translateY(3px)}to{opacity:1;transform:none}}}
 
 .card-art{display:block;width:100%;aspect-ratio:160/130;object-fit:contain;border-radius:6px;margin-bottom:.5rem}
+
+body[data-world=elemental]{--realm:#eaa24d}
+body[data-world=multiverse]{--realm:#779cff}
+body[data-world=beasts]{--realm:#68c994}
+#board article,#enemies article,#hand article{border:1px solid var(--realm,#aab4ca);border-radius:12px;animation:rift-enter .24s ease-out;transition:transform .15s,box-shadow .15s}
+#board article:hover,#hand article:hover{transform:translateY(-3px);box-shadow:0 4px 16px #0005}
+#board{padding:12px;border:1px solid var(--realm,#aab4ca);border-radius:16px;background:radial-gradient(ellipse at center,#ffffff12,transparent)}
+@keyframes rift-enter{from{opacity:.5;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){#board article,#enemies article,#hand article{animation:none;transition:none}}
