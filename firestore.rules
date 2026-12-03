@@ -1,0 +1,22 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function signed() { return request.auth != null; }
+  match /rooms/{room} {
+   allow get: if signed();
+   allow list: if false;
+   allow create: if signed() && room.matches('[a-f0-9]{32}') &&
+    request.resource.data.keys().hasOnly(['host','members','status','created']) &&
+    request.resource.data.host == request.auth.uid &&
+    request.resource.data.members == [request.auth.uid] &&
+    request.resource.data.status == 'waiting' &&
+    request.resource.data.created == request.time;
+   allow update: if signed() && resource.data.status == 'waiting' &&
+    request.resource.data.diff(resource.data).affectedKeys().hasOnly(['members']) &&
+    !(request.auth.uid in resource.data.members) &&
+    request.resource.data.members == resource.data.members.concat([request.auth.uid]) &&
+    request.resource.data.members.size() <= 5;
+   allow delete: if signed() && resource.data.host == request.auth.uid;
+  }
+ }
+}
