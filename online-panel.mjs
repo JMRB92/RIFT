@@ -5,7 +5,7 @@ import {current} from './engine.mjs';
 import {cardArt} from './art.mjs';
 export function mountGame(panel,db,id,user){
  const game=connectGame(db,id,user),root=document.createElement('section');panel.append(root);
- let room,pub,hand,stopMoves,memberKey='',busy=false,selectedHand=0,selectedColumn=0;
+ let room,pub,hand,stopMoves,memberKey='',busy=false,selectedHand=-1,selectedColumn=-1;
  const el=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t});
  const button=(label,fn)=>{const b=el('button',label);b.onclick=async()=>{try{await fn()}catch(e){alert(e.message)}};root.append(b)};
  function render(){
@@ -22,16 +22,16 @@ export function mountGame(panel,db,id,user){
  const state={...s,players:s.players.map((p,i)=>({...p,hand:i===me?JSON.parse(hand.cards):p.hand}))};
  const send=(type,a={})=>game.submit({type,step:true,...a},pub.rev);
  root.append(el('p',s.phase==='recruit'?'Selecciona una carta de tu mano y una columna. Después confirma.':'Elige una acción disponible.'));
- if(s.phase==='recruit')button('Confirmar reclutamiento',()=>send('recruit',{hand:selectedHand,column:selectedColumn}));
+ if(s.phase==='recruit')button('Confirmar reclutamiento',()=>{if(selectedHand<0||selectedColumn<0)throw Error('Selecciona una carta y un aliado');return send('recruit',{hand:selectedHand,column:selectedColumn})});
  if(s.phase==='skills'&&s.pending){button(skillNames[s.pending],()=>pickAbility(state,s.pending,a=>send('skill',a).catch(e=>alert(e.message))));button('Omitir habilidad',()=>send('skip'))}
  if(s.phase==='reaction'||s.phase==='skills'&&!s.pending){const b=battleResult(s);if(b)root.append(el('p',b.text+' · '+(b.ok?'Misión cumplida':'Misión pendiente')));button('Resolver combate',()=>send('combat'))}
- if(s.phase==='die')button('Confirmar columna',()=>send('die',{column:selectedColumn}));
+ if(s.phase==='die')button('Confirmar columna',()=>{if(selectedColumn<0)throw Error('Selecciona un aliado');return send('die',{column:selectedColumn})});
  if(s.phase==='rest')button('Descansar y pasar turno',()=>send('rest'));
  if(s.phase==='challenge')button('Resolver desafío',()=>send('challenge'));
  if(s.players[me].charged)button(skillNames[s.players[me].hero.skill],()=>pickAbility(state,s.players[me].hero.skill,a=>send('hero',{...a,player:me}).catch(e=>alert(e.message)),me));
  }
  const update=e=>{room=e.detail;if(room?.host===user&&memberKey!==room.members.join(',')){stopMoves?.();memberKey=room.members.join(',');stopMoves=game.listenMoves(room.members,async()=>{try{await game.process()}catch(e){console.warn(e)}})}render()};
  panel.addEventListener('rift-room',update);
- const a=game.watch(x=>{pub=x;render()}),b=game.watchHand(x=>{hand=x;render()});
+ const a=game.watch(x=>{if(pub?.rev!==x?.rev){selectedHand=-1;selectedColumn=-1;}pub=x;render()}),b=game.watchHand(x=>{hand=x;render()});
  return ()=>{a();b();stopMoves?.();panel.removeEventListener('rift-room',update);root.remove()};
 }
