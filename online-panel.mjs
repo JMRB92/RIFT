@@ -1,9 +1,11 @@
 import {connectGame} from './online-game.mjs';
+import {pickAbility,skillNames,battleResult} from './battle-controls.mjs';
+import {missionText} from './mission-text.mjs';
 import {current} from './engine.mjs';
 import {cardArt} from './art.mjs';
 export function mountGame(panel,db,id,user){
  const game=connectGame(db,id,user),root=document.createElement('section');panel.append(root);
- let room,pub,hand,stopMoves,memberKey='',busy=false;
+ let room,pub,hand,stopMoves,memberKey='',busy=false,selectedHand=0,selectedColumn=0;
  const el=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t});
  const button=(label,fn)=>{const b=el('button',label);b.onclick=async()=>{try{await fn()}catch(e){alert(e.message)}};root.append(b)};
  function render(){
@@ -13,19 +15,20 @@ export function mountGame(panel,db,id,user){
  const s=JSON.parse(pub.json),me=room.members.indexOf(user);
  root.append(el('h3','Turno '+(s.turn+1)+' · '+s.phase+' · Amenaza '+s.threat+'/10 · '+s.status));
  if(pub.error)root.append(el('p',pub.error));
- function cards(label,list){root.append(el('h4',label));const row=el('div','');row.style.display='flex';row.style.flexWrap='wrap';list.forEach((c,i)=>{const a=el('article',(i+1)+'. '+c.name+' · '+(c.power??c.skill??JSON.stringify(c.mission)));const img=document.createElement('img');img.src=cardArt(c);img.width=64;a.prepend(img);row.append(a)});root.append(row)}
- cards('Tablero',current(s));cards('Enemigos',s.enemies);
- if(hand?.rev===pub.rev)cards('Tu mano',JSON.parse(hand.cards));
+ function cards(label,list,select){root.append(el('h4',label));const row=el('div','');row.className='cards';list.forEach((c,i)=>{const a=el('article',(i+1)+'. '+c.name+' · '+(c.power??c.skill??(c.mission?missionText(c.mission):'')));const img=document.createElement('img');img.src=cardArt(c);img.className='card-art';a.prepend(img);if(select){a.tabIndex=0;a.setAttribute('role','button');a.onclick=()=>{select(i);row.querySelectorAll('article').forEach(x=>x.classList.remove('selected'));a.classList.add('selected')};a.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();a.click()}}}row.append(a)});root.append(row)}
+ cards('Tablero',current(s),i=>selectedColumn=i);cards('Enemigos',s.enemies);
+ if(hand?.rev===pub.rev)cards('Tu mano',JSON.parse(hand.cards),i=>selectedHand=i);
  if(s.status!=='playing'||me!==s.turn||hand?.rev!==pub.rev)return;
- const fields={};for(const [k,max] of Object.entries({hand:6,column:5,from:5,other:6,enemy:3,target:room.members.length,value:9})){const l=el('label',k+' '),n=document.createElement('input');n.type='number';n.min=k==='value'?0:1;n.max=max;n.value=1;fields[k]=n;l.append(n);root.append(l)}
- const send=type=>{const a={type,step:true,player:me,mode:'move'};for(const [k,v] of Object.entries(fields))a[k]=Number(v.value)-(k==='value'?0:1);a.to=a.column;if(type==='skill')a.player=a.target;return game.submit(a,pub.rev)};
- if(s.phase==='recruit')button('Reclutar',()=>send('recruit'));
- if(s.phase==='skills'&&s.pending){button('Usar habilidad',()=>send('skill'));button('Omitir',()=>send('skip'))}
- if(s.phase==='reaction'||s.phase==='skills'&&!s.pending)button('Combate',()=>send('combat'));
- if(s.phase==='die')button('Elegir columna',()=>send('die'));
- if(s.phase==='rest')button('Descansar',()=>send('rest'));
+ const state={...s,players:s.players.map((p,i)=>({...p,hand:i===me?JSON.parse(hand.cards):p.hand}))};
+ const send=(type,a={})=>game.submit({type,step:true,...a},pub.rev);
+ root.append(el('p',s.phase==='recruit'?'Selecciona una carta de tu mano y una columna. Después confirma.':'Elige una acción disponible.'));
+ if(s.phase==='recruit')button('Confirmar reclutamiento',()=>send('recruit',{hand:selectedHand,column:selectedColumn}));
+ if(s.phase==='skills'&&s.pending){button(skillNames[s.pending],()=>pickAbility(state,s.pending,a=>send('skill',a).catch(e=>alert(e.message))));button('Omitir habilidad',()=>send('skip'))}
+ if(s.phase==='reaction'||s.phase==='skills'&&!s.pending){const b=battleResult(s);if(b)root.append(el('p',b.text+' · '+(b.ok?'Misión cumplida':'Misión pendiente')));button('Resolver combate',()=>send('combat'))}
+ if(s.phase==='die')button('Confirmar columna',()=>send('die',{column:selectedColumn}));
+ if(s.phase==='rest')button('Descansar y pasar turno',()=>send('rest'));
  if(s.phase==='challenge')button('Resolver desafío',()=>send('challenge'));
- if(s.players[me].charged)button('Activar héroe',()=>send('hero'));
+ if(s.players[me].charged)button(skillNames[s.players[me].hero.skill],()=>pickAbility(state,s.players[me].hero.skill,a=>send('hero',{...a,player:me}).catch(e=>alert(e.message)),me));
  }
  const update=e=>{room=e.detail;if(room?.host===user&&memberKey!==room.members.join(',')){stopMoves?.();memberKey=room.members.join(',');stopMoves=game.listenMoves(room.members,async()=>{try{await game.process()}catch(e){console.warn(e)}})}render()};
  panel.addEventListener('rift-room',update);
