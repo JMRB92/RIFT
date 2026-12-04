@@ -30,7 +30,7 @@ export function connectGame(db,id,user){
   const rr=await tx.get(room),ss=await tx.get(secret);if(!ss.exists())return;
   const r=rr.data();if(r.host!==user)return;
   const {json,rev}=ss.data(),s=JSON.parse(json);if(s.status!=='playing')return;
-  const ref=move(r.members[s.turn]),m=await tx.get(ref);if(!m.exists()||m.data().rev!==rev)return;
+  const ref=move(r.members[s.turn]),m=await tx.get(ref);if(!m.exists())return;if(m.data().rev!==rev){tx.delete(ref);return;}
   try{const a=JSON.parse(m.data().action);if(a.type==='hero'&&a.player!==s.turn)throw Error('Héroe ajeno');publish(tx,act(s,a),r.members,rev+1)}catch(e){tx.set(pub,{json:JSON.stringify({...s,deck:s.deck.length,enemyDeck:s.enemyDeck.length,players:s.players.map(p=>({...p,hand:p.hand.length}))}),rev,error:String(e.message)})}
   tx.delete(ref);
  })},
