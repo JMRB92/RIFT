@@ -4,6 +4,10 @@ on:
     paths:
       - 'firestore.rules'
       - 'firebase.json'
+      - 'scripts/browser-online.mjs'
+      - 'online-game.mjs'
+      - 'online-panel.mjs'
+      - 'online.mjs'
       - 'scripts/firebase-smoke.mjs'
       - 'art.mjs'
       - 'tests/art-catalog.test.mjs'
@@ -23,7 +27,7 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - run: npm install --no-save firebase@11 @firebase/rules-unit-testing@4 firebase-tools@latest
+      - run: npm install --no-save firebase@11 @firebase/rules-unit-testing@4 firebase-tools@latest playwright esbuild
       - run: npm audit --json > development-audit.json || true
       - uses: actions/upload-artifact@v4
         with:
@@ -31,3 +35,5 @@ jobs:
           path: development-audit.json
       - run: npx firebase emulators:exec --only firestore --project demo-rift "node scripts/firebase-smoke.mjs"
       - run: node --test tests/art-catalog.test.mjs
+      - run: npx playwright install --with-deps chromium
+      - run: npx firebase emulators:exec --only auth,firestore --project demo-rift "node scripts/browser-online.mjs"
