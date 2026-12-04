@@ -65,3 +65,6 @@ function updateHint(){
  $('threatMeter').value=s.threat;$('lossMeter').value=s.lost.length;
  $('skillOptions').hidden=s.phase==='recruit'&&!s.players.some(p=>p.charged);
 }
+
+function quick(n){$('players').value=n;$('bots').value=n-1;$('bosses').value=0;$('level').value=0;$('crossover').checked=false;$('useCustom').checked=false;heroes();$('new').click()}
+$('quickSolo').onclick=()=>quick(1);$('quickTeam').onclick=()=>quick(3);
