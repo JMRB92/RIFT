@@ -1,0 +1,28 @@
+import {chromium} from 'playwright';
+import {createServer} from 'node:http';
+import {readFile,mkdir} from 'node:fs/promises';
+import {resolve,extname} from 'node:path';
+import assert from 'node:assert/strict';
+const root=process.cwd(),types={'.html':'text/html','.mjs':'text/javascript','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.webmanifest':'application/manifest+json'};
+const server=createServer(async(req,res)=>{try{const p=resolve(root,'.'+new URL(req.url,'http://localhost').pathname.replace(/\/$/,'/index.html'));if(!p.startsWith(root+'/'))throw Error();res.setHeader('Content-Type',types[extname(p)]||'application/octet-stream');res.end(await readFile(p))}catch{res.statusCode=404;res.end()}});
+await new Promise(r=>server.listen(0,'127.0.0.1',r));await mkdir('browser-results',{recursive:true});
+const browser=await chromium.launch({headless:true});
+try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beasts']){
+ const page=await browser.newPage({viewport:{width,height:850},serviceWorkers:'block'}),errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:'+server.address().port);
+ await page.locator('[data-universe="'+u+'"]').click();
+ await page.locator('#quickSolo').click();
+ await page.locator('#hand article').first().waitFor();
+ assert.equal(await page.locator('#board article').count(),5);
+ await page.locator('#hand article').first().click();
+ await page.locator('#board article').first().click();
+ await page.getByRole('button',{name:'Confirmar reclutamiento',exact:true}).click();
+ assert.equal(await page.locator('#hand article').count(),5);
+ const skip=page.getByRole('button',{name:'Omitir habilidad',exact:true});if(await skip.count())await skip.click();
+ await page.getByRole('button',{name:'Resolver siguiente combate',exact:true}).click();
+ assert.equal(await page.locator('#error').textContent(),'');
+ await page.screenshot({path:'browser-results/'+u+'-'+width+'.png',fullPage:true});
+ assert.deepEqual(errors,[]);await page.close();
+ console.log('PASS',u,width);
+}}finally{await browser.close();server.close()}
