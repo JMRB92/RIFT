@@ -27,8 +27,10 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - run: npm install --no-save firebase@11 @firebase/rules-unit-testing@4 firebase-tools@latest playwright esbuild
-      - run: npm audit --json > development-audit.json || true
+      - run: npm install --save-dev firebase@11 @firebase/rules-unit-testing@4 firebase-tools@latest playwright esbuild
+      - run: |
+          npm audit --json > development-audit.json || true
+          node -e "const a=require('./development-audit.json'); if(!a.metadata) throw Error('Audit unavailable'); console.log(JSON.stringify(a.metadata.vulnerabilities)); for(const [name,v] of Object.entries(a.vulnerabilities||{})) console.log(name,v.severity,JSON.stringify(v.fixAvailable))"
       - uses: actions/upload-artifact@v4
         with:
           name: development-audit
