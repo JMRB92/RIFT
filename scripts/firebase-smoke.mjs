@@ -24,5 +24,7 @@ await assertSucceeds(setDoc(ref(host,'moves','host'),{action:JSON.stringify({typ
 s=act(s,{type:'recruit',hand:0,column:0});await publish(1);
 assert.equal((await getDoc(ref(guest,'game','state'))).data().rev,1);
 assert.equal((await getDoc(ref(guest,'hands','guest'))).data().rev,1);
+await assertSucceeds(setDoc(ref(guest,'moves','guest'),{action:JSON.stringify({type:'recruit',hand:0,column:0}),rev:1}));
+await assertFails(setDoc(ref(outsider,'moves','outsider'),{action:'{}',rev:1}));
 console.log('PASS room membership, private hands, host authority and revision synchronization');
 }finally{await env.cleanup()}
