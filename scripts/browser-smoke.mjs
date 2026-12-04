@@ -23,6 +23,22 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await page.getByRole('button',{name:'Resolver siguiente combate',exact:true}).click();
  assert.equal(await page.locator('#error').textContent(),'');
  await page.screenshot({path:'browser-results/'+u+'-'+width+'.png',fullPage:true});
- assert.deepEqual(errors,[]);await page.close();
+ for(let step=0;step<500;step++){
+ if(await page.locator('.final-screen').count())break;
+ await page.getByRole('button',{name:'Jugar movimiento recomendado',exact:true}).click();
+ assert.equal(await page.locator('#error').textContent(),'');
+}
+assert.equal(await page.locator('.final-screen').count(),1,'Partida debe terminar');
+await page.screenshot({path:'browser-results/'+u+'-'+width+'-final.png',fullPage:true});
+await page.locator('#homeReturn').click();
+const saved=await page.evaluate(()=>localStorage.getItem('rift-save-25'));
+await page.getByRole('button',{name:'Practicar en solitario',exact:true}).click();
+for(let step=0;step<80;step++){
+ if(await page.getByRole('heading',{name:'¡Tutorial completado!'}).count())break;
+ await page.getByRole('button',{name:'Jugar movimiento recomendado',exact:true}).click();
+}
+assert.equal(await page.getByRole('heading',{name:'¡Tutorial completado!'}).count(),1);
+assert.equal(await page.evaluate(()=>localStorage.getItem('rift-save-25')),saved);
+assert.deepEqual(errors,[]);await page.close();
  console.log('PASS',u,width);
 }}finally{await browser.close();server.close()}
