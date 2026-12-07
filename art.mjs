@@ -1,4 +1,6 @@
+import {illustratedCards} from './assets/cards/manifest.mjs';
 export function cardArt(c){
+if(illustratedCards[c.id])return new URL(illustratedCards[c.id],import.meta.url).href;
 const id=String(c.id),h=[...id].reduce((a,b)=>(a*31+b.charCodeAt(0))>>>0,7),hue=(Number(c.faction??h%6)*60+15)%360;
 const beast=id.startsWith('beasts'),tech=id.startsWith('multiverse'),boss=c.boss,enemy=/-e\d+$/.test(id),hero=/-h\d+$/.test(id);
 const color=(l)=>'hsl('+hue+',75%,'+l+'%)', eye=enemy||boss?'#ff6464':'#eaffff', w=22+h%14;
