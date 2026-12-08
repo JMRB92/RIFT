@@ -1,0 +1,61 @@
+name: Import RIFT artwork
+on:
+  push:
+    branches: [main]
+    paths: [RIFT_integracion_300_cartas.zip]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rift-art-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate and extract artwork
+        run: |
+          python -m pip install Pillow
+          python - <<'PY'
+          import zipfile, pathlib, hashlib, io, json
+          from PIL import Image
+          p = pathlib.Path('RIFT_integracion_300_cartas.zip')
+          ids = {f'{u}-{t}{i}' for u in ('elemental','multiverse','beasts') for t,n in [('a',54),('e',26),('h',10),('b',10)] for i in range(n)}
+          expected = {f'assets/cards/{i}.webp' for i in ids}
+          with zipfile.ZipFile(p) as z:
+              names = z.namelist()
+              assert len(names)==len(set(names))
+              assert set(names)==expected|{'assets/cards/manifest.mjs'}, set(names)^expected
+              assert sum(x.file_size for x in z.infolist()) < 50_000_000
+              data = {n:z.read(n) for n in expected}
+              assert len({hashlib.sha256(b).digest() for b in data.values()})==300
+              for b in data.values():
+                  with Image.open(io.BytesIO(b)) as im:
+                      assert im.format=='WEBP'
+                      im.load()
+              for n,b in data.items():
+                  dest=pathlib.Path(n)
+                  dest.parent.mkdir(parents=True,exist_ok=True)
+                  dest.write_bytes(b)
+          manifest={i:f'./assets/cards/{i}.webp' for i in sorted(ids)}
+          pathlib.Path('assets/cards/manifest.mjs').write_text('export const illustratedCards = Object.freeze('+json.dumps(manifest,indent=2)+');\n')
+          print('Validated 300 unique WebP images')
+          PY
+      - name: Test and build
+        run: |
+          node --test
+          node scripts/build.mjs
+      - name: Commit imported artwork
+        run: |
+          git rm RIFT_integracion_300_cartas.zip
+          git add assets/cards
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Integrate 300 validated RIFT card illustrations"
+          git push origin HEAD:main
