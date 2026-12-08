@@ -2,7 +2,30 @@ import {current,mission} from './engine.mjs';
 import {missionText} from './mission-text.mjs';
 import {cardArt} from './art.mjs';
 export const skillNames={move:'Mover aliado',recruit:'Reclutar otro aliado',exchange:'Intercambiar cartas',block:'Bloquear enemigo',charge:'Recargar héroe',power:'Cambiar potencia',faction:'Cambiar facción'};
-export function battleResult(s){const e=s.enemies[s.cursor];return e?{ok:mission(current(s),e.mission),text:e.name+' · '+missionText(e.mission)}:null}
+export function explainMission(cards,m){
+ const p=cards.map(c=>c.power),sum=p.reduce((a,b)=>a+b,0),checks=[];
+ const add=(ok,t)=>checks.push((ok?'✓ ':'✗ ')+t);
+ if(m.min!==undefined)add(sum>=m.min,p.join(' + ')+' = '+sum+'; mínimo '+m.min);
+ if(m.exact!==undefined)add(sum===m.exact,p.join(' + ')+' = '+sum+'; objetivo exacto '+m.exact);
+ if(m.maxEach!==undefined)add(p.every(x=>x<=m.maxEach),'Potencias '+p.join(', ')+'; máximo individual '+m.maxEach);
+ if(m.parity!==undefined)add(p.every(x=>x%2===m.parity),'Potencias '+p.join(', ')+'; todas deben ser '+(m.parity?'impares':'pares'));
+ if(m.faction!==undefined){const n=cards.filter(c=>c.faction===m.faction).length;add(n>=(m.count??1),'Facción '+(m.faction+1)+': '+n+' aliados; necesarios '+(m.count??1));}
+ if(m.adjacent)add(p.some((x,i)=>i>0&&x===p[i-1]),'Potencias consecutivas '+p.join(' – ')+'; debe haber dos iguales juntas');
+ return checks.join(' · ');
+}
+export function battleResult(s){const e=s.enemies[s.cursor];return e?{ok:mission(current(s),e.mission),text:e.name+' · '+explainMission(current(s),e.mission)}:null}
+export function recruitAdvice(s,hand){
+ if(!Array.isArray(hand)||!hand.length)return '';
+ const cards=current(s),score=cs=>s.enemies.reduce((n,e)=>n+Number(mission(cs,e.mission)),0);
+ let best=null;for(const c of hand)for(let i=0;i<cards.length;i++){const cs=cards.slice();cs[i]=c;const n=score(cs);if(!best||n>best.n)best={c,i,n};}
+ return best?'Sugerencia: '+best.c.name+' en columna '+(best.i+1)+'. Cumplirías '+best.n+' de '+s.enemies.length+' misiones, frente a '+score(cards)+' ahora (sin contar habilidades).':'';
+}
+export function appendNarration(panel,events,next,advice=''){
+ panel.replaceChildren();const make=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t});
+ panel.append(make('strong','Narrador de partida'),make('p',events.at(-1)||'Comienza la partida.'),make('p','Ahora: '+next));
+ if(advice)panel.append(make('p',advice));
+ const d=make('details','');d.append(make('summary','Historial ('+events.length+')'));const list=make('ol','');for(const e of events.slice(-30).reverse())list.append(make('li',e));d.append(list);panel.append(d);
+}
 export function pickAbility(s,skill,submit,actor=s.turn){
  const d=document.createElement('dialog');d.className='ability-dialog';document.body.append(d);
  const title=document.createElement('h2');title.textContent=skillNames[skill]||skill;d.append(title);
