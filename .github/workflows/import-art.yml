@@ -2,7 +2,7 @@ name: Import RIFT artwork
 on:
   push:
     branches: [main]
-    paths: [RIFT_integracion_300_cartas.zip]
+    paths: [RIFT_integracion_300_cartas.zip, .github/workflows/import-art.yml]
   workflow_dispatch:
 permissions:
   contents: write
@@ -31,7 +31,13 @@ jobs:
           with zipfile.ZipFile(p) as z:
               names = z.namelist()
               assert len(names)==len(set(names))
-              assert set(names)==expected|{'assets/cards/manifest.mjs'}, set(names)^expected
+              raw=z.read('assets/cards/manifest.mjs').decode()
+              manifest=json.loads(raw[raw.index('{'):raw.rindex('}')+1])
+              assert set(manifest)==ids
+              assert all(v.startswith('./assets/cards/') and pathlib.PurePosixPath(v).name==v.split('/')[-1] and v.count('/')==3 and v.endswith('.webp') for v in manifest.values())
+              expected={v[2:] for v in manifest.values()}
+              assert len(expected)==300
+              assert set(names)==expected|{'assets/cards/manifest.mjs'}
               assert sum(x.file_size for x in z.infolist()) < 50_000_000
               data = {n:z.read(n) for n in expected}
               assert len({hashlib.sha256(b).digest() for b in data.values()})==300
@@ -43,7 +49,7 @@ jobs:
                   dest=pathlib.Path(n)
                   dest.parent.mkdir(parents=True,exist_ok=True)
                   dest.write_bytes(b)
-          manifest={i:f'./assets/cards/{i}.webp' for i in sorted(ids)}
+          manifest=dict(sorted(manifest.items()))
           pathlib.Path('assets/cards/manifest.mjs').write_text('export const illustratedCards = Object.freeze('+json.dumps(manifest,indent=2)+');\n')
           print('Validated 300 unique WebP images')
           PY
