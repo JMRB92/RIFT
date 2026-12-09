@@ -1,7 +1,7 @@
 import {chromium} from 'playwright';
 import {build} from 'esbuild';
 import {createServer} from 'node:http';
-import {readFile,mkdtemp,writeFile,rm} from 'node:fs/promises';
+import {readFile,mkdtemp,rm} from 'node:fs/promises';
 import {resolve,extname,join} from 'node:path';
 import {tmpdir} from 'node:os';
 import assert from 'node:assert/strict';
@@ -20,6 +20,7 @@ try{
  const [a,b]=await Promise.all(contexts.map(c=>c.newPage()));
  const url='http://127.0.0.1:'+server.address().port;
  await Promise.all([a.goto(url),b.goto(url)]);
+ await Promise.all([a,b].map(p=>p.locator('[data-screen="onlineLobby"]').click()));
  await a.locator('[data-create]').click();
  await a.waitForFunction(()=>document.querySelector('[data-code]')?.value.length===32);
  const code=await a.locator('[data-code]').inputValue();
@@ -29,18 +30,35 @@ try{
  const panel=p=>p.locator('section').filter({has:p.locator('[data-create]')}).first();
  const phase=p=>panel(p).locator('h3').first();
  await phase(a).waitFor();await phase(b).waitFor();
- let turns=new Set();
+ const pages=[a,b], turns=new Set(), reports=new Set();
+ const window=p=>p.locator('.rift-action-dialog');
+ for(const p of pages)assert.equal(await p.getByLabel('Ritmo visual').inputValue(),'manual');
  for(let i=0;i<500;i++){
   const t=await phase(a).textContent();
-  if(!t.includes('playing')){assert.equal(await phase(b).textContent(),t);console.log('PASS complete online game',t,'players',turns.size);assert.equal(turns.size,2);break}
+  if(!t.includes('playing')){assert.equal(await phase(b).textContent(),t);console.log('PASS complete online game',t,'players',turns.size);assert.equal(turns.size,2);assert.ok(reports.has('Reclutamiento')&&reports.has('Combate')&&reports.has('Descanso y cambio de turno'));break}
   const n=Number(t.match(/Turno (\d+)/)[1]);turns.add(n);const p=n===1?a:b, q=panel(p);
   const old=await phase(p).textContent();
+  const handCards=client=>panel(client).getByText('Tu mano',{exact:true}).locator('xpath=following-sibling::div[1]').locator('article');
+  await handCards(p).first().waitFor();
+  const other=p===a?b:a;
+  const privateNames=await handCards(other).allTextContents();
   const action=old.includes('recruit')?'Confirmar reclutamiento':old.includes('die')?'Confirmar columna':old.includes('rest')?'Descansar y pasar turno':old.includes('challenge')?'Resolver desafío':null;
   if(action==='Confirmar reclutamiento'){await q.getByText('Tu mano',{exact:true}).locator('xpath=following-sibling::div[1]').locator('article').first().click();await q.getByText('Tablero',{exact:true}).locator('xpath=following-sibling::div[1]').locator('article').first().click()}
   if(action==='Confirmar columna')await q.getByText('Tablero',{exact:true}).locator('xpath=following-sibling::div[1]').locator('article').first().click();
   const skip=q.getByRole('button',{name:'Omitir habilidad',exact:true});
   if(action)await q.getByRole('button',{name:action,exact:true}).click();else if(await skip.count())await skip.click();else await q.getByRole('button',{name:'Resolver combate',exact:true}).click();
-  await p.waitForTimeout(500);
+  await Promise.all(pages.map(client=>window(client).waitFor()));
+  const report=await window(a).textContent();
+  assert.equal(await window(b).textContent(),report);
+  for(const name of privateNames.map(t=>t.replace(/^\d+\. /,'').split(' · ')[0])){
+   assert.ok(!report.includes(name),'Carta privada mostrada: '+name);
+  }
+  reports.add(await window(a).locator('h2').textContent());
+  await window(p).getByRole('button',{name:'Continuar'}).click();
+  assert.ok(await window(other).isVisible());
+  await window(other).getByRole('button',{name:'Continuar'}).click();
+  await Promise.all(pages.map(async client=>assert.equal(await window(client).count(),0)));
+  assert.equal(await phase(a).textContent(),await phase(b).textContent());
   if(i===499)throw Error('Game did not finish');
  }
 }finally{await browser.close();server.close();await rm(dir,{recursive:true,force:true})}

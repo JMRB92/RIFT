@@ -41,36 +41,98 @@ export function pickAbility(s,skill,submit,actor=s.turn){
  d.showModal();
  if(skill==='move')move();else if(skill==='recruit')recruit();else if(skill==='block')pick('Elige enemigo normal',s.enemies.map((c,i)=>[i,c.name,c]).filter(x=>!x[2].boss&&(!['reaction','die'].includes(s.phase)||x[0]>=s.cursor)),i=>{a.enemy=i;done()});
  else if(skill==='charge')pick('Elige héroe agotado',s.players.map((p,i)=>[i,p.hero.name,p.hero]).filter(x=>!s.players[x[0]].charged),i=>{a.player=i;a.target=i;done()});
- else if(skill==='power'||skill==='faction')pick('Elige aliado',cards,i=>{a.column=i;pick('Elige '+(skill==='power'?'potencia':'facción'),Array.from({length:skill==='power'?9:6},(_,j)=>[j+(skill==='power'?1:0),String(j+(skill==='power'?1:0))]),v=>{a.value=v;done()})});
+ else if(skill==='power'||skill==='faction')pick('Elige aliado',cards,i=>{a.column=i;pick('Elige '+(skill==='power'?'potencia':'facción'),Array.from({length:skill==='power'?9:6},(_,j)=>[j+(skill==='power'?1:0),String(j+1)]),v=>{a.value=v;done()})});
  else if(skill==='exchange'){if(s.players.length===1)pick('Elige efecto alternativo', [['move','Mover'],['recruit','Reclutar']],v=>{a.mode=v;v==='move'?move():recruit()});else pick('Elige tu carta',hand,i=>{a.hand=i;pick('Elige compañero',s.players.map((p,j)=>[j,p.hero.name]).filter(x=>x[0]!==s.turn),j=>{a.player=j;a.target=j;const h=s.players[j].hand;pick('Elige carta oculta',Array.from({length:Array.isArray(h)?h.length:h},(_,k)=>[k,'Carta '+(k+1)]),k=>{a.other=k;done()})})})}else close();
 }
 
-export function actionReport(b,n,a={}){
- const before=current(b),after=current(n),type=a.type||'update',enemy=type==='combat'?b.enemies[b.cursor]:null;
- const total=cs=>cs.reduce((sum,c)=>sum+c.power,0);
- const changes=after.flatMap((c,i)=>{const old=before[i];return !old||old.id!==c.id||old.power!==c.power||old.faction!==c.faction?[{column:i+1,before:old,after:c}]:[]});
- const labels={recruit:'Reclutamiento',combat:'Combate',skill:'Habilidad del aliado',hero:'Poder del héroe',die:'Pérdida de aliado',rest:'Descanso y cambio de turno',challenge:'Desafío del jefe',skip:'Habilidad omitida',update:'Actualización del tablero'};
- const lines=['Poder del equipo: '+total(before)+' → '+total(after),'Amenaza: '+b.threat+' → '+n.threat+' / 10','Bajas: '+b.lost.length+' → '+n.lost.length+' / 5','Recompensa: '+b.reward+' → '+n.reward];
- if(enemy)lines.unshift((n.won.length>b.won.length?'¡Enemigo derrotado!':'Enemigo no derrotado')+' · '+explainMission(before,enemy.mission));
- if(type==='skill'||type==='hero')lines.unshift(skillNames[type==='skill'?b.pending:b.players[b.turn].hero.skill]||'Efecto aplicado');
- if(enemy&&n.won.length===b.won.length&&b.threat+enemy.threat>=10){
- const lost=n.lost.slice(b.lost.length);const col=before.findIndex(c=>lost.some(x=>(x.id??x)===c.id));
- lines.push(n.phase==='die'?'Dado: cara 6 (comodín). Elige qué columna pierde un aliado.':col>=0?'Dado: cara '+(col+1)+'. Se pierde el aliado de esa columna.':'La amenaza llegó a 10: se reinicia y se aplica la pérdida.');
+const nextAction={
+ recruit:'Recluta un aliado de tu mano.',skills:'Revisa la habilidad o resuelve el combate.',
+ reaction:'Resuelve el siguiente combate.',die:'Elige qué columna pierde un aliado.',
+ rest:'Descansa para recuperar cartas y pasar turno.',challenge:'Resuelve el desafío del jefe.'
+};
+const handCount=p=>Array.isArray(p.hand)?p.hand.length:p.hand;
+
+export function actionReport(b,n,a,trace={}){
+ const active=s=>s.columns.map(stack=>{
+  const card=stack.at(-1);
+  return card?{...card,...s.mods[card.id]}:null;
+ });
+ const before=active(b),after=active(n),type=a.type;
+ const enemy=type==='combat'?b.enemies[b.cursor]:null;
+ const total=cards=>cards.reduce((sum,c)=>sum+(c?.power??0),0);
+ const changes=after.flatMap((card,i)=>{
+  const old=before[i];
+  return old?.id!==card?.id||old?.power!==card?.power||old?.faction!==card?.faction
+   ?[{column:i+1,before:old,after:card}]:[];
+ });
+ const labels={recruit:'Reclutamiento',combat:'Combate',skill:'Habilidad del aliado',hero:'Poder del héroe',die:'Pérdida de aliado',rest:'Descanso y cambio de turno',challenge:'Desafío del jefe',skip:'Habilidad omitida'};
+ const lines=[],subjects=[];
+ const actor=type==='hero'?a.player:b.turn;
+ const hero=type==='hero'?b.players[actor].hero:null;
+ const ally=type==='skill'?b.columns.flat().find(c=>c.id===b.pendingAlly):null;
+ if(hero||ally)subjects.push(hero||ally);
+ const skill=type==='hero'?hero.skill:type==='skill'?b.pending:null;
+ const effect=skill==='exchange'&&b.players.length===1?a.mode:skill;
+ if(skill)lines.push('Jugador '+(actor+1)+(hero||ally?' · '+(hero||ally).name:'')+' · '+skillNames[skill]+'.');
+ if(type==='recruit'||effect==='recruit'){
+  const column=a.column;
+  const recruited=after[column],old=before[column];
+  lines.push('Jugador '+(b.turn+1)+' recluta '+recruited.name+' en la columna '+(column+1)+'.');
+  if(old)lines.push(old.name+' queda debajo de '+recruited.name+'.');
  }
- if(type==='die')lines.push('Comodín resuelto: se pierde el aliado de la columna elegida.');
- if(type==='skill'||type==='hero'){
- const k=type==='skill'?b.pending:b.players[b.turn].hero.skill;
- const removed=b.enemies.filter(e=>!n.enemies.some(x=>x.id===e.id));
- if(k==='block')lines.push('Enemigo devuelto al mazo: '+removed.map(e=>e.name).join(', '));
- if(k==='charge'||type==='hero')for(let i=0;i<b.players.length;i++)if(b.players[i].charged!==n.players[i].charged)lines.push(n.players[i].hero.name+': '+(n.players[i].charged?'recargado':'agotado'));
- if(k==='exchange')lines.push('Intercambio resuelto; las manos privadas no se muestran a otros jugadores.');
- if(k==='move'||k==='recruit'||k==='power'||k==='faction')lines.push('Consulta los cambios de cartas y valores de las columnas.');
+ if(type==='combat'){
+  if(enemy){
+   const won=n.won.length>b.won.length;
+   lines.push(won?'¡Enemigo derrotado!':'Enemigo no derrotado.');
+   lines.push(explainMission(before.filter(Boolean),enemy.mission));
+   lines.push(won?'Recompensa ganada: '+(n.reward-b.reward).toLocaleString('es-ES')+'.':'Amenaza del enemigo: +'+enemy.threat+'.');
+  }else lines.push('Has terminado los enfrentamientos de este turno.');
  }
- if(n.turn!==b.turn||type==='rest')lines.push('Ahora juega el jugador '+(n.turn+1));
- const count=p=>Array.isArray(p.hand)?p.hand.length:p.hand;
- if(type==='rest'||type==='skill'||type==='hero')lines.push('Cartas en mano: '+b.players.map(count).join(' / ')+' → '+n.players.map(count).join(' / '));
- if(n.lost.length>b.lost.length)lines.push('Aliados perdidos: '+n.lost.slice(b.lost.length).map(c=>c.name||String(c)).join(', '));
- return {title:labels[type]||labels.update,lines,changes,enemy,team:enemy?before:[],hero:type==='hero'?b.players[b.turn].hero:null};
+ if(trace.die){
+  lines.push('La amenaza alcanzó 10 y se reinicia a 0. Se lanza el dado: cara '+trace.die+'.');
+  lines.push(trace.die===6?'Comodín: el jugador activo elige la columna.':'La columna '+trace.die+' pierde su aliado activo.');
+ }
+ const lost=n.lost.slice(b.lost.length);
+ if(type==='die')lines.push('Comodín resuelto: se sacrifica el aliado activo de la columna '+(a.column+1)+'.');
+ if(lost.length){
+  lines.push('Aliado perdido: '+lost.map(c=>c.name).join(', ')+'.');
+  for(const change of changes.filter(c=>lost.some(l=>l.id===c.before?.id))){
+   lines.push('Columna '+change.column+': '+(change.after?change.after.name+' queda activo.':'queda vacía.'));
+  }
+ }
+ if(effect==='move')lines.push(before[a.from].name+' pasa de la columna '+(a.from+1)+' a la '+(a.to+1)+'.');
+ if(effect==='power'||effect==='faction'){
+  const key=effect==='power'?'power':'faction',offset=effect==='power'?0:1;
+  lines.push('Columna '+(a.column+1)+' · '+before[a.column].name+': '+(before[a.column][key]+offset)+' → '+(after[a.column][key]+offset)+'.');
+ }
+ if(effect==='block'){
+  const blocked=b.enemies[a.enemy];
+  lines.push(blocked.name+' vuelve al mazo de enemigos.');
+  subjects.push(blocked);
+ }
+ if(effect==='exchange')lines.push('Los jugadores '+(b.turn+1)+' y '+(a.player+1)+' intercambian una carta de sus manos.');
+ if(hero)lines.push(hero.name+' queda agotado tras usar su poder.');
+ if(effect==='charge'){
+  const target=n.players[type==='hero'?(a.target??a.player):a.player].hero;
+  lines.push(target.name+' se recarga y puede volver a usar su poder.');
+  subjects.push(target);
+ }
+ if(type==='rest'){
+  const repos=n.enemies.filter(e=>!b.enemies.some(old=>old.id===e.id));
+  const recovered=handCount(n.players[b.turn])-handCount(b.players[b.turn]);
+  lines.push(recovered>0?'Cartas recuperadas por el jugador '+(b.turn+1)+': '+recovered+'.':recovered<0?'Cartas sobrantes descartadas: '+(-recovered)+'.':'La mano mantiene el mismo número de cartas.');
+  if(recovered>0&&b.players.length===1&&Array.isArray(n.players[b.turn].hand)){
+   const drawn=n.players[b.turn].hand.slice(-recovered);
+   lines.push('Has recuperado: '+drawn.map(c=>c.name).join(', ')+'.');
+   subjects.push(...drawn);
+  }
+  if(repos.length){lines.push('Enemigos repuestos: '+repos.map(e=>e.name).join(', ')+'.');subjects.push(...repos);}
+ }
+ if(type==='challenge'&&b.challenge==='discard')lines.push('Los jugadores con más de una carta descartan una.');
+ lines.push('Poder del equipo: '+total(before)+' → '+total(after),'Amenaza: '+b.threat+' → '+n.threat+' / 10','Bajas: '+b.lost.length+' → '+n.lost.length+' / 5','Recompensa acumulada: '+b.reward.toLocaleString('es-ES')+' → '+n.reward.toLocaleString('es-ES'));
+ const next=n.status==='playing'?'Ahora, jugador '+(n.turn+1)+': '+(n.phase==='skills'&&!n.pending?'Resuelve el siguiente combate.':nextAction[n.phase]):n.status==='won'?'¡Victoria!':n.status==='lost'?'Derrota: la expedición ha caído.':'Fin de la expedición: mazo de aliados agotado.';
+ lines.push(next);
+ return {title:labels[type],lines,changes,enemy,team:enemy?before.filter(Boolean):[],subjects};
 }
 const visualKey='rift-visual-mode';
 export function visualMode(){try{return localStorage.getItem(visualKey)||'manual'}catch{return 'manual'}}
@@ -91,9 +153,17 @@ function drainVisual(){
  const d=document.createElement('dialog');d.className='rift-action-dialog';
  const make=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t});
  const card=c=>{const box=make('div','');box.className='rift-action-card';if(c){const img=document.createElement('img');img.src=cardArt(c);img.alt='';box.append(img,make('strong',c.name),make('span',c.power===undefined?'':('Poder '+c.power+' · Facción '+(c.faction+1))))}else box.append(make('span','Sin aliado'));return box};
- d.append(make('h2',report.title));
+ const title=make('h2',report.title);
+ title.id='rift-action-title';
+ d.setAttribute('aria-labelledby',title.id);
+ d.append(title);
  if(report.enemy){const row=make('div','');row.className='rift-action-row';row.append(...report.team.map(card));d.append(row,make('h3','Contra'),card(report.enemy))}
- if(report.hero)d.append(card(report.hero));
+ if(report.subjects.length){
+  const row=make('div','');
+  row.className='rift-action-row';
+  row.append(...report.subjects.map(card));
+  d.append(row);
+ }
  for(const c of report.changes){d.append(make('h3','Columna '+c.column));const row=make('div','');row.className='rift-action-row';row.append(card(c.before),make('span','→'),card(c.after));d.append(row)}
  for(const line of report.lines)d.append(make('p',line));
  const button=make('button','Continuar');d.append(button);document.body.append(d);

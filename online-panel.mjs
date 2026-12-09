@@ -1,12 +1,12 @@
 import {connectGame} from './online-game.mjs';
-import {pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,actionReport,showActionReport,visualSettings} from './battle-controls.mjs';
+import {pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,showActionReport,visualSettings} from './battle-controls.mjs';
 import {missionText} from './mission-text.mjs';
 import {current} from './engine.mjs';
 import {cardArt} from './art.mjs';
 export function mountGame(panel,db,id,user){
  const game=connectGame(db,id,user),root=document.createElement('section');panel.append(root);
  let events=[],previous=null;const narrator=document.createElement('aside');narrator.className='online-narrator';root.after(narrator);narrator.hidden=true;
- let room,pub,hand,stopMoves,memberKey='',busy=false,selectedHand=-1,selectedColumn=-1;
+ let room,pub,hand,stopMoves,memberKey='',selectedHand=-1,selectedColumn=-1;
  const el=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t});
  const button=(label,fn)=>{const b=el('button',label);b.onclick=async()=>{try{await fn()}catch(e){alert(e.message)}};root.append(b)};
  function render(){
@@ -16,7 +16,14 @@ export function mountGame(panel,db,id,user){
  const s=JSON.parse(pub.json),me=room.members.indexOf(user);
  visualSettings(root);root.append(el('h3','Turno '+(s.turn+1)+' · '+s.phase+' · Amenaza '+s.threat+'/10 · '+s.status));
  narrator.hidden=false;
- if(previous?.rev!==pub.rev){const old=previous?.state;let msg='Partida sincronizada. Jugador '+(s.turn+1)+'.';if(old){const result=battleResult(old);if(s.won.length>old.won.length&&result)msg='Misión superada: '+result.text;else if(s.cursor>old.cursor&&result)msg='Misión no superada: '+result.text;else if(s.turn!==old.turn)msg='Cambio de turno al jugador '+(s.turn+1)+'.';else msg='Tablero actualizado. Amenaza '+old.threat+' → '+s.threat+'. Bajas '+old.lost.length+' → '+s.lost.length+'.';}if(old&&pub.actionType)showActionReport(actionReport(old,s,{type:pub.actionType}));events.push(msg);previous={rev:pub.rev,state:s};}
+ if(previous!==pub.rev){
+  if(previous!==null&&pub.report){
+   const report=JSON.parse(pub.report);
+   events.push(report.title+': '+report.lines.join(' '));
+   if(!panel.hidden)showActionReport(report);
+  }else events.push('Partida sincronizada. Jugador '+(s.turn+1)+'.');
+  previous=pub.rev;
+ }
  const hints={recruit:'Selecciona una carta de tu mano y una columna; confirma.',skills:s.pending?'Usa u omite la habilidad.':'Resuelve el combate.',reaction:'Resuelve el siguiente combate.',die:'Selecciona la columna que pierde un aliado.',rest:'Descansa y pasa turno.',challenge:'Resuelve el desafío del jefe.'};
  appendNarration(narrator,events,s.status!=='playing'?'Partida terminada: '+s.status:me!==s.turn?'Espera al jugador '+(s.turn+1)+'.':hints[s.phase]||'Elige una acción.',me===s.turn&&s.phase==='recruit'&&hand?.rev===pub.rev?recruitAdvice(s,JSON.parse(hand.cards)):'');
  if(pub.error)root.append(el('p',pub.error));
