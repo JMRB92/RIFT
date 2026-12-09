@@ -1,9 +1,14 @@
-# RIFT — validación de entrega
+# RIFT 1.1 — validación de entrega
 
-Commit probado: 302667fc8ff619313c97d62d4076693eb3648797.
+RIFT 1.1 muestra una ventana por enfrentamiento, explica las condiciones de la misión y describe los efectos de reclutar, usar habilidades, perder aliados y descansar. El motor comunica la cara real del dado a la interfaz. El modo manual es el predeterminado y la IA espera a que se cierre la ventana.
 
-Ejecución 47310542994: éxito. Firestore Emulator, autenticación, 300 SVG distintos y partida completa en dos contextos Chromium independientes. Ambos clientes recibieron el mismo resultado terminal (lost); participaron los dos jugadores. No equivale a una prueba contra Firebase de producción.
+La sala online publica el informe junto con la revisión de la partida. Los informes usan cartas visibles y recuentos de mano. El descarte privado se publica como recuento y cada cliente cierra sus ventanas de forma independiente.
 
-Validaciones anteriores: 47308771358 y 47308771355, éxito.
+## Pruebas ejecutadas
 
-Limitaciones: anfitrión de confianza, arte vectorial procedural, dependencias de desarrollo sujetas a auditoría. No se certifica ausencia de vulnerabilidades ni cobertura de todas las combinaciones multijugador.
+- 1.210 pruebas de Node.js superadas, incluidas las seis caras del dado, el comodín y los siete tipos de habilidad. La distribución y la comprobación de sintaxis también finalizaron correctamente.
+- Chromium a 390 y 1.280 píxeles en Elemental, Multiverse y Beasts. Se comprobaron ventanas de reclutamiento y combate, partidas completas y entrenamiento. También se comprobaron los tres ritmos, la espera de la IA, la carga de una partida anterior con `rift-save-25` y la actualización de la caché PWA con arranque sin conexión.
+- Firebase Emulator con autenticación y Firestore. Se comprobaron los permisos de manos y la sincronización de revisiones. Dos contextos Chromium completaron una partida con ventanas manuales, informes iguales, manos privadas y el mismo resultado final. Esta prueba usó el emulador.
+- Se conservaron las reglas, el catálogo de 300 cartas, sus ilustraciones, el icono oficial, el almacenamiento local y el modelo gratuito.
+
+La versión 1.1 entra en mantenimiento. La aplicación está disponible en [GitHub Pages](https://jmrb92.github.io/RIFT/).
