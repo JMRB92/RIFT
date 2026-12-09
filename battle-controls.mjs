@@ -32,7 +32,7 @@ export function pickAbility(s,skill,submit,actor=s.turn){
  const a={player:actor,target:actor};let cancelled=false;
  function close(){cancelled=true;d.close();d.remove()}
  d.addEventListener('cancel',e=>{e.preventDefault();close()});
- function pick(label,items,cb){if(cancelled)return;d.replaceChildren(title);const p=document.createElement('p');p.textContent=label;d.append(p);const row=document.createElement('div');row.className='target-grid';d.append(row);for(const [v,t,c] of items){const b=document.createElement('button');if(c){const img=document.createElement('img');img.src=cardArt(c);img.alt='';b.append(img)}b.append(document.createTextNode(t));b.onclick=()=>cb(v);row.append(b)}if(!items.length){const p=document.createElement('p');p.textContent='No hay objetivos disponibles.';d.append(p)}const x=document.createElement('button');x.textContent='Cancelar';x.onclick=close;d.append(x)}
+ function pick(label,items,cb){if(cancelled)return;d.replaceChildren(title);d.append(helpEl('p',skillHelp[skill]||''));const p=document.createElement('p');p.textContent=label;d.append(p);const row=document.createElement('div');row.className='target-grid';d.append(row);for(const [v,t,c] of items){const b=document.createElement('button');if(c){const img=document.createElement('img');img.src=cardArt(c);img.alt='';b.append(img)}b.append(document.createTextNode(t));b.onclick=()=>cb(v);row.append(b)}if(!items.length){const p=document.createElement('p');p.textContent='No hay objetivos disponibles.';d.append(p)}const x=document.createElement('button');x.textContent='Cancelar';x.onclick=close;d.append(x)}
  const cards=current(s).map((c,i)=>[i,c.name+' · '+c.power,c]);
  const hand=s.players[s.turn].hand.map((c,i)=>[i,c.name+' · '+c.power,c]);
  const done=()=>{close();submit(a)};
@@ -169,4 +169,40 @@ function drainVisual(){
  const button=make('button','Continuar');d.append(button);document.body.append(d);
  let timer;const finish=()=>{clearTimeout(timer);d.remove();visualActive=false;done();drainVisual()};
  button.onclick=finish;d.addEventListener('cancel',e=>{e.preventDefault();finish()});d.showModal();if(visualMode()==='auto')timer=setTimeout(finish,3000);
+}
+
+export const skillHelp={
+ move:'Mueve el aliado activo de una columna a otra. El aliado inferior queda visible; si la columna queda vacía se repone.',
+ recruit:'Elige otra carta de tu mano y colócala encima de una columna. Su habilidad puede activarse después.',
+ exchange:'Intercambia una carta de tu mano con una carta de otro jugador. En solitario, elige mover o reclutar.',
+ block:'Devuelve un enemigo normal al mazo. No lo derrotas ni cobras su recompensa.',
+ charge:'Recarga un héroe agotado para que pueda usar su poder otra vez. No se permiten ciclos de recarga.',
+ power:'Elige un aliado activo y cambia su potencia a un valor entre 1 y 9.',
+ faction:'Elige un aliado activo y cambia su facción. Sirve para cumplir requisitos de enemigos.'
+};
+const helpEl=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t});
+export function cardHelp(c,s,kind=''){
+ const lines=[];
+ if(c.skill)lines.push(skillNames[c.skill]+': '+skillHelp[c.skill],c.power!==undefined?'Se puede usar al reclutar esta carta, no cada vez que combate.':'Poder del héroe: se agota al usarlo; puede recargarse.');
+ else if(c.power!==undefined)lines.push('Sin habilidad especial. Su potencia y facción cuentan mientras esté arriba de una columna.');
+ if(c.mission){lines.push(missionText(c.mission));if(s){const cs=current(s);lines.push((mission(cs,c.mission)?'Ahora puedes derrotarlo. ':'Ahora no cumples todos los requisitos. ')+explainMission(cs,c.mission));}lines.push('Si fallas: +'+c.threat+' amenaza. Si ganas: recompensa '+c.reward.toLocaleString('es-ES')+' y reducción de amenaza.');}
+ if(c.challenge)lines.push('Desafío: '+(c.challenge==='remove'?'perder un aliado':'descartar una carta por jugador con más de una'));
+ return lines;
+}
+export function attachCardHelp(node,c,s,kind=''){
+ const lines=cardHelp(c,s,kind);const summary=helpEl('p',lines[0]||'');summary.className='rift-card-help';node.append(summary);
+ if(c.mission&&s){const ok=mission(current(s),c.mission);const p=helpEl('p',lines[1]);p.className='rift-prediction '+(ok?'can-win':'cannot-win');node.append(p);}
+ const b=helpEl('button','Ver ficha y efectos');b.type='button';b.className='rift-info-button';b.onkeydown=e=>e.stopPropagation();b.onclick=e=>{e.stopPropagation();const d=helpEl('dialog','');d.className='rift-action-dialog';const img=document.createElement('img');img.src=cardArt(c);img.alt=c.name;img.className='rift-help-art';d.append(helpEl('h2',c.name),img,helpEl('p',[c.factionName,c.power!==undefined?'Potencia '+c.power:''].filter(Boolean).join(' · ')),...lines.map(t=>helpEl('p',t)));if(c.story)d.append(helpEl('p',c.story));const close=helpEl('button','Cerrar ficha');close.onclick=()=>d.close();d.append(close);d.addEventListener('close',()=>d.remove(),{once:true});document.body.append(d);d.showModal()};node.append(b);
+}
+export function phaseHelp(parent,s,waiting=false){
+ const box=helpEl('section','');box.className='rift-phase-help';
+ const phases=['Reclutar','Habilidades','Combatir','Descansar'];const index=s.phase==='recruit'?0:s.phase==='skills'&&s.pending?1:s.phase==='rest'?3:2;
+ const row=helpEl('div','');row.className='rift-phase-steps';phases.forEach((p,i)=>{const t=helpEl('span',(i+1)+'. '+p);if(i===index&&s.status==='playing')t.setAttribute('aria-current','step');row.append(t)});
+ const instructions={recruit:'Selecciona una carta de tu mano y después una columna. La nueva carta tapa a la anterior; solo la superior combate.',skills:s.pending?skillNames[s.pending]+': '+skillHelp[s.pending]+' Puedes usarla u omitirla.':'Ya puedes combatir. Todo el equipo se enfrenta al siguiente enemigo.',reaction:'Resuelve el siguiente enemigo. Comprueba los requisitos de su carta.',die:'El dado ha dado un comodín: selecciona la columna cuyo aliado activo perderás.',rest:'Recupera cartas, repón enemigos y pasa el turno.',challenge:'Resuelve el desafío del jefe: '+(s.challenge==='remove'?'se pierde un aliado':'se descartan cartas')};
+ box.append(row,helpEl('strong',s.status!=='playing'?'Partida terminada':waiting?'Espera al jugador '+(s.turn+1):'Ahora: '+(instructions[s.phase]||'Consulta las acciones disponibles.')));
+ const cs=current(s);box.append(helpEl('p','Potencia activa: '+cs.map(c=>c.power).join(' + ')+' = '+cs.reduce((n,c)=>n+c.power,0)+'. Amenaza '+s.threat+'/10 · Bajas '+s.lost.length+'/5.'));
+ const d=helpEl('details','');d.append(helpEl('summary','¿Qué significan estos datos?'),helpEl('p','Objetivo: derrotar a todos los enemigos. Solo cuentan las cartas superiores de las cinco columnas. La facción importa cuando un enemigo exige aliados de esa facción. Al llegar a 10 de amenaza se lanza un dado y se pierde un aliado; cinco bajas significan derrota. Las recompensas se acumulan al vencer enemigos.'));box.append(d);parent.append(box);
+}
+export function recruitPreview(node,s,handIndex,column){
+ node.replaceChildren();if(s.phase!=='recruit')return;const c=s.players[s.turn].hand[handIndex],cs=current(s),old=cs[column];if(!c||!old)return;const next=cs.slice();next[column]=c;const sum=a=>a.reduce((n,x)=>n+x.power,0),score=a=>s.enemies.filter(e=>mission(a,e.mission)).length;node.append(helpEl('strong','Vista previa: '+old.name+' → '+c.name),helpEl('p','Potencia '+sum(cs)+' → '+sum(next)+' · Misiones cumplidas '+score(cs)+' → '+score(next)+' (sin habilidades).'),helpEl('p',c.skill?skillHelp[c.skill]:'Sin habilidad especial.'));
 }
