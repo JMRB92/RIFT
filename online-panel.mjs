@@ -1,5 +1,5 @@
 import {connectGame} from './online-game.mjs';
-import {pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,showActionReport,visualSettings} from './battle-controls.mjs';
+import {pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview} from './battle-controls.mjs';
 import {missionText} from './mission-text.mjs';
 import {current} from './engine.mjs';
 import {cardArt} from './art.mjs';
@@ -15,7 +15,7 @@ export function mountGame(panel,db,id,user){
  if(!pub)return;
  const s=JSON.parse(pub.json),me=room.members.indexOf(user);
  visualSettings(root);root.append(el('h3','Turno '+(s.turn+1)+' · '+s.phase+' · Amenaza '+s.threat+'/10 · '+s.status));
- narrator.hidden=false;
+ phaseHelp(root,s,me!==s.turn);narrator.hidden=false;
  if(previous!==pub.rev){
   if(previous!==null&&pub.report){
    const report=JSON.parse(pub.report);
@@ -27,9 +27,9 @@ export function mountGame(panel,db,id,user){
  const hints={recruit:'Selecciona una carta de tu mano y una columna; confirma.',skills:s.pending?'Usa u omite la habilidad.':'Resuelve el combate.',reaction:'Resuelve el siguiente combate.',die:'Selecciona la columna que pierde un aliado.',rest:'Descansa y pasa turno.',challenge:'Resuelve el desafío del jefe.'};
  appendNarration(narrator,events,s.status!=='playing'?'Partida terminada: '+s.status:me!==s.turn?'Espera al jugador '+(s.turn+1)+'.':hints[s.phase]||'Elige una acción.',me===s.turn&&s.phase==='recruit'&&hand?.rev===pub.rev?recruitAdvice(s,JSON.parse(hand.cards)):'');
  if(pub.error)root.append(el('p',pub.error));
- function cards(label,list,select){root.append(el('h4',label));const row=el('div','');row.className='cards';list.forEach((c,i)=>{const a=el('article',(i+1)+'. '+c.name+' · '+(c.power??c.skill??(c.mission?missionText(c.mission):'')));const img=document.createElement('img');img.src=cardArt(c);img.className='card-art';a.prepend(img);if(select){a.tabIndex=0;a.setAttribute('role','button');a.onclick=()=>{select(i);row.querySelectorAll('article').forEach(x=>x.classList.remove('selected'));a.classList.add('selected')};a.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();a.click()}}}row.append(a)});root.append(row)}
- cards('Tablero',current(s),i=>selectedColumn=i);cards('Enemigos',s.enemies);
- if(hand?.rev===pub.rev)cards('Tu mano',JSON.parse(hand.cards),i=>selectedHand=i);
+ function cards(label,list,select){root.append(el('h4',label));const row=el('div','');row.className='cards';list.forEach((c,i)=>{const a=el('article',(i+1)+'. '+c.name+' · '+(c.power??c.skill??(c.mission?missionText(c.mission):'')));const img=document.createElement('img');img.src=cardArt(c);img.className='card-art';a.prepend(img);if(select){a.tabIndex=0;a.setAttribute('role','button');a.onclick=()=>{select(i);row.querySelectorAll('article').forEach(x=>x.classList.remove('selected'));a.classList.add('selected')};a.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();a.click()}}}attachCardHelp(a,c,s);row.append(a)});root.append(row)}
+ const preview=el('div','');const refreshPreview=()=>{if(me===s.turn&&hand?.rev===pub.rev)recruitPreview(preview,{...s,players:s.players.map((p,i)=>i===me?{...p,hand:JSON.parse(hand.cards)}:p)},selectedHand,selectedColumn)};cards('Tablero',current(s),i=>{selectedColumn=i;refreshPreview()});cards('Enemigos',s.enemies);
+ if(hand?.rev===pub.rev)cards('Tu mano',JSON.parse(hand.cards),i=>{selectedHand=i;refreshPreview()});root.append(preview);for(const [i,p] of s.players.entries()){const h=el('div','');h.append(el('strong','Jugador '+(i+1)+' · '+p.hero.name+' · '+(p.charged?'Poder disponible':'Agotado')));attachCardHelp(h,p.hero,s);root.append(h)}
  if(s.status!=='playing'||me!==s.turn||hand?.rev!==pub.rev)return;
  const state={...s,players:s.players.map((p,i)=>({...p,hand:i===me?JSON.parse(hand.cards):p.hand}))};
  const send=(type,a={})=>game.submit({type,step:true,...a},pub.rev);
