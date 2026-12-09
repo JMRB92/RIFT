@@ -44,3 +44,46 @@ export function pickAbility(s,skill,submit,actor=s.turn){
  else if(skill==='power'||skill==='faction')pick('Elige aliado',cards,i=>{a.column=i;pick('Elige '+(skill==='power'?'potencia':'facción'),Array.from({length:skill==='power'?9:6},(_,j)=>[j+(skill==='power'?1:0),String(j+(skill==='power'?1:0))]),v=>{a.value=v;done()})});
  else if(skill==='exchange'){if(s.players.length===1)pick('Elige efecto alternativo', [['move','Mover'],['recruit','Reclutar']],v=>{a.mode=v;v==='move'?move():recruit()});else pick('Elige tu carta',hand,i=>{a.hand=i;pick('Elige compañero',s.players.map((p,j)=>[j,p.hero.name]).filter(x=>x[0]!==s.turn),j=>{a.player=j;a.target=j;const h=s.players[j].hand;pick('Elige carta oculta',Array.from({length:Array.isArray(h)?h.length:h},(_,k)=>[k,'Carta '+(k+1)]),k=>{a.other=k;done()})})})}else close();
 }
+
+export function actionReport(b,n,a={}){
+ const before=current(b),after=current(n),type=a.type||'update',enemy=type==='combat'?b.enemies[b.cursor]:null;
+ const total=cs=>cs.reduce((sum,c)=>sum+c.power,0);
+ const changes=after.flatMap((c,i)=>{const old=before[i];return !old||old.id!==c.id||old.power!==c.power||old.faction!==c.faction?[{column:i+1,before:old,after:c}]:[]});
+ const labels={recruit:'Reclutamiento',combat:'Combate',skill:'Habilidad del aliado',hero:'Poder del héroe',die:'Pérdida de aliado',rest:'Descanso y cambio de turno',challenge:'Desafío del jefe',skip:'Habilidad omitida',update:'Actualización del tablero'};
+ const lines=['Poder del equipo: '+total(before)+' → '+total(after),'Amenaza: '+b.threat+' → '+n.threat+' / 10','Bajas: '+b.lost.length+' → '+n.lost.length+' / 5','Recompensa: '+b.reward+' → '+n.reward];
+ if(enemy)lines.unshift((n.won.length>b.won.length?'¡Enemigo derrotado!':'Enemigo no derrotado')+' · '+explainMission(before,enemy.mission));
+ if(type==='skill'||type==='hero')lines.unshift(skillNames[type==='skill'?b.pending:b.players[b.turn].hero.skill]||'Efecto aplicado');
+ if(n.turn!==b.turn||type==='rest')lines.push('Ahora juega el jugador '+(n.turn+1));
+ const count=p=>Array.isArray(p.hand)?p.hand.length:p.hand;
+ if(type==='rest'||type==='skill'||type==='hero')lines.push('Cartas en mano: '+b.players.map(count).join(' / ')+' → '+n.players.map(count).join(' / '));
+ if(n.lost.length>b.lost.length)lines.push('Aliados perdidos: '+n.lost.slice(b.lost.length).map(c=>c.name||String(c)).join(', '));
+ return {title:labels[type]||labels.update,lines,changes,enemy,team:enemy?before:[],hero:type==='hero'?b.players[b.turn].hero:null};
+}
+const visualKey='rift-visual-mode';
+export function visualMode(){try{return localStorage.getItem(visualKey)||'manual'}catch{return 'manual'}}
+export function visualSettings(parent){
+ const label=document.createElement('label');label.textContent='Ritmo visual: ';
+ const select=document.createElement('select');select.setAttribute('aria-label','Ritmo visual');
+ for(const [v,t] of [['manual','Manual'],['auto','Automático (3 s)'],['fast','Rápido']]){const o=document.createElement('option');o.value=v;o.textContent=t;select.append(o)}
+ select.value=visualMode();select.onchange=()=>{try{localStorage.setItem(visualKey,select.value)}catch{}};label.append(select);parent.append(label);
+}
+const visualQueue=[];let visualActive=false;
+export function showActionReport(report,done=()=>{}){
+ if(visualMode()==='fast'){done();return}
+ visualQueue.push({report,done});drainVisual();
+}
+function drainVisual(){
+ if(visualActive||!visualQueue.length)return;
+ const {report,done}=visualQueue.shift();visualActive=true;
+ const d=document.createElement('dialog');d.className='rift-action-dialog';
+ const make=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t});
+ const card=c=>{const box=make('div','');box.className='rift-action-card';if(c){const img=document.createElement('img');img.src=cardArt(c);img.alt='';box.append(img,make('strong',c.name),make('span',c.power===undefined?'':('Poder '+c.power+' · Facción '+(c.faction+1))))}else box.append(make('span','Sin aliado'));return box};
+ d.append(make('h2',report.title));
+ if(report.enemy){const row=make('div','');row.className='rift-action-row';row.append(...report.team.map(card));d.append(row,make('h3','Contra'),card(report.enemy))}
+ if(report.hero)d.append(card(report.hero));
+ for(const c of report.changes){d.append(make('h3','Columna '+c.column));const row=make('div','');row.className='rift-action-row';row.append(card(c.before),make('span','→'),card(c.after));d.append(row)}
+ for(const line of report.lines)d.append(make('p',line));
+ const button=make('button','Continuar');d.append(button);document.body.append(d);
+ let timer;const finish=()=>{clearTimeout(timer);d.remove();visualActive=false;done();drainVisual()};
+ button.onclick=finish;d.addEventListener('cancel',e=>{e.preventDefault();finish()});d.showModal();if(visualMode()==='auto')timer=setTimeout(finish,3000);
+}
