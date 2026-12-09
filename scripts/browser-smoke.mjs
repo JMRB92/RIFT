@@ -23,8 +23,15 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await page.locator('#board article').first().click();
  await page.getByRole('button',{name:'Confirmar reclutamiento',exact:true}).click();
  assert.equal(await page.locator('#hand article').count(),5);
- const skip=page.getByRole('button',{name:'Omitir habilidad',exact:true});if(await skip.count())await skip.click();
+ await page.locator('.rift-action-dialog').waitFor();
+ assert.ok((await page.locator('.rift-action-dialog').textContent()).includes('Reclutamiento'));
+ await page.locator('.rift-action-dialog button').click();
+ const skip=page.getByRole('button',{name:'Omitir habilidad',exact:true});if(await skip.count()){await skip.click();await page.locator('.rift-action-dialog button').click();}
  await page.getByRole('button',{name:'Resolver siguiente combate',exact:true}).click();
+ await page.locator('.rift-action-dialog').waitFor();
+ assert.ok((await page.locator('.rift-action-dialog').textContent()).includes('Combate'));
+ await page.locator('.rift-action-dialog button').click();
+ await page.getByLabel('Ritmo visual').selectOption('fast');
  assert.equal(await page.locator('#error').textContent(),'');
  await page.screenshot({path:'browser-results/'+u+'-'+width+'.png',fullPage:true});
  for(let step=0;step<500;step++){
