@@ -4,12 +4,12 @@ export function connectGame(db,id,user){
  const room=doc(db,'rooms',id),secret=doc(db,'rooms',id,'private','engine'),pub=doc(db,'rooms',id,'game','state');
  const hand=u=>doc(db,'rooms',id,'hands',u);
  const move=u=>doc(db,'rooms',id,'moves',u);
- function publish(tx,s,members,rev){
+ function publish(tx,s,members,rev,actionType=null){
   const copy=JSON.parse(JSON.stringify(s));
   tx.set(secret,{json:JSON.stringify(copy),rev});
   copy.deck=copy.deck.length;copy.enemyDeck=copy.enemyDeck.length;
   copy.players.forEach((p,i)=>{tx.set(hand(members[i]),{cards:JSON.stringify(p.hand),rev});p.hand=p.hand.length});
-  tx.set(pub,{json:JSON.stringify(copy),rev});
+  tx.set(pub,{json:JSON.stringify(copy),rev,actionType});
  }
  return {
  watch:cb=>onSnapshot(pub,x=>cb(x.exists()?x.data():null)),
@@ -31,7 +31,7 @@ export function connectGame(db,id,user){
   const r=rr.data();if(r.host!==user)return;
   const {json,rev}=ss.data(),s=JSON.parse(json);if(s.status!=='playing')return;
   const ref=move(r.members[s.turn]),m=await tx.get(ref);if(!m.exists())return;if(m.data().rev!==rev){tx.delete(ref);return;}
-  try{const a=JSON.parse(m.data().action);if(a.type==='hero'&&a.player!==s.turn)throw Error('Héroe ajeno');publish(tx,act(s,a),r.members,rev+1)}catch(e){tx.set(pub,{json:JSON.stringify({...s,deck:s.deck.length,enemyDeck:s.enemyDeck.length,players:s.players.map(p=>({...p,hand:p.hand.length}))}),rev,error:String(e.message)})}
+  try{const a=JSON.parse(m.data().action);if(a.type==='hero'&&a.player!==s.turn)throw Error('Héroe ajeno');publish(tx,act(s,a),r.members,rev+1,a.type)}catch(e){tx.set(pub,{json:JSON.stringify({...s,deck:s.deck.length,enemyDeck:s.enemyDeck.length,players:s.players.map(p=>({...p,hand:p.hand.length}))}),rev,error:String(e.message)})}
   tx.delete(ref);
  })},
  listenMoves(members,cb){const stops=members.map(u=>onSnapshot(move(u),x=>{if(x.exists())cb()}));return ()=>stops.forEach(f=>f())}
