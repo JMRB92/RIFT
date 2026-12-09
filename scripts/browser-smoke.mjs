@@ -11,6 +11,7 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  const page=await browser.newPage({viewport:{width,height:850},serviceWorkers:'block'}),errors=[];
  page.on('pageerror',e=>errors.push(e.message));
  await page.goto('http://127.0.0.1:'+server.address().port);
+ await page.locator('[data-screen="setup"]').click();
  await page.locator('[data-universe="'+u+'"]').click();
  await page.locator('#quickSolo').click();
  await page.locator('#hand article').first().waitFor();
@@ -35,6 +36,7 @@ assert.equal(await page.locator('.final-screen').count(),1,'Partida debe termina
 await page.screenshot({path:'browser-results/'+u+'-'+width+'-final.png',fullPage:true});
 await page.locator('#homeReturn').click();
 const saved=await page.evaluate(()=>localStorage.getItem('rift-save-25'));
+await page.locator('[data-screen="tutorial"]').click();
 await page.getByRole('button',{name:'Practicar en solitario',exact:true}).click();
 for(let step=0;step<80;step++){
  if(await page.getByRole('heading',{name:'¡Tutorial completado!'}).count())break;
