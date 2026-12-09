@@ -53,6 +53,19 @@ export function actionReport(b,n,a={}){
  const lines=['Poder del equipo: '+total(before)+' → '+total(after),'Amenaza: '+b.threat+' → '+n.threat+' / 10','Bajas: '+b.lost.length+' → '+n.lost.length+' / 5','Recompensa: '+b.reward+' → '+n.reward];
  if(enemy)lines.unshift((n.won.length>b.won.length?'¡Enemigo derrotado!':'Enemigo no derrotado')+' · '+explainMission(before,enemy.mission));
  if(type==='skill'||type==='hero')lines.unshift(skillNames[type==='skill'?b.pending:b.players[b.turn].hero.skill]||'Efecto aplicado');
+ if(enemy&&n.won.length===b.won.length&&b.threat+enemy.threat>=10){
+ const lost=n.lost.slice(b.lost.length);const col=before.findIndex(c=>lost.some(x=>(x.id??x)===c.id));
+ lines.push(n.phase==='die'?'Dado: cara 6 (comodín). Elige qué columna pierde un aliado.':col>=0?'Dado: cara '+(col+1)+'. Se pierde el aliado de esa columna.':'La amenaza llegó a 10: se reinicia y se aplica la pérdida.');
+ }
+ if(type==='die')lines.push('Comodín resuelto: se pierde el aliado de la columna elegida.');
+ if(type==='skill'||type==='hero'){
+ const k=type==='skill'?b.pending:b.players[b.turn].hero.skill;
+ const removed=b.enemies.filter(e=>!n.enemies.some(x=>x.id===e.id));
+ if(k==='block')lines.push('Enemigo devuelto al mazo: '+removed.map(e=>e.name).join(', '));
+ if(k==='charge'||type==='hero')for(let i=0;i<b.players.length;i++)if(b.players[i].charged!==n.players[i].charged)lines.push(n.players[i].hero.name+': '+(n.players[i].charged?'recargado':'agotado'));
+ if(k==='exchange')lines.push('Intercambio resuelto; las manos privadas no se muestran a otros jugadores.');
+ if(k==='move'||k==='recruit'||k==='power'||k==='faction')lines.push('Consulta los cambios de cartas y valores de las columnas.');
+ }
  if(n.turn!==b.turn||type==='rest')lines.push('Ahora juega el jugador '+(n.turn+1));
  const count=p=>Array.isArray(p.hand)?p.hand.length:p.hand;
  if(type==='rest'||type==='skill'||type==='hero')lines.push('Cartas en mano: '+b.players.map(count).join(' / ')+' → '+n.players.map(count).join(' / '));
