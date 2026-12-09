@@ -1,3 +1,7 @@
+# RIFT 1.0 — mantenimiento
+
+Juego cooperativo de cartas. Versión estable: correcciones de errores y compatibilidad, sin nuevas funcionalidades previstas. Se conserva el formato de partidas y el historial de desarrollo.
+
 # RIFT Alfa 17 — desarrollo
 Derivado del ZIP Alfa 16, manifiesto original verificado. Baseline 40/40; regresión 40/40; suite ampliada 142/142. Nuevas pruebas: 90 estados sintéticos de reacción (3 universos × 5 tamaños × 6 fases), 9 pruebas de selección IA, 3 de recarga. No son partidas completas ni simulaciones masivas. IA enumera poderes y difícil pondera misiones y cargas; no hay búsqueda profunda. Recarga mediante rutas de procedencia reiniciadas por carta o turno; falta validar ciclos complejos. MATRIX.csv inventario de 25 pares aún pendientes de ejecución encadenada. Los informes 8 y 9 duplican 7. Históricos 3015 resultados y 101 pruebas no recuperados. No publicar. Ejecutar node --test engine.test.mjs. Se conservan informes originales y logs de baseline.
 
