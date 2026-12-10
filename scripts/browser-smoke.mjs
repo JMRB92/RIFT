@@ -27,33 +27,25 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  const portraits=page.locator('#board img.card-art,#hand img.card-art,#enemies img.card-art');
  assert.ok(await portraits.count()>0);
  await portraits.evaluateAll(async imgs=>{await Promise.all(imgs.map(i=>i.decode()));if(imgs.some(i=>!i.src.endsWith('.webp')||!i.naturalWidth))throw Error('Missing illustrated card');});
+ assert.ok(await page.getByRole('button',{name:'Confirmar reclutamiento',exact:true}).isDisabled());
  await page.locator('#hand article').first().click();
  await page.locator('#board article').first().click();
  assert.ok((await page.locator('#recruitPreview').textContent()).includes('Vista previa:'));
  await page.getByRole('button',{name:'Confirmar reclutamiento',exact:true}).click();
  assert.equal(await page.locator('#hand article').count(),5);
- await page.locator('.rift-action-dialog').waitFor();
- assert.ok((await page.locator('.rift-action-dialog').textContent()).includes('Reclutamiento'));
- await page.locator('.rift-action-dialog button').click();
- const skip=page.getByRole('button',{name:'Omitir habilidad',exact:true});if(await skip.count()){await skip.click();await page.locator('.rift-action-dialog button').click();}
+ assert.equal(await page.locator('.rift-action-dialog').count(),0);
+ assert.ok((await page.locator('#inlineReport summary').textContent()).includes('Reclutamiento'));
+ const skip=page.getByRole('button',{name:'Omitir habilidad',exact:true});if(await skip.count())await skip.click();
  await page.getByRole('button',{name:'Resolver siguiente combate',exact:true}).click();
- await page.locator('.rift-action-dialog').waitFor();
- assert.ok((await page.locator('.rift-action-dialog').textContent()).includes('Combate'));
- await page.locator('.rift-action-dialog button').click();
- if(width===390&&u==='elemental'){
-  await page.getByLabel('Ritmo visual').selectOption('auto');
-  await page.getByRole('button',{name:'Resolver siguiente combate',exact:true}).click();
-  const dialog=page.locator('.rift-action-dialog');
-  await dialog.waitFor();
-  await page.waitForTimeout(1000);
-  assert.ok(await dialog.isVisible());
-  await dialog.waitFor({state:'detached',timeout:4500});
- }
- await page.getByLabel('Ritmo visual').selectOption('fast');
+ assert.equal(await page.locator('.rift-action-dialog').count(),0);
+ assert.match(await page.locator('#inlineReport summary').textContent(),/Enemigo derrotado|Misión no cumplida/);
+ assert.ok(await page.locator('#compactHistory').count());
+ assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.equal(await page.locator('#error').textContent(),'');
  await page.screenshot({path:'browser-results/'+u+'-'+width+'.png',fullPage:true});
  for(let step=0;step<500;step++){
  if(await page.locator('.final-screen').count())break;
+ await page.locator('.compact-assist').evaluate(d=>d.open=true);
  await page.getByRole('button',{name:'Jugar movimiento recomendado',exact:true}).click();
  assert.equal(await page.locator('#error').textContent(),'');
 }
@@ -65,6 +57,7 @@ await page.locator('[data-screen="tutorial"]').click();
 await page.getByRole('button',{name:'Practicar en solitario',exact:true}).click();
 for(let step=0;step<80;step++){
  if(await page.getByRole('heading',{name:'¡Tutorial completado!'}).count())break;
+ await page.locator('.compact-assist').evaluate(d=>d.open=true);
  await page.getByRole('button',{name:'Jugar movimiento recomendado',exact:true}).click();
 }
 assert.equal(await page.getByRole('heading',{name:'¡Tutorial completado!'}).count(),1);
@@ -99,14 +92,7 @@ assert.deepEqual(errors,[]);await page.close();
  await page.reload();
  await page.locator('[data-screen="continue"]').click();
  assert.equal(await page.evaluate(()=>localStorage.getItem('rift-save-25')),saved);
- assert.equal(await page.getByLabel('Ritmo visual').inputValue(),'manual');
- const dialog=page.locator('.rift-action-dialog');
- await dialog.waitFor();
- const waiting=await page.evaluate(()=>localStorage.getItem('rift-save-25'));
- await page.waitForTimeout(800);
- assert.equal(await page.evaluate(()=>localStorage.getItem('rift-save-25')),waiting);
- await dialog.getByRole('button',{name:'Continuar'}).click();
- await dialog.waitFor();
- assert.notEqual(await page.evaluate(()=>localStorage.getItem('rift-save-25')),waiting);
- console.log('PASS three visual modes, manual AI pause, legacy save and offline PWA');
+ await page.waitForFunction(raw=>localStorage.getItem('rift-save-25')!==raw,saved);
+ assert.equal(await page.locator('.rift-action-dialog').count(),0);
+ console.log('PASS inline AI, legacy save and offline PWA');
 }finally{await browser.close();server.close()}
