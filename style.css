@@ -84,3 +84,24 @@ body header{max-width:none;width:100%;margin:0;padding:6px 16px;display:flex;ali
 #game .cards article.selected{outline:2px solid #e8c67b;outline-offset:-2px}
 @media(min-width:700px){#game .cards{max-width:800px;width:100%;align-self:center}#game .cards article .card-art{height:clamp(55px,12vh,130px)}}
 @media(prefers-reduced-motion:reduce){#game *{animation:none!important;transition:none!important}}
+
+/* Guided compact layout: keep the playing area visible, details optional. */
+#game #compactPhase{position:sticky;top:0;z-index:4;background:#101620}
+#game #compactPhase .rift-phase-help{box-sizing:border-box}
+#game #compactHistory,#game #compactHelp{font-size:.75rem;margin:0;padding:4px}
+#game #compactHistory[open],#game #compactHelp[open]{max-height:150px;overflow:auto}
+#game .choose-now article{border-color:#e8c67b;cursor:pointer}
+#game .choose-now{outline:1px dashed #e8c67b;outline-offset:2px;border-radius:5px}
+#game .cards[data-flash=win]{animation:riftWin .45s ease-out}
+#game .cards[data-flash=loss]{animation:riftLoss .45s ease-out}
+#game .cards[data-flash=change]{animation:riftChange .45s ease-out}
+@keyframes riftWin{from{box-shadow:0 0 16px #59c987}to{box-shadow:none}}
+@keyframes riftLoss{from{box-shadow:0 0 16px #f16b6b}to{box-shadow:none}}
+@keyframes riftChange{from{transform:translateY(-3px)}to{transform:none}}
+#game .can-win{color:#8ce4a8}
+#game .cannot-win{color:#ffaaaa}
+#game #actions>button:first-of-type{background:#e8c67b;color:#171717;font-weight:700;flex-basis:100%}
+#game #actions>button:disabled{opacity:.5;cursor:not-allowed}
+#game #battleFeedback[data-result=win]{color:#8ce4a8}
+#game #battleFeedback[data-result=loss]{color:#ffaaaa}
+@media(max-height:740px){#game .cards article .card-art{height:clamp(30px,7vh,65px)}#game{gap:2px}#game #actions>button{min-height:32px}}
