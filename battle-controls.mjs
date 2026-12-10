@@ -201,8 +201,29 @@ export function phaseHelp(parent,s,waiting=false){
  const instructions={recruit:'Selecciona una carta de tu mano y después una columna. La nueva carta tapa a la anterior; solo la superior combate.',skills:s.pending?skillNames[s.pending]+': '+skillHelp[s.pending]+' Puedes usarla u omitirla.':'Ya puedes combatir. Todo el equipo se enfrenta al siguiente enemigo.',reaction:'Resuelve el siguiente enemigo. Comprueba los requisitos de su carta.',die:'El dado ha dado un comodín: selecciona la columna cuyo aliado activo perderás.',rest:'Recupera cartas, repón enemigos y pasa el turno.',challenge:'Resuelve el desafío del jefe: '+(s.challenge==='remove'?'se pierde un aliado':'se descartan cartas')};
  box.append(row,helpEl('strong',s.status!=='playing'?'Partida terminada':waiting?'Espera al jugador '+(s.turn+1):'Ahora: '+(instructions[s.phase]||'Consulta las acciones disponibles.')));
  const cs=current(s);box.append(helpEl('p','Potencia activa: '+cs.map(c=>c.power).join(' + ')+' = '+cs.reduce((n,c)=>n+c.power,0)+'. Amenaza '+s.threat+'/10 · Bajas '+s.lost.length+'/5.'));
- const d=helpEl('details','');d.append(helpEl('summary','¿Qué significan estos datos?'),helpEl('p','Objetivo: derrotar a todos los enemigos. Solo cuentan las cartas superiores de las cinco columnas. La facción importa cuando un enemigo exige aliados de esa facción. Al llegar a 10 de amenaza se lanza un dado y se pierde un aliado; cinco bajas significan derrota. Las recompensas se acumulan al vencer enemigos.'));box.append(d);parent.append(box);
+ const d=helpEl('details','');d.append(helpEl('summary','¿Qué significan estos datos?'),helpEl('p','Objetivo: derrotar a todos los enemigos. Solo cuentan las cartas superiores de las cinco columnas. La facción importa cuando un enemigo exige aliados de esa facción. Al llegar a 10 de amenaza se lanza un dado y se pierde un aliado; cinco bajas significan derrota. Las recompensas se acumulan al vencer enemigos.'));box.append(d,helpEl('p',rankHelp(s)));glossary(box);parent.append(box);
 }
 export function recruitPreview(node,s,handIndex,column){
  node.replaceChildren();if(s.phase!=='recruit')return;const c=s.players[s.turn].hand[handIndex],cs=current(s),old=cs[column];if(!c||!old)return;const next=cs.slice();next[column]=c;const sum=a=>a.reduce((n,x)=>n+x.power,0),score=a=>s.enemies.filter(e=>mission(a,e.mission)).length;node.append(helpEl('strong','Vista previa: '+old.name+' → '+c.name),helpEl('p','Potencia '+sum(cs)+' → '+sum(next)+' · Misiones cumplidas '+score(cs)+' → '+score(next)+' (sin habilidades).'),helpEl('p',c.skill?skillHelp[c.skill]:'Sin habilidad especial.'));
+}
+
+export function stackHelp(node,s,i){
+ const stack=s.columns[i];if(!stack)return;
+ const d=helpEl('details','');d.className='rift-stack';d.onclick=e=>e.stopPropagation();d.onkeydown=e=>e.stopPropagation();
+ d.append(helpEl('summary','Columna '+(i+1)+' · '+stack.length+' cartas'));
+ stack.slice().reverse().forEach((c,j)=>d.append(helpEl('p',(j===0?'Activa: ':'Debajo: ')+c.name+' · Potencia '+(s.mods[c.id]?.power??c.power))));
+ node.append(d);
+}
+export function rankHelp(s){
+ return 'Recompensa: '+s.reward.toLocaleString('es-ES')+'. Cada 10 millones aumenta el rango (1–8, redondeando hacia arriba). Una derrota no otorga rango.';
+}
+export function aiExplanation(b,n,a,level){
+ const score=s=>s.enemies.filter(e=>mission(current(s),e.mission)).length;
+ const sum=s=>current(s).reduce((v,c)=>v+c.power,0);
+ return 'IA nivel '+(level+1)+': '+(level===0?'elige una acción válida.':level===1?'elige entre las tres acciones mejor puntuadas.':'evalúa resultados posibles y anticipa el siguiente movimiento.')+' Resultado: potencia '+sum(b)+' → '+sum(n)+', misiones disponibles cumplidas '+score(b)+' → '+score(n)+', amenaza '+b.threat+' → '+n.threat+'.';
+}
+export function glossary(parent){
+ const d=helpEl('details','');d.className='rift-glossary';d.append(helpEl('summary','Glosario y ayuda rápida'));
+ for(const [term,desc] of Object.entries({'Aliado':'Carta que aporta potencia y facción cuando está arriba de una columna.','Columna':'Pila de aliados; solo el superior participa.','Facción':'Grupo del personaje; algunas misiones exigen una cantidad de una facción.','Misión':'Condición que debe cumplir el equipo activo.','Amenaza':'Al llegar a 10 se reinicia y se lanza el dado.','Baja':'Aliado perdido; cinco bajas causan derrota.','Héroe':'Personaje con poder reutilizable mediante recarga.','Comodín':'Cara 6 del dado: eliges la columna que pierde un aliado.','Recompensa':'Puntos ganados al derrotar enemigos.','Rango':'De 1 a 8 según recompensa, salvo derrota.'}))d.append(helpEl('strong',term),helpEl('p',desc));
+ parent.append(d);
 }
