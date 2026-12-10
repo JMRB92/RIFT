@@ -16,6 +16,7 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await page.locator('[data-screen="setup"]').click();
  await page.locator('[data-universe="'+u+'"]').click();
  await page.locator('#quickSolo').click();
+ await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
  await page.locator('#hand article').first().waitFor();
  assert.equal(await page.locator('#board article').count(),5);
  assert.equal(await page.locator('.rift-phase-steps [aria-current=step]').textContent(),'1. Reclutar');
@@ -33,11 +34,14 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.ok((await page.locator('#recruitPreview').textContent()).includes('Vista previa:'));
  await page.getByRole('button',{name:'Confirmar reclutamiento',exact:true}).click();
  assert.equal(await page.locator('#hand article').count(),5);
- assert.equal(await page.locator('.rift-action-dialog').count(),0);
+ await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
  assert.ok((await page.locator('#inlineReport summary').textContent()).includes('Reclutamiento'));
- const skip=page.getByRole('button',{name:'Omitir habilidad',exact:true});if(await skip.count())await skip.click();
+ const skip=page.getByRole('button',{name:'Omitir habilidad',exact:true});if(await skip.count()){await skip.click();await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();}
  await page.getByRole('button',{name:'Resolver siguiente combate',exact:true}).click();
- assert.equal(await page.locator('.rift-action-dialog').count(),0);
+ await page.locator('.rift-guided-dialog').getByRole('button',{name:'Resolver combate',exact:true}).click();
+ await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
+ await page.locator('.compact-assist').evaluate(d=>d.open=true);
+ await page.getByLabel('Modo de explicaciones').selectOption('fast');
  assert.match(await page.locator('#inlineReport summary').textContent(),/Enemigo derrotado|Misión no cumplida/);
  assert.ok(await page.locator('#compactHistory').count());
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
@@ -89,6 +93,7 @@ assert.deepEqual(errors,[]);await page.close();
   localStorage.setItem('rift-save-25',raw);
   return raw;
  });
+ await page.evaluate(()=>localStorage.setItem('rift-guide-mode','fast'));
  await page.reload();
  await page.locator('[data-screen="continue"]').click();
  assert.equal(await page.evaluate(()=>localStorage.getItem('rift-save-25')),saved);
