@@ -18,11 +18,18 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await page.locator('#quickSolo').click();
  await page.locator('#hand article').first().waitFor();
  assert.equal(await page.locator('#board article').count(),5);
+ assert.equal(await page.locator('.rift-phase-steps [aria-current=step]').textContent(),'1. Reclutar');
+ await page.locator('#board .rift-stack summary').first().click();
+ assert.ok((await page.locator('#board .rift-stack').first().textContent()).includes('Activa:'));
+ await page.locator('#hand .rift-info-button').first().click();
+ await page.getByRole('button',{name:'Cerrar ficha'}).click();
+ assert.ok(await page.locator('.rift-glossary').count());
  const portraits=page.locator('#board img.card-art,#hand img.card-art,#enemies img.card-art');
  assert.ok(await portraits.count()>0);
  await portraits.evaluateAll(async imgs=>{await Promise.all(imgs.map(i=>i.decode()));if(imgs.some(i=>!i.src.endsWith('.webp')||!i.naturalWidth))throw Error('Missing illustrated card');});
  await page.locator('#hand article').first().click();
  await page.locator('#board article').first().click();
+ assert.ok((await page.locator('#recruitPreview').textContent()).includes('Vista previa:'));
  await page.getByRole('button',{name:'Confirmar reclutamiento',exact:true}).click();
  assert.equal(await page.locator('#hand article').count(),5);
  await page.locator('.rift-action-dialog').waitFor();
