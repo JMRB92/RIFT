@@ -227,3 +227,27 @@ export function glossary(parent){
  for(const [term,desc] of Object.entries({'Aliado':'Carta que aporta potencia y facción cuando está arriba de una columna.','Columna':'Pila de aliados; solo el superior participa.','Facción':'Grupo del personaje; algunas misiones exigen una cantidad de una facción.','Misión':'Condición que debe cumplir el equipo activo.','Amenaza':'Al llegar a 10 se reinicia y se lanza el dado.','Baja':'Aliado perdido; cinco bajas causan derrota.','Héroe':'Personaje con poder reutilizable mediante recarga.','Comodín':'Cara 6 del dado: eliges la columna que pierde un aliado.','Recompensa':'Puntos ganados al derrotar enemigos.','Rango':'De 1 a 8 según recompensa, salvo derrota.'}))d.append(helpEl('strong',term),helpEl('p',desc));
  parent.append(d);
 }
+
+/* Local guided narration, independent of online visual preferences. */
+export function guidedMode(){try{return localStorage.getItem('rift-guide-mode')||'guided'}catch{return 'guided'}}
+export function guidedSettings(parent){
+ const l=helpEl('label','Explicaciones: '),q=document.createElement('select');q.setAttribute('aria-label','Modo de explicaciones');
+ for(const [v,t] of [['guided','Guiado'],['normal','Normal'],['fast','Rápido']]){const o=helpEl('option',t);o.value=v;q.append(o)}
+ q.value=guidedMode();q.onchange=()=>{try{localStorage.setItem('rift-guide-mode',q.value)}catch{}};l.append(q);parent.append(l);
+}
+export function guidedDialog(report,done=()=>{},important=true){
+ if(guidedMode()==='fast'||guidedMode()==='normal'&&!important){done();return}
+ const d=document.createElement('dialog');d.className='rift-action-dialog rift-guided-dialog';
+ const title=helpEl('h2',report.title);d.append(title);d.setAttribute('aria-label',report.title);
+ const cards=(list)=>{const row=helpEl('div','');row.className='rift-action-row';for(const c of list.filter(Boolean)){const box=helpEl('div','');box.className='rift-action-card';const img=document.createElement('img');img.src=cardArt(c);img.alt=c.name;box.append(img,helpEl('strong',c.name),helpEl('span',c.power===undefined?'':('Potencia '+c.power)));row.append(box)}d.append(row)};
+ if(report.enemy){d.append(helpEl('h3','Tus aliados activos'));cards(report.team||[]);d.append(helpEl('h3','Contra este enemigo'));cards([report.enemy])}
+ if(report.subjects?.length)cards(report.subjects);
+ for(const c of report.changes||[]){d.append(helpEl('h3','Columna '+c.column+' · Antes → Después'));cards([c.before,c.after])}
+ for(const line of report.lines||[])d.append(helpEl('p',line));
+ const b=helpEl('button',report.button||'Continuar');d.append(b);document.body.append(d);
+ let finished=false;const finish=()=>{if(finished)return;finished=true;d.close();d.remove();done()};b.onclick=finish;d.addEventListener('cancel',e=>e.preventDefault());d.showModal();
+}
+export function combatPreview(s){
+ const enemy=s.enemies[s.cursor],team=current(s);
+ return {title:'Antes del combate',enemy,team,lines:enemy?['Los cinco aliados activos luchan juntos contra '+enemy.name+'.','Misión: '+missionText(enemy.mission),explainMission(team,enemy.mission),mission(team,enemy.mission)?'Cumples la misión: ganarás si resuelves ahora.':'No cumples la misión: el enemigo seguirá en juego y añadirá '+enemy.threat+' de amenaza.','Si ganas, recibirás '+enemy.reward.toLocaleString('es-ES')+' de recompensa.']:['No quedan enfrentamientos en este turno.'],button:'Resolver combate'};
+}
