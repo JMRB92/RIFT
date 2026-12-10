@@ -50,3 +50,74 @@ body header{max-width:none;width:100%;margin:0;padding:6px 16px;display:flex;ali
 .rift-phase-help{padding:12px;border:1px solid #8796ad;border-radius:12px;margin:8px 0;width:100%;box-sizing:border-box}.rift-phase-steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-bottom:10px}.rift-phase-steps span{font-size:.8rem;padding:6px 2px;text-align:center;border-radius:6px;background:#283647;color:#fff}.rift-phase-steps [aria-current=step]{background:#1764ad;font-weight:bold}.rift-card-help,.rift-prediction{font-size:.82rem;line-height:1.35;overflow-wrap:anywhere}.rift-prediction.can-win{color:#7ee2a3}.rift-prediction.cannot-win{color:#ffb0a5}.rift-info-button{font-size:.8rem;padding:6px;max-width:100%;white-space:normal}.rift-help-art{display:block;width:min(45vw,180px);margin:auto}#recruitPreview{width:100%}#team>div{padding:8px;border-bottom:1px solid #64748b}
 
 .rift-stack,.rift-glossary{font-size:.85rem;line-height:1.4;margin:6px 0}.rift-stack summary,.rift-glossary summary{cursor:pointer;font-weight:bold}.rift-glossary p{margin:2px 0 8px}.rift-phase-help p{margin:6px 0}.rift-card-help{max-height:5.5em;overflow:auto}.rift-info-button{min-height:36px}.rift-stack p{margin:3px 0}
+
+/* RIFT 1.3 compact solo board */
+#game:not([hidden]){display:flex;flex-direction:column;gap:4px;padding:8px;max-width:100%;box-sizing:border-box}
+#game>h2,#game>#selectionHint,#game>.meters,#game>#team,#game>#turnHint,#game #liveNarrator{display:none}
+#game>h3{font-size:.78rem;margin:3px 0 0;text-transform:uppercase;letter-spacing:.04em}
+#game>#status{font-size:.72rem;margin:0;line-height:1.2}
+#game>#homeReturn{align-self:flex-start;padding:4px 8px;min-height:28px;font-size:.75rem}
+#game .cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:0;min-width:0}
+#game #enemies{grid-template-columns:repeat(3,minmax(0,1fr));max-width:520px;width:100%;align-self:center}
+#game .cards article{position:relative;min-width:0;padding:3px;display:flex;flex-direction:column;gap:2px;overflow:hidden;border-radius:6px;min-height:0}
+#game .cards article .card-art{width:100%;height:clamp(38px,9vh,100px);object-fit:contain;aspect-ratio:auto;margin:0}
+#game .cards article h3{font-size:clamp(9px,2.4vw,13px);line-height:1.15;margin:0;overflow-wrap:anywhere}
+#game .cards article p{font-size:clamp(9px,2.2vw,12px);line-height:1.15;margin:0}
+#game .rift-card-help{display:none}
+#game .rift-prediction{font-size:10px;max-height:2.4em;overflow:hidden}
+#game .rift-info-button{font-size:0;position:absolute;top:3px;right:3px;padding:0;width:24px;height:24px;min-height:0;border-radius:50%;background:#172231;color:white}
+#game .rift-info-button::after{content:'ⓘ';font-size:17px}
+#game .rift-stack{font-size:9px;margin:0}
+#game .rift-stack[open]{max-height:90px;overflow:auto}
+#game #actions{display:flex;flex-wrap:wrap;gap:4px;margin:0;position:sticky;bottom:0;background:#101620;z-index:3;padding:4px}
+#game #actions>button{flex:1 1 40%;min-height:36px;font-size:.8rem;padding:5px}
+#game .rift-phase-help{order:-2;width:100%;padding:4px;margin:0;font-size:.75rem}
+#game .rift-phase-help>p,#game .rift-phase-help>details{display:none}
+#game .rift-phase-help>strong{display:block;font-size:.75rem}
+#game .rift-phase-steps{gap:2px;margin:0}
+#game .rift-phase-steps span{font-size:.65rem;padding:3px}
+#game #recruitPreview{width:100%;font-size:.72rem}
+#game #recruitPreview p{margin:2px}
+#game #battleFeedback,#game #inlineReport{font-size:.75rem;margin:0;line-height:1.2}
+#game #inlineReport[open]{max-height:130px;overflow:auto}
+#game .compact-powers{font-size:.75rem;flex:1 1 100%}
+#game .cards article.selected{outline:2px solid #e8c67b;outline-offset:-2px}
+@media(min-width:700px){#game .cards{max-width:800px;width:100%;align-self:center}#game .cards article .card-art{height:clamp(55px,12vh,130px)}}
+@media(prefers-reduced-motion:reduce){#game *{animation:none!important;transition:none!important}}
+
+/* Guided compact layout: keep the playing area visible, details optional. */
+#game #compactPhase{position:sticky;top:0;z-index:4;background:#101620}
+#game #compactPhase .rift-phase-help{box-sizing:border-box}
+#game #compactHistory,#game #compactHelp{font-size:.75rem;margin:0;padding:4px}
+#game #compactHistory[open],#game #compactHelp[open]{max-height:150px;overflow:auto}
+#game .choose-now article{border-color:#e8c67b;cursor:pointer}
+#game .choose-now{outline:1px dashed #e8c67b;outline-offset:2px;border-radius:5px}
+#game .cards[data-flash=win]{animation:riftWin .45s ease-out}
+#game .cards[data-flash=loss]{animation:riftLoss .45s ease-out}
+#game .cards[data-flash=change]{animation:riftChange .45s ease-out}
+@keyframes riftWin{from{box-shadow:0 0 16px #59c987}to{box-shadow:none}}
+@keyframes riftLoss{from{box-shadow:0 0 16px #f16b6b}to{box-shadow:none}}
+@keyframes riftChange{from{transform:translateY(-3px)}to{transform:none}}
+#game .can-win{color:#8ce4a8}
+#game .cannot-win{color:#ffaaaa}
+#game #actions>button:first-of-type{background:#e8c67b;color:#171717;font-weight:700;flex-basis:100%}
+#game #actions>button:disabled{opacity:.5;cursor:not-allowed}
+#game #battleFeedback[data-result=win]{color:#8ce4a8}
+#game #battleFeedback[data-result=loss]{color:#ffaaaa}
+@media(max-height:740px){#game .cards article .card-art{height:clamp(30px,7vh,65px)}#game{gap:2px}#game #actions>button{min-height:32px}}
+
+/* Compact viewport with independently scrollable optional details. */
+body[data-screen=game] main{max-width:100%;padding:0}
+#game:not([hidden]){min-height:0;max-height:calc(100dvh - 64px);overflow-y:auto;overscroll-behavior:contain}
+#game #actions{flex-shrink:0}
+#game #compactPhase{flex-shrink:0}
+#game .cards{flex-shrink:0}
+#game .compact-assist{flex:1;font-size:.75rem}
+#game .compact-assist p{margin:4px 0}
+#game .compact-powers #team{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0}
+#game .compact-powers #team>div{position:relative;padding-right:28px;font-size:.75rem}
+#game .compact-powers[open],#game .compact-assist[open]{max-height:140px;overflow:auto}
+#game .rift-stack summary{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#game .rift-stack[open]{white-space:normal}
+#game #hand{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:480px){#game .cards article h3{font-size:10px}#game .cards article p{font-size:10px}#game #actions{padding-bottom:max(4px,env(safe-area-inset-bottom))}#game .rift-info-button{width:26px;height:26px}}
