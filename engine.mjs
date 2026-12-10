@@ -1,5 +1,5 @@
 import {design} from './design24.mjs';
-export const version='1.3';
+export const version='1.4';
 export const universes=['elemental','multiverse','beasts'];
 export const features=Object.freeze({free:true,pro:false});
 export const skills=['move','recruit','exchange','block','charge'];
