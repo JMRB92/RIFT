@@ -152,3 +152,36 @@ main .rift-card-picture{display:block;width:100%;padding:0;margin:0;border:0;bor
 main [data-selectable=true]{cursor:pointer}
 #team .rift-card-picture{width:64px}
 .rift-card-caption{display:block;padding:4px}
+
+/* Keep turn controls within reach while the board scrolls. */
+#game:not([hidden]):has(#actions:not(:has(h2))){
+ padding-bottom:calc(96px + env(safe-area-inset-bottom));
+}
+#game #actions:not(:has(h2)){
+ position:fixed;
+ inset:auto 0 0;
+ z-index:6;
+ display:flex;
+ flex-wrap:wrap;
+ align-items:center;
+ justify-content:center;
+ gap:4px;
+ width:max-content;
+ max-width:calc(100% - 12px);
+ margin-inline:auto;
+ padding:4px 6px calc(4px + env(safe-area-inset-bottom));
+ border:1px solid #ffffff30;
+ border-radius:10px 10px 0 0;
+ box-shadow:0 -4px 14px #0005;
+}
+#game #actions:not(:has(h2))>button{
+ flex:0 1 auto;
+ width:auto;
+ min-height:36px;
+ max-width:none;
+ padding:4px 8px;
+ font-size:.75rem;
+ line-height:1.15;
+}
+#game[data-phase=recruit] #actions:not(:has(h2)){flex-wrap:nowrap}
+#game[data-phase=recruit] #actions:not(:has(h2))>button{min-width:0}

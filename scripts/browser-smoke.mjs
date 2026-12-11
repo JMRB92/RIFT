@@ -21,6 +21,11 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.equal(await page.locator('#board article').count(),5);
  assert.equal(await page.locator('#game .rift-info-button').count(),0);
  assert.equal(await page.locator('#actions details').count(),0);
+ const toolbar=await page.locator('#actions').evaluate(bar=>{
+  const [confirm,options]=bar.querySelectorAll('button');
+  return {fixed:getComputedStyle(bar).position==='fixed',bottom:Math.round(bar.getBoundingClientRect().bottom)===innerHeight,aligned:confirm.offsetTop===options.offsetTop,compact:bar.getBoundingClientRect().height<=52};
+ });
+ assert.deepEqual(toolbar,{fixed:true,bottom:true,aligned:true,compact:true});
  assert.equal(await page.locator('.rift-phase-steps [aria-current=step]').textContent(),'1. Reclutar');
  await page.locator('#board .rift-stack summary').first().click();
  assert.ok((await page.locator('#board .rift-stack').first().textContent()).includes('Activa:'));
