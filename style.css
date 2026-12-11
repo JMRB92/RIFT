@@ -212,6 +212,8 @@ body.in-battle main{gap:0}
 body.in-battle #game #compactPhase{top:var(--battle-header-height)}
 
 body.in-battle{
+ position:fixed;
+ inset:0;
  height:100dvh;
  overflow:hidden;
  display:grid;

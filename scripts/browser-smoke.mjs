@@ -36,12 +36,12 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
   marker.style.flex='0 0 500px';
   board.append(marker);
   board.scrollTop=160;
-  const result={fixed:positions().every((top,index)=>top===old[index]),scrolled:board.scrollTop>0,pageStill:window.scrollY===oldDocumentScroll,statusVisible:fixed[1].getBoundingClientRect().height>0};
+  const result={fixed:positions().every((top,index)=>top===old[index]),scrolled:board.scrollTop>0,pageStill:window.scrollY===oldDocumentScroll&&oldDocumentScroll===0,headerAtTop:old[0]===0,statusVisible:fixed[1].getBoundingClientRect().height>0};
   marker.remove();
   board.scrollTop=0;
   return result;
  });
- assert.deepEqual(layout,{fixed:true,scrolled:true,pageStill:true,statusVisible:true});
+ assert.deepEqual(layout,{fixed:true,scrolled:true,pageStill:true,headerAtTop:true,statusVisible:true});
  assert.equal(await page.locator('.rift-phase-steps [aria-current=step]').textContent(),'1. Reclutar');
  await page.locator('#board .rift-stack summary').first().click();
  assert.ok((await page.locator('#board .rift-stack').first().textContent()).includes('Activa:'));
