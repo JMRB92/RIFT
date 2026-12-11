@@ -23,19 +23,25 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.equal(await page.locator('#actions details').count(),0);
  const toolbar=await page.locator('#actions').evaluate(bar=>{
   const [confirm,options]=bar.querySelectorAll('button');
-  return {fixed:getComputedStyle(bar).position==='fixed',bottom:Math.round(bar.getBoundingClientRect().bottom)===innerHeight,aligned:Math.abs(confirm.getBoundingClientRect().top-options.getBoundingClientRect().top)<1,compact:bar.getBoundingClientRect().height<=52};
+  return {bottom:Math.round(bar.getBoundingClientRect().bottom)===innerHeight,aligned:Math.abs(confirm.getBoundingClientRect().top-options.getBoundingClientRect().top)<1,compact:bar.getBoundingClientRect().height<=52};
  });
- assert.deepEqual(toolbar,{fixed:true,bottom:true,aligned:true,compact:true});
- const header=await page.locator('body > header').evaluate(async bar=>{
-  window.scrollTo(0,160);
-  await new Promise(resolve=>requestAnimationFrame(resolve));
-  const result={top:Math.round(bar.getBoundingClientRect().top),height:bar.getBoundingClientRect().height,buttons:[...bar.querySelectorAll('button')].map(button=>button.getBoundingClientRect().height)};
-  window.scrollTo(0,0);
+ assert.deepEqual(toolbar,{bottom:true,aligned:true,compact:true});
+ const layout=await page.evaluate(()=>{
+  const board=document.getElementById('battleScroll');
+  const fixed=[document.querySelector('body > header'),...['battleStatus','compactPhase','actions'].map(id=>document.getElementById(id))];
+  const positions=()=>fixed.map(element=>element.getBoundingClientRect().top);
+  const old=positions();
+  const oldDocumentScroll=window.scrollY;
+  const marker=document.createElement('div');
+  marker.style.flex='0 0 500px';
+  board.append(marker);
+  board.scrollTop=160;
+  const result={fixed:positions().every((top,index)=>top===old[index]),scrolled:board.scrollTop>0,pageStill:window.scrollY===oldDocumentScroll,statusVisible:fixed[1].getBoundingClientRect().height>0};
+  marker.remove();
+  board.scrollTop=0;
   return result;
  });
- assert.equal(header.top,0);
- assert.equal(header.height,40);
- assert.ok(header.buttons.length===2&&header.buttons.every(height=>height<=30));
+ assert.deepEqual(layout,{fixed:true,scrolled:true,pageStill:true,statusVisible:true});
  assert.equal(await page.locator('.rift-phase-steps [aria-current=step]').textContent(),'1. Reclutar');
  await page.locator('#board .rift-stack summary').first().click();
  assert.ok((await page.locator('#board .rift-stack').first().textContent()).includes('Activa:'));
