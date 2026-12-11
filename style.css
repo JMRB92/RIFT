@@ -163,7 +163,7 @@ main [data-selectable=true]{cursor:pointer}
  z-index:6;
  display:flex;
  flex-wrap:wrap;
- align-items:center;
+ align-items:stretch;
  justify-content:center;
  gap:4px;
  width:max-content;
@@ -174,7 +174,8 @@ main [data-selectable=true]{cursor:pointer}
  border-radius:10px 10px 0 0;
  box-shadow:0 -4px 14px #0005;
 }
-#game #actions:not(:has(h2))>button{
+#game #actions:not(:has(h2))>button,
+#game #actions:not(:has(h2))>button:first-of-type{
  flex:0 1 auto;
  width:auto;
  min-height:36px;
