@@ -42,8 +42,9 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await page.getByRole('button',{name:'Resolver siguiente combate',exact:true}).click();
  await page.locator('.rift-guided-dialog').getByRole('button',{name:'Resolver combate',exact:true}).click();
  await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
- await page.locator('.compact-assist').evaluate(d=>d.open=true);
+ await page.getByRole('button',{name:'Opciones de partida',exact:true}).click();
  await page.getByLabel('Modo de explicaciones').selectOption('fast');
+ await page.getByRole('button',{name:'Volver al tablero',exact:true}).click();
  assert.match(await page.locator('#inlineReport summary').textContent(),/Enemigo derrotado|Misión no cumplida/);
  assert.ok(await page.locator('#compactHistory').count());
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
@@ -51,7 +52,7 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await page.screenshot({path:'browser-results/'+u+'-'+width+'.png',fullPage:true});
  for(let step=0;step<500;step++){
  if(await page.locator('.final-screen').count())break;
- await page.locator('.compact-assist').evaluate(d=>d.open=true);
+ await page.getByRole('button',{name:'Opciones de partida',exact:true}).click();
  await page.getByRole('button',{name:'Jugar movimiento recomendado',exact:true}).click();
  assert.equal(await page.locator('#error').textContent(),'');
 }
@@ -63,7 +64,7 @@ await page.locator('[data-screen="tutorial"]').click();
 await page.getByRole('button',{name:'Practicar en solitario',exact:true}).click();
 for(let step=0;step<80;step++){
  if(await page.getByRole('heading',{name:'¡Tutorial completado!'}).count())break;
- await page.locator('.compact-assist').evaluate(d=>d.open=true);
+ await page.getByRole('button',{name:'Opciones de partida',exact:true}).click();
  await page.getByRole('button',{name:'Jugar movimiento recomendado',exact:true}).click();
 }
 assert.equal(await page.getByRole('heading',{name:'¡Tutorial completado!'}).count(),1);
@@ -90,7 +91,7 @@ assert.deepEqual(errors,[]);await page.close();
  await page.locator('#hand article').first().waitFor();
  await context.setOffline(false);
  await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
- await page.locator('.compact-assist').evaluate(d=>d.open=true);
+ await page.getByRole('button',{name:'Opciones de partida',exact:true}).click();
  await page.getByLabel('Modo de explicaciones').selectOption('normal');
  const normal=await page.evaluate(async()=>{
   const {guidedDialog}=await import('./battle-controls.mjs');
@@ -101,6 +102,7 @@ assert.deepEqual(errors,[]);await page.close();
  });
  assert.deepEqual(normal,{routine:false,important:true});
  await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
+ await page.getByRole('button',{name:'Volver al tablero',exact:true}).click();
  const saved=await page.evaluate(async()=>{
   const {start}=await import('./engine.mjs');
   const s=start('elemental',2,()=>.42);

@@ -193,14 +193,16 @@ export function attachCardHelp(node,c,s,kind=''){
  const lines=cardHelp(c,s,kind);const summary=helpEl('p',lines[0]||'');summary.className='rift-card-help';node.append(summary);
  if(c.mission&&s){const ok=mission(current(s),c.mission);const p=helpEl('p',lines[1]);p.className='rift-prediction '+(ok?'can-win':'cannot-win');node.append(p);}
  if(kind==='tile')return;
- const button=helpEl('button','Ver ficha y efectos');
- button.type='button';
- button.className='rift-info-button';
- button.onkeydown=e=>e.stopPropagation();
- button.onclick=e=>{e.stopPropagation();openCardHelp(c,s)};
- node.append(button);
+ enableCardOpening(node,c,s);
 }
 
+export function enableCardOpening(card,c,state,selection){
+ card.tabIndex=0;
+ card.setAttribute('role','button');
+ card.setAttribute('aria-label','Ver ficha de '+c.name);
+ card.onclick=e=>{if(!e.target.closest('details'))openCardHelp(c,state,selection)};
+ card.onkeydown=e=>{if(e.target===card&&(e.key==='Enter'||e.key===' ')){e.preventDefault();card.click()}};
+}
 export function openCardHelp(c,s,selection){
  const dialog=helpEl('dialog','');
  dialog.className='rift-action-dialog rift-card-dialog';
