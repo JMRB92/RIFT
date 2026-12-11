@@ -192,7 +192,39 @@ export function cardHelp(c,s,kind=''){
 export function attachCardHelp(node,c,s,kind=''){
  const lines=cardHelp(c,s,kind);const summary=helpEl('p',lines[0]||'');summary.className='rift-card-help';node.append(summary);
  if(c.mission&&s){const ok=mission(current(s),c.mission);const p=helpEl('p',lines[1]);p.className='rift-prediction '+(ok?'can-win':'cannot-win');node.append(p);}
- const b=helpEl('button','Ver ficha y efectos');b.type='button';b.className='rift-info-button';b.onkeydown=e=>e.stopPropagation();b.onclick=e=>{e.stopPropagation();const d=helpEl('dialog','');d.className='rift-action-dialog';const img=document.createElement('img');img.src=cardArt(c);img.alt=c.name;img.className='rift-help-art';d.append(helpEl('h2',c.name),img,helpEl('p',[c.factionName,c.power!==undefined?'Potencia '+c.power:''].filter(Boolean).join(' · ')),...lines.map(t=>helpEl('p',t)));if(c.story)d.append(helpEl('p',c.story));const close=helpEl('button','Cerrar ficha');close.onclick=()=>d.close();d.append(close);d.addEventListener('close',()=>d.remove(),{once:true});document.body.append(d);d.showModal()};node.append(b);
+ if(kind==='tile')return;
+ const button=helpEl('button','Ver ficha y efectos');
+ button.type='button';
+ button.className='rift-info-button';
+ button.onkeydown=e=>e.stopPropagation();
+ button.onclick=e=>{e.stopPropagation();openCardHelp(c,s)};
+ node.append(button);
+}
+
+export function openCardHelp(c,s,selection){
+ const dialog=helpEl('dialog','');
+ dialog.className='rift-action-dialog rift-card-dialog';
+ dialog.setAttribute('aria-label',c.name);
+ const img=document.createElement('img');
+ img.src=cardArt(c);
+ img.alt='';
+ img.className='rift-help-art';
+ dialog.append(helpEl('h2',c.name),img,helpEl('p',[c.factionName,c.power!==undefined?'Potencia '+c.power:''].filter(Boolean).join(' · ')),...cardHelp(c,s).map(line=>helpEl('p',line)));
+ if(c.story)dialog.append(helpEl('p',c.story));
+ const actions=helpEl('div','');
+ actions.className='rift-dialog-actions';
+ if(selection){
+  const select=helpEl('button',selection.label);
+  select.onclick=()=>{dialog.close();selection.confirm()};
+  actions.append(select);
+ }
+ const close=helpEl('button','Cerrar ficha');
+ close.onclick=()=>dialog.close();
+ actions.append(close);
+ dialog.append(actions);
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+ document.body.append(dialog);
+ dialog.showModal();
 }
 export function phaseHelp(parent,s,waiting=false){
  const box=helpEl('section','');box.className='rift-phase-help';
@@ -235,7 +267,7 @@ export function guidedSettings(parent){
  for(const [v,t] of [['guided','Guiado'],['normal','Normal'],['fast','Rápido']]){const o=helpEl('option',t);o.value=v;q.append(o)}
  q.value=guidedMode();q.onchange=()=>{try{localStorage.setItem('rift-guide-mode',q.value)}catch{}};l.append(q);parent.append(l);
 }
-export function guidedDialog(report,done=()=>{},important=true){
+export function guidedDialog(report,done=()=>{},important=true,hideForGame){
  if(guidedMode()==='fast'||guidedMode()==='normal'&&!important){done();return}
  const d=document.createElement('dialog');d.className='rift-action-dialog rift-guided-dialog';
  const title=helpEl('h2',report.title);d.append(title);d.setAttribute('aria-label',report.title);
@@ -244,8 +276,10 @@ export function guidedDialog(report,done=()=>{},important=true){
  if(report.subjects?.length)cards(report.subjects);
  for(const c of report.changes||[]){d.append(helpEl('h3','Columna '+c.column+' · Antes → Después'));cards([c.before,c.after])}
  for(const line of report.lines||[])d.append(helpEl('p',line));
- const b=helpEl('button',report.button||'Continuar');d.append(b);document.body.append(d);
- let finished=false;const finish=()=>{if(finished)return;finished=true;d.close();d.remove();done()};b.onclick=finish;d.addEventListener('cancel',e=>e.preventDefault());d.showModal();
+ const b=helpEl('button',report.button||'Continuar');const actions=helpEl('div','');actions.className='rift-dialog-actions';actions.append(b);d.append(actions);document.body.append(d);
+ let finished=false;const finish=()=>{if(finished)return;finished=true;d.close();d.remove();done()};b.onclick=finish;
+ if(hideForGame){const hide=helpEl('button','No mostrar más en esta partida');hide.onclick=()=>{hideForGame();finish()};actions.append(hide)}
+ d.addEventListener('cancel',e=>{e.preventDefault();finish()});d.showModal();
 }
 export function combatPreview(s){
  const enemy=s.enemies[s.cursor],team=current(s);

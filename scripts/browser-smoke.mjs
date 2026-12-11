@@ -22,7 +22,7 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.equal(await page.locator('.rift-phase-steps [aria-current=step]').textContent(),'1. Reclutar');
  await page.locator('#board .rift-stack summary').first().click();
  assert.ok((await page.locator('#board .rift-stack').first().textContent()).includes('Activa:'));
- await page.locator('#hand .rift-info-button').first().click();
+ await page.locator('#hand article').first().click();
  await page.getByRole('button',{name:'Cerrar ficha'}).click();
  assert.ok(await page.locator('.rift-glossary').count());
  const portraits=page.locator('#board img.card-art,#hand img.card-art,#enemies img.card-art');
@@ -30,7 +30,9 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await portraits.evaluateAll(async imgs=>{await Promise.all(imgs.map(i=>i.decode()));if(imgs.some(i=>!i.src.endsWith('.webp')||!i.naturalWidth))throw Error('Missing illustrated card');});
  assert.ok(await page.getByRole('button',{name:'Confirmar reclutamiento',exact:true}).isDisabled());
  await page.locator('#hand article').first().click();
+ await page.getByRole('button',{name:'Elegir este aliado',exact:true}).click();
  await page.locator('#board article').first().click();
+ await page.getByRole('button',{name:'Elegir esta columna',exact:true}).click();
  assert.ok((await page.locator('#recruitPreview').textContent()).includes('Vista previa:'));
  await page.getByRole('button',{name:'Confirmar reclutamiento',exact:true}).click();
  assert.equal(await page.locator('#hand article').count(),5);
@@ -114,5 +116,12 @@ assert.deepEqual(errors,[]);await page.close();
  assert.equal(await page.evaluate(()=>localStorage.getItem('rift-save-25')),saved);
  await page.waitForFunction(raw=>localStorage.getItem('rift-save-25')!==raw,saved);
  assert.equal(await page.locator('.rift-action-dialog').count(),0);
+ await page.locator('#homeReturn').click();
+ await page.evaluate(()=>localStorage.removeItem('rift-guide-mode'));
+ await page.locator('[data-screen="setup"]').click();
+ await page.locator('#quickSolo').click();
+ await page.getByRole('button',{name:'No mostrar más en esta partida',exact:true}).click();
+ assert.equal(await page.locator('.rift-guided-dialog').count(),0);
+ assert.equal(await page.evaluate(()=>JSON.parse(localStorage.getItem('rift-save-25')).hideGameGuidance),true);
  console.log('PASS inline AI, legacy save and offline PWA');
 }finally{await browser.close();server.close()}

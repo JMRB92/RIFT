@@ -121,3 +121,18 @@ body[data-screen=game] main{max-width:100%;padding:0}
 #game .rift-stack[open]{white-space:normal}
 #game #hand{grid-template-columns:repeat(5,minmax(0,1fr))}
 @media(max-width:480px){#game .cards article h3{font-size:10px}#game .cards article p{font-size:10px}#game #actions{padding-bottom:max(4px,env(safe-area-inset-bottom))}#game .rift-info-button{width:26px;height:26px}}
+
+
+/* The page owns vertical scrolling. Expanded controls stay in the document flow. */
+#game:not([hidden]){max-height:none;overflow:visible;overscroll-behavior:auto;padding-bottom:calc(16px + env(safe-area-inset-bottom))}
+#game #actions{position:static;max-height:none;overflow:visible;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;padding:8px;border-radius:10px}
+#game #actions>button:first-of-type,#game #recruitPreview,#game .final-screen,#game .compact-powers,#game .compact-assist{grid-column:1/-1}
+#game #actions>button{margin:0;min-height:44px}
+#game .compact-powers[open],#game .compact-assist[open],#game #compactHistory[open],#game #compactHelp[open],#game #inlineReport[open],#game .rift-stack[open]{max-height:none;overflow:visible}
+#game .compact-assist,#game .compact-powers,#game #compactHistory,#game #compactHelp,#game #inlineReport{padding:0 10px;background:#1a2535;border:1px solid #ffffff24;border-radius:8px}
+#game .compact-assist>summary,#game .compact-powers>summary,#game #compactHistory>summary,#game #compactHelp>summary,#game #inlineReport>summary{cursor:pointer;padding:10px 0;min-height:40px}
+#game .compact-powers #team>div{padding:8px;cursor:pointer}
+#game .cards{overflow:visible}
+#game .cards article[role=button],#cards article[role=button]{cursor:pointer}
+.rift-dialog-actions{display:flex;flex-wrap:wrap;gap:8px;position:sticky;bottom:-18px;background:#182331;padding:8px 0}
+.rift-dialog-actions button{flex:1 1 190px;min-height:44px;margin:0}
