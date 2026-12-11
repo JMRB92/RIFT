@@ -84,6 +84,17 @@ assert.deepEqual(errors,[]);await page.close();
  await page.locator('#quickSolo').click();
  await page.locator('#hand article').first().waitFor();
  await context.setOffline(false);
+ await page.locator('.compact-assist').evaluate(d=>d.open=true);
+ await page.getByLabel('Modo de explicaciones').selectOption('normal');
+ const normal=await page.evaluate(async()=>{
+  const {guidedDialog}=await import('./battle-controls.mjs');
+  guidedDialog({title:'Acción ordinaria'},undefined,false);
+  const routine=!!document.querySelector('.rift-guided-dialog');
+  guidedDialog({title:'Acción importante'});
+  return {routine,important:!!document.querySelector('.rift-guided-dialog')};
+ });
+ assert.deepEqual(normal,{routine:false,important:true});
+ await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
  const saved=await page.evaluate(async()=>{
   const {start}=await import('./engine.mjs');
   const s=start('elemental',2,()=>.42);
