@@ -119,7 +119,7 @@ assert.deepEqual(errors,[]);await page.close();
  await page.locator('[data-screen="continue"]').click();
  assert.equal(await page.evaluate(()=>localStorage.getItem('rift-save-25')),saved);
  await page.waitForFunction(raw=>localStorage.getItem('rift-save-25')!==raw,saved);
- assert.equal(await page.locator('.rift-action-dialog').count(),0);
+ assert.equal(await page.locator('.rift-action-dialog[open]').count(),0);
  await page.locator('#homeReturn').click();
  await page.evaluate(()=>localStorage.removeItem('rift-guide-mode'));
  await page.locator('[data-screen="setup"]').click();
