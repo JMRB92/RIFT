@@ -76,8 +76,11 @@ assert.deepEqual(errors,[]);await page.close();
  await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
  assert.ok(await page.evaluate(()=>caches.has('rift-alpha33-visual-11')));
  legacyWorker=false;
- await page.evaluate(async()=>{(await navigator.serviceWorker.ready).update();});
- await page.waitForFunction(async()=>!(await caches.has('rift-alpha33-visual-11'))&&!!navigator.serviceWorker.controller);
+ await page.evaluate(async()=>{
+  await caches.open('rift-1.4-guided');
+  await (await navigator.serviceWorker.ready).update();
+ });
+ await page.waitForFunction(async()=>!(await caches.has('rift-alpha33-visual-11'))&&!(await caches.has('rift-1.4-guided'))&&!!navigator.serviceWorker.controller);
  await context.setOffline(true);
  await page.reload();
  await page.locator('[data-screen="setup"]').click();
