@@ -1,5 +1,5 @@
 import {connectGame} from './online-game.mjs';
-import {enableCardOpening,pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview,stackHelp} from './battle-controls.mjs?v=1.4-card-tap';
+import {enableCardOpening,pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview} from './battle-controls.mjs?v=1.4-card-stacks';
 import {missionText} from './mission-text.mjs';
 import {current} from './engine.mjs';
 import {cardArt} from './art.mjs';
@@ -32,9 +32,9 @@ export function mountGame(panel,db,id,user){
  row.querySelectorAll('article').forEach(tile=>tile.classList.remove('selected'));
  a.classList.add('selected');
  }};
- enableCardOpening(a,c,s,selection);
+ enableCardOpening(a,c,s,selection,label==='Tablero'?i:undefined);
  attachCardHelp(a,c,s,'tile');
- if(label==='Tablero')stackHelp(a,s,i);row.append(a)});root.append(row)}
+ row.append(a)});root.append(row)}
  const preview=el('div','');const refreshPreview=()=>{if(me===s.turn&&hand?.rev===pub.rev)recruitPreview(preview,{...s,players:s.players.map((p,i)=>i===me?{...p,hand:JSON.parse(hand.cards)}:p)},selectedHand,selectedColumn)};cards('Tablero',current(s),i=>{selectedColumn=i;refreshPreview()});cards('Enemigos',s.enemies);
  if(hand?.rev===pub.rev)cards('Tu mano',JSON.parse(hand.cards),i=>{selectedHand=i;refreshPreview()});root.append(preview);for(const [i,p] of s.players.entries()){const h=el('div','');h.append(el('strong','Jugador '+(i+1)+' · '+p.hero.name+' · '+(p.charged?'Poder disponible':'Agotado')));attachCardHelp(h,p.hero,s);root.append(h)}
  if(s.status!=='playing'||me!==s.turn||hand?.rev!==pub.rev)return;

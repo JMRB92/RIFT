@@ -196,7 +196,7 @@ export function attachCardHelp(node,c,s,kind=''){
  enableCardOpening(node,c,s);
 }
 
-export function enableCardOpening(card,c,state,selection){
+export function enableCardOpening(card,c,state,selection,column){
  let img=card.querySelector('.card-art');
  if(!img){
   img=document.createElement('img');
@@ -211,7 +211,7 @@ export function enableCardOpening(card,c,state,selection){
  picture.setAttribute('aria-label','Ver ficha de '+c.name);
  img.replaceWith(picture);
  picture.append(img);
- picture.onclick=()=>openCardHelp(c,state);
+ picture.onclick=()=>openCardHelp(c,state,column);
  if(!selection)return;
 
  card.tabIndex=0;
@@ -227,7 +227,7 @@ export function enableCardOpening(card,c,state,selection){
   }
  };
 }
-function openCardHelp(c,s){
+function openCardHelp(c,s,column){
  const dialog=helpEl('dialog','');
  dialog.className='rift-action-dialog rift-card-dialog';
  dialog.setAttribute('aria-label',c.name);
@@ -237,6 +237,7 @@ function openCardHelp(c,s){
  img.className='rift-help-art';
  dialog.append(helpEl('h2',c.name),img,helpEl('p',[c.factionName,c.power!==undefined?'Potencia '+c.power:''].filter(Boolean).join(' · ')),...cardHelp(c,s).map(line=>helpEl('p',line)));
  if(c.story)dialog.append(helpEl('p',c.story));
+ if(column!==undefined)appendColumnCards(dialog,s,column);
  const actions=helpEl('div','');
  actions.className='rift-dialog-actions';
  const close=helpEl('button','Cerrar ficha');
@@ -260,12 +261,15 @@ export function recruitPreview(node,s,handIndex,column){
  node.replaceChildren();if(s.phase!=='recruit')return;const c=s.players[s.turn].hand[handIndex],cs=current(s),old=cs[column];if(!c||!old)return;const next=cs.slice();next[column]=c;const sum=a=>a.reduce((n,x)=>n+x.power,0),score=a=>s.enemies.filter(e=>mission(a,e.mission)).length;node.append(helpEl('strong','Vista previa: '+old.name+' → '+c.name),helpEl('p','Potencia '+sum(cs)+' → '+sum(next)+' · Misiones cumplidas '+score(cs)+' → '+score(next)+' (sin habilidades).'),helpEl('p',c.skill?skillHelp[c.skill]:'Sin habilidad especial.'));
 }
 
-export function stackHelp(node,s,i){
- const stack=s.columns[i];if(!stack)return;
- const d=helpEl('details','');d.className='rift-stack';d.onclick=e=>e.stopPropagation();d.onkeydown=e=>e.stopPropagation();
- d.append(helpEl('summary','Columna '+(i+1)+' · '+stack.length+' cartas'));
- stack.slice().reverse().forEach((c,j)=>d.append(helpEl('p',(j===0?'Activa: ':'Debajo: ')+c.name+' · Potencia '+(s.mods[c.id]?.power??c.power))));
- node.append(d);
+function appendColumnCards(dialog,state,column){
+ const stack=state.columns[column];
+ if(!stack||stack.length<2)return;
+ dialog.append(helpEl('h3','Columna '+(column+1)+' · '+stack.length+' cartas'));
+ const list=helpEl('ul','');
+ stack.slice().reverse().forEach((card,index)=>{
+  list.append(helpEl('li',(index===0?'Activa: ':'Debajo: ')+card.name+' · Potencia '+(state.mods[card.id]?.power??card.power)));
+ });
+ dialog.append(list);
 }
 export function rankHelp(s){
  return 'Recompensa: '+s.reward.toLocaleString('es-ES')+'. Cada 10 millones aumenta el rango (1–8, redondeando hacia arriba). Una derrota no otorga rango.';

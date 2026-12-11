@@ -32,7 +32,7 @@ try{
  await phase(a).waitFor();await phase(b).waitFor();
  const pages=[a,b], turns=new Set(), reports=new Set();
  const window=p=>p.locator('.rift-action-dialog');
- for(const p of pages){assert.equal(await p.getByLabel('Ritmo visual').inputValue(),'manual');assert.ok(await p.locator('.rift-phase-steps').count());assert.equal(await p.locator('.rift-stack').count(),5);assert.ok(await p.locator('.rift-glossary').count());}
+ for(const p of pages){assert.equal(await p.getByLabel('Ritmo visual').inputValue(),'manual');assert.ok(await p.locator('.rift-phase-steps').count());assert.equal(await p.locator('.cards article details').count(),0);assert.ok(await p.locator('.rift-glossary').count());}
  for(let i=0;i<500;i++){
   const t=await phase(a).textContent();
   if(!t.includes('playing')){assert.equal(await phase(b).textContent(),t);console.log('PASS complete online game',t,'players',turns.size);assert.equal(turns.size,2);assert.ok(reports.has('Reclutamiento')&&reports.has('Combate')&&reports.has('Descanso y cambio de turno'));break}

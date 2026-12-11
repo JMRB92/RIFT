@@ -44,8 +44,7 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  });
  assert.deepEqual(layout,{fixed:true,scrolled:true,pageStill:true,headerAtTop:true,statusVisible:true});
  assert.equal(await page.locator('.rift-phase-steps [aria-current=step]').textContent(),'1. Reclutar');
- await page.locator('#board .rift-stack summary').first().click();
- assert.ok((await page.locator('#board .rift-stack').first().textContent()).includes('Activa:'));
+ assert.equal(await page.locator('#board details, #hand details, #enemies details').count(),0);
  await page.locator('#hand .rift-card-picture').first().click();
  assert.equal(await page.locator('#hand article.selected').count(),0);
  await page.getByRole('button',{name:'Cerrar ficha'}).click();
@@ -63,6 +62,9 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.equal(await page.locator('#hand article').count(),5);
  await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
  assert.ok((await page.locator('#inlineReport summary').textContent()).includes('Reclutamiento'));
+ await page.locator('#board .rift-card-picture').first().click();
+ assert.ok((await page.locator('.rift-card-dialog').textContent()).includes('Debajo:'));
+ await page.getByRole('button',{name:'Cerrar ficha'}).click();
  const skip=page.getByRole('button',{name:'Omitir habilidad',exact:true});if(await skip.count()){await skip.click();await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();}
  await page.getByRole('button',{name:'Resolver siguiente combate',exact:true}).click();
  await page.locator('.rift-guided-dialog').getByRole('button',{name:'Resolver combate',exact:true}).click();
