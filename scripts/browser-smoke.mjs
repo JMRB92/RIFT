@@ -84,6 +84,7 @@ assert.deepEqual(errors,[]);await page.close();
  await page.locator('#quickSolo').click();
  await page.locator('#hand article').first().waitFor();
  await context.setOffline(false);
+ await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
  await page.locator('.compact-assist').evaluate(d=>d.open=true);
  await page.getByLabel('Modo de explicaciones').selectOption('normal');
  const normal=await page.evaluate(async()=>{
