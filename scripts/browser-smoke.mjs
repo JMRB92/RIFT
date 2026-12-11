@@ -19,6 +19,8 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
  await page.locator('#hand article').first().waitFor();
  assert.equal(await page.locator('#board article').count(),5);
+ assert.equal(await page.locator('#game .rift-info-button').count(),0);
+ assert.equal(await page.locator('#actions details').count(),0);
  assert.equal(await page.locator('.rift-phase-steps [aria-current=step]').textContent(),'1. Reclutar');
  await page.locator('#board .rift-stack summary').first().click();
  assert.ok((await page.locator('#board .rift-stack').first().textContent()).includes('Activa:'));
