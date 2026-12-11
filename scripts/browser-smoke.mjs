@@ -23,13 +23,13 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.equal(await page.locator('#actions details').count(),0);
  const toolbar=await page.locator('#actions').evaluate(bar=>{
   const [confirm,options]=bar.querySelectorAll('button');
-  return {bottomGap:innerHeight-bar.getBoundingClientRect().bottom,aligned:Math.abs(confirm.getBoundingClientRect().top-options.getBoundingClientRect().top)<1,compact:bar.getBoundingClientRect().height<=52};
+  return {bottomGap:innerHeight-bar.parentElement.getBoundingClientRect().bottom,aligned:Math.abs(confirm.getBoundingClientRect().top-options.getBoundingClientRect().top)<1,compact:bar.getBoundingClientRect().height<=52};
  });
  assert.ok(Math.abs(toolbar.bottomGap)<=1,JSON.stringify(toolbar));
  assert.ok(toolbar.aligned&&toolbar.compact,JSON.stringify(toolbar));
  const layout=await page.evaluate(()=>{
   const board=document.getElementById('battleScroll');
-  const fixed=[document.querySelector('body > header'),...['battleStatus','compactPhase','actions'].map(id=>document.getElementById(id))];
+  const fixed=[document.querySelector('body > header'),...['battleStatus','compactPhase','actions','status'].map(id=>document.getElementById(id))];
   const positions=()=>fixed.map(element=>element.getBoundingClientRect().top);
   const old=positions();
   const oldDocumentScroll=window.scrollY;
@@ -37,7 +37,7 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
   marker.style.flex='0 0 500px';
   board.append(marker);
   board.scrollTop=160;
-  const result={fixed:positions().every((top,index)=>top===old[index]),scrolled:board.scrollTop>0,pageStill:window.scrollY===oldDocumentScroll&&oldDocumentScroll===0,headerAtTop:old[0]===0,statusVisible:fixed[1].getBoundingClientRect().height>0};
+  const result={fixed:positions().every((top,index)=>top===old[index]),scrolled:board.scrollTop>0,pageStill:window.scrollY===oldDocumentScroll&&oldDocumentScroll===0,headerAtTop:old[0]===0,statusVisible:fixed[4].getBoundingClientRect().height>0&&fixed[4].getBoundingClientRect().top>=fixed[3].getBoundingClientRect().bottom};
   marker.remove();
   board.scrollTop=0;
   return result;

@@ -253,7 +253,7 @@ body.in-battle #game:not([hidden]){
  margin-bottom:4px;
 }
 #battleStatus #homeReturn{margin:0;min-height:28px;padding:4px 8px;font-size:.75rem}
-#battleStatus #status{margin:0;font-size:.75rem;line-height:1.2}
+
 body.in-battle #game #compactPhase{position:static}
 #battleScroll{
  display:flex;
@@ -273,4 +273,23 @@ body.in-battle #game #actions{
  position:relative;
  inset:auto;
  align-self:end;
+}
+
+#battleFooter{
+ display:grid;
+ justify-items:center;
+ gap:3px;
+ min-width:0;
+ padding-bottom:calc(4px + env(safe-area-inset-bottom));
+ background:#101620;
+ border-top:1px solid #ffffff24;
+}
+body.in-battle #battleFooter #actions{padding-bottom:4px;box-shadow:none}
+#battleFooter #status{
+ margin:0;
+ padding:0 6px;
+ color:#f3f5f8;
+ text-align:center;
+ font-size:.75rem;
+ line-height:1.2;
 }
