@@ -186,3 +186,30 @@ main [data-selectable=true]{cursor:pointer}
 }
 #game[data-phase=recruit] #actions:not(:has(h2)){flex-wrap:nowrap}
 #game[data-phase=recruit] #actions:not(:has(h2))>button{min-width:0}
+
+body.in-battle{--battle-header-height:40px}
+body.in-battle>header{
+ position:sticky;
+ top:0;
+ z-index:8;
+ height:var(--battle-header-height);
+ padding:2px 6px;
+ gap:5px;
+ flex-wrap:nowrap;
+ border-bottom:1px solid #ffffff24;
+}
+body.in-battle>header #logo{
+ display:block;
+ width:clamp(64px,23vw,100px);
+ height:28px;
+}
+body.in-battle>header #version{font-size:.625rem}
+body.in-battle>header button{
+ margin:0;
+ min-height:28px;
+ padding:3px 6px;
+ font-size:.625rem;
+ line-height:1.15;
+}
+body.in-battle main{gap:0}
+body.in-battle #game #compactPhase{top:var(--battle-header-height)}
