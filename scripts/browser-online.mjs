@@ -43,8 +43,8 @@ try{
   const other=p===a?b:a;
   const privateNames=await handCards(other).allTextContents();
   const action=old.includes('recruit')?'Confirmar reclutamiento':old.includes('die')?'Confirmar columna':old.includes('rest')?'Descansar y pasar turno':old.includes('challenge')?'Resolver desafío':null;
-  if(action==='Confirmar reclutamiento'){await q.getByText('Tu mano',{exact:true}).locator('xpath=following-sibling::div[1]').locator('article').first().click();await p.getByRole('button',{name:'Elegir este aliado',exact:true}).click();await q.getByText('Tablero',{exact:true}).locator('xpath=following-sibling::div[1]').locator('article').first().click();await p.getByRole('button',{name:'Elegir esta columna',exact:true}).click()}
-  if(action==='Confirmar columna'){await q.getByText('Tablero',{exact:true}).locator('xpath=following-sibling::div[1]').locator('article').first().click();await p.getByRole('button',{name:'Elegir esta columna',exact:true}).click();}
+  if(action==='Confirmar reclutamiento'){await q.getByText('Tu mano',{exact:true}).locator('xpath=following-sibling::div[1]').locator('.rift-card-caption').first().click();await q.getByText('Tablero',{exact:true}).locator('xpath=following-sibling::div[1]').locator('.rift-card-caption').first().click()}
+  if(action==='Confirmar columna'){await q.getByText('Tablero',{exact:true}).locator('xpath=following-sibling::div[1]').locator('.rift-card-caption').first().click();}
   const skip=q.getByRole('button',{name:'Omitir habilidad',exact:true});
   if(action)await q.getByRole('button',{name:action,exact:true}).click();else if(await skip.count())await skip.click();else await q.getByRole('button',{name:'Resolver combate',exact:true}).click();
   await Promise.all(pages.map(client=>window(client).waitFor()));

@@ -1,5 +1,5 @@
 import {connectGame} from './online-game.mjs';
-import {enableCardOpening,pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview,stackHelp} from './battle-controls.mjs?v=1.4-options';
+import {enableCardOpening,pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview,stackHelp} from './battle-controls.mjs?v=1.4-card-tap';
 import {missionText} from './mission-text.mjs';
 import {current} from './engine.mjs';
 import {cardArt} from './art.mjs';
@@ -27,7 +27,7 @@ export function mountGame(panel,db,id,user){
  const hints={recruit:'Selecciona una carta de tu mano y una columna; confirma.',skills:s.pending?'Usa u omite la habilidad.':'Resuelve el combate.',reaction:'Resuelve el siguiente combate.',die:'Selecciona la columna que pierde un aliado.',rest:'Descansa y pasa turno.',challenge:'Resuelve el desafío del jefe.'};
  appendNarration(narrator,events,s.status!=='playing'?'Partida terminada: '+s.status:me!==s.turn?'Espera al jugador '+(s.turn+1)+'.':hints[s.phase]||'Elige una acción.',me===s.turn&&s.phase==='recruit'&&hand?.rev===pub.rev?recruitAdvice(s,JSON.parse(hand.cards)):'');
  if(pub.error)root.append(el('p',pub.error));
- function cards(label,list,select){root.append(el('h4',label));const row=el('div','');row.className='cards';list.forEach((c,i)=>{const a=el('article',(i+1)+'. '+c.name+' · '+(c.power??c.skill??(c.mission?missionText(c.mission):'')));const img=document.createElement('img');img.src=cardArt(c);img.className='card-art';a.prepend(img);const selection=select&&{label:label==='Tablero'?'Elegir esta columna':'Elegir este aliado',confirm(){
+ function cards(label,list,select){root.append(el('h4',label));const row=el('div','');row.className='cards';list.forEach((c,i)=>{const a=el('article','');const caption=el('span',(i+1)+'. '+c.name+' · '+(c.power??c.skill??(c.mission?missionText(c.mission):'')));caption.className='rift-card-caption';a.append(caption);const img=document.createElement('img');img.src=cardArt(c);img.className='card-art';a.prepend(img);const selection=select&&{label:label==='Tablero'?'Elegir esta columna':'Elegir este aliado',confirm(){
  select(i);
  row.querySelectorAll('article').forEach(tile=>tile.classList.remove('selected'));
  a.classList.add('selected');

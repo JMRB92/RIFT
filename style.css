@@ -147,3 +147,8 @@ body[data-screen=game] main{max-width:100%;padding:0}
 #gameOptionPanels h3{margin:0 0 6px}
 #game .rift-game-options>details{margin-top:8px}
 @media(max-width:600px){#game .rift-game-options{max-width:100%;border-radius:0}}
+
+main .rift-card-picture{display:block;width:100%;padding:0;margin:0;border:0;border-radius:6px;min-height:0;background:transparent;box-shadow:none}
+main [data-selectable=true]{cursor:pointer}
+#team .rift-card-picture{width:64px}
+.rift-card-caption{display:block;padding:4px}

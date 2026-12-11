@@ -197,13 +197,37 @@ export function attachCardHelp(node,c,s,kind=''){
 }
 
 export function enableCardOpening(card,c,state,selection){
+ let img=card.querySelector('.card-art');
+ if(!img){
+  img=document.createElement('img');
+  img.src=cardArt(c);
+  img.className='card-art';
+  img.alt='';
+  card.prepend(img);
+ }
+ const picture=helpEl('button','');
+ picture.type='button';
+ picture.className='rift-card-picture';
+ picture.setAttribute('aria-label','Ver ficha de '+c.name);
+ img.replaceWith(picture);
+ picture.append(img);
+ picture.onclick=()=>openCardHelp(c,state);
+ if(!selection)return;
+
  card.tabIndex=0;
- card.setAttribute('role','button');
- card.setAttribute('aria-label','Ver ficha de '+c.name);
- card.onclick=e=>{if(!e.target.closest('details'))openCardHelp(c,state,selection)};
- card.onkeydown=e=>{if(e.target===card&&(e.key==='Enter'||e.key===' ')){e.preventDefault();card.click()}};
+ card.dataset.selectable='true';
+ card.setAttribute('aria-label',selection.label+' · '+c.name);
+ card.onclick=e=>{
+  if(!e.target.closest('button, details'))selection.confirm();
+ };
+ card.onkeydown=e=>{
+  if(e.target===card&&(e.key==='Enter'||e.key===' ')){
+   e.preventDefault();
+   selection.confirm();
+  }
+ };
 }
-export function openCardHelp(c,s,selection){
+function openCardHelp(c,s){
  const dialog=helpEl('dialog','');
  dialog.className='rift-action-dialog rift-card-dialog';
  dialog.setAttribute('aria-label',c.name);
@@ -215,11 +239,6 @@ export function openCardHelp(c,s,selection){
  if(c.story)dialog.append(helpEl('p',c.story));
  const actions=helpEl('div','');
  actions.className='rift-dialog-actions';
- if(selection){
-  const select=helpEl('button',selection.label);
-  select.onclick=()=>{dialog.close();selection.confirm()};
-  actions.append(select);
- }
  const close=helpEl('button','Cerrar ficha');
  close.onclick=()=>dialog.close();
  actions.append(close);
