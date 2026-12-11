@@ -154,9 +154,6 @@ main [data-selectable=true]{cursor:pointer}
 .rift-card-caption{display:block;padding:4px}
 
 /* Keep turn controls within reach while the board scrolls. */
-#game:not([hidden]):has(#actions:not(:has(h2))){
- padding-bottom:calc(96px + env(safe-area-inset-bottom));
-}
 #game #actions:not(:has(h2)){
  position:fixed;
  inset:auto 0 0;
@@ -233,6 +230,9 @@ body.in-battle #game:not([hidden]){
  height:100%;
  gap:0;
  padding:0;
+ margin:0;
+ border:0;
+ border-radius:0;
  overflow:hidden;
 }
 #battleContext{
