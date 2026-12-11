@@ -1,5 +1,5 @@
 import {connectGame} from './online-game.mjs';
-import {enableCardOpening,pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview} from './battle-controls.mjs?v=1.4-card-stacks';
+import {enableCardOpening,pickAbility,skillNames,battleResult,recruitAdvice,appendNarration,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview} from './battle-controls.mjs?v=1.4-clear-cards';
 import {missionText} from './mission-text.mjs';
 import {current} from './engine.mjs';
 import {cardArt} from './art.mjs';

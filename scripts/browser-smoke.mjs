@@ -47,6 +47,8 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.equal(await page.locator('#board details, #hand details, #enemies details').count(),0);
  await page.locator('#hand .rift-card-picture').first().click();
  assert.equal(await page.locator('#hand article.selected').count(),0);
+ assert.equal(await page.locator('.rift-card-meta').count(),1);
+ assert.ok(await page.getByRole('heading',{name:'En combate',exact:true}).isVisible());
  await page.getByRole('button',{name:'Cerrar ficha'}).click();
  assert.ok(await page.locator('.rift-glossary').count());
  const portraits=page.locator('#board img.card-art,#hand img.card-art,#enemies img.card-art');

@@ -293,3 +293,8 @@ body.in-battle #battleFooter #actions{padding-bottom:4px;box-shadow:none}
  font-size:.75rem;
  line-height:1.2;
 }
+
+.rift-card-dialog .rift-card-meta{font-weight:700;color:#f5d89b}
+.rift-card-dialog .rift-card-rule{border-top:1px solid #ffffff30;padding:8px 0}
+.rift-card-dialog .rift-card-rule h3{margin:0 0 3px;font-size:.95rem;color:#f5d89b}
+.rift-card-dialog .rift-card-rule p{margin:0;line-height:1.45}

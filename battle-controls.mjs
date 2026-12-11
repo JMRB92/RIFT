@@ -235,8 +235,34 @@ function openCardHelp(c,s,column){
  img.src=cardArt(c);
  img.alt='';
  img.className='rift-help-art';
- dialog.append(helpEl('h2',c.name),img,helpEl('p',[c.factionName,c.power!==undefined?'Potencia '+c.power:''].filter(Boolean).join(' · ')),...cardHelp(c,s).map(line=>helpEl('p',line)));
- if(c.story)dialog.append(helpEl('p',c.story));
+ const kind=c.mission?(c.boss?'Jefe':'Enemigo'):c.power!==undefined?'Aliado':'Héroe';
+ const meta=[kind,c.factionName,c.power!==undefined?'Potencia '+c.power:''].filter(Boolean).join(' · ');
+ const caption=helpEl('p',meta);
+ caption.className='rift-card-meta';
+ dialog.append(helpEl('h2',c.name),img,caption);
+ const explain=(label,text)=>{
+  const group=helpEl('div','');
+  group.className='rift-card-rule';
+  group.append(helpEl('h3',label),helpEl('p',text));
+  dialog.append(group);
+ };
+ if(c.mission){
+  explain('Objetivo del combate',missionText(c.mission));
+  if(s){
+   const team=current(s);
+   explain('Con tus aliados actuales',(mission(team,c.mission)?'Cumples la misión. ':'Aún no cumples la misión. ')+explainMission(team,c.mission));
+  }
+  explain('Si ganas','Derrotas al enemigo, ganas '+c.reward.toLocaleString('es-ES')+' de recompensa y reduces la amenaza.');
+  explain('Si fallas','La amenaza aumenta en '+c.threat+'.');
+  if(c.challenge)explain('Desafío al aparecer',c.challenge==='remove'?'Pierdes un aliado activo de una columna elegida al azar.':'Cada jugador con más de una carta descarta una.');
+ }else{
+  if(c.power!==undefined)explain('En combate','Su potencia y facción cuentan mientras sea la carta superior de su columna.');
+  if(c.skill){
+   explain('Cuándo se usa',c.power!==undefined?'Opcional, justo después de reclutar este aliado, en la fase de habilidades. Si ya estaba en el tablero, combatir con él no vuelve a activar la habilidad.':'Cuando el héroe esté cargado y su poder esté disponible. Después de usarlo, debe recargarse.');
+   explain((c.power!==undefined?'Habilidad':'Poder')+' · '+skillNames[c.skill],skillHelp[c.skill]);
+  }
+ }
+ if(c.story)explain('Historia · sin efecto en la partida',c.story);
  if(column!==undefined)appendColumnCards(dialog,s,column);
  const actions=helpEl('div','');
  actions.className='rift-dialog-actions';
