@@ -224,12 +224,15 @@ body.in-battle>main{
  display:block;
  min-height:0;
  width:100%;
- height:100%;
+ margin:0;
+ grid-row:2;
+ height:calc(100dvh - var(--battle-header-height));
 }
 body.in-battle #game:not([hidden]){
  display:grid;
  grid-template-rows:auto minmax(0,1fr) auto;
  height:100%;
+ max-height:none;
  gap:0;
  padding:0;
  margin:0;

@@ -23,9 +23,10 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.equal(await page.locator('#actions details').count(),0);
  const toolbar=await page.locator('#actions').evaluate(bar=>{
   const [confirm,options]=bar.querySelectorAll('button');
-  return {bottom:Math.round(bar.getBoundingClientRect().bottom)===innerHeight,aligned:Math.abs(confirm.getBoundingClientRect().top-options.getBoundingClientRect().top)<1,compact:bar.getBoundingClientRect().height<=52};
+  return {bottomGap:innerHeight-bar.getBoundingClientRect().bottom,aligned:Math.abs(confirm.getBoundingClientRect().top-options.getBoundingClientRect().top)<1,compact:bar.getBoundingClientRect().height<=52};
  });
- assert.deepEqual(toolbar,{bottom:true,aligned:true,compact:true});
+ assert.ok(Math.abs(toolbar.bottomGap)<=1,JSON.stringify(toolbar));
+ assert.ok(toolbar.aligned&&toolbar.compact,JSON.stringify(toolbar));
  const layout=await page.evaluate(()=>{
   const board=document.getElementById('battleScroll');
   const fixed=[document.querySelector('body > header'),...['battleStatus','compactPhase','actions'].map(id=>document.getElementById(id))];
