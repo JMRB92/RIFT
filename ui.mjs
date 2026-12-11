@@ -1,4 +1,4 @@
-import {guidedDialog,enableCardOpening,guidedSettings,guidedMode,combatPreview,pickAbility,battleResult,skillNames,recruitAdvice,appendNarration,actionReport,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview,skillHelp,stackHelp,aiExplanation,glossary,rankHelp} from './battle-controls.mjs';
+import {guidedDialog,enableCardOpening,guidedSettings,guidedMode,combatPreview,pickAbility,battleResult,skillNames,recruitAdvice,appendNarration,actionReport,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview,skillHelp,stackHelp,aiExplanation,glossary,rankHelp} from './battle-controls.mjs?v=1.4-options';
 import {crossoverStart} from './crossover.mjs';
 import {sound,installSound,installMusic} from './sound.mjs';
 import {cardArt} from './art.mjs';
@@ -97,7 +97,7 @@ $('customDelete').onclick=()=>{try{if(confirm('¿Eliminar esta carta?'))commitCu
 
 installSound();installMusic();
 
-import('./online.mjs').then(m=>m.installOnline()).catch(()=>{});
+import('./online.mjs?v=1.4-options').then(m=>m.installOnline()).catch(()=>{});
 
 function guide(){const g=$('guided');g.replaceChildren();g.classList.add('rift-guide');g.append(el('h2','Cómo jugar a RIFT'),el('p','Un juego cooperativo: todos los jugadores forman un equipo. Tu objetivo es derrotar a todos los enemigos antes de perder cinco aliados. Puedes jugar solo o con hasta cuatro compañeros.'));const sections=[
 ['1. Conoce el tablero','Arriba están los enemigos y sus misiones. En el centro tienes cinco columnas de aliados: solo cuenta la carta superior de cada columna. Abajo está tu mano. Cada aliado tiene una fuerza, una facción y, en algunos casos, una habilidad. La amenaza y las bajas se muestran en los indicadores.'],
