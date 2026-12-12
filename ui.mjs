@@ -20,7 +20,7 @@ function options(node,items){node.replaceChildren(...items.map(([v,t])=>Object.a
 function art(c){let img=document.createElement('img');img.src=cardArt(c);img.alt='';img.className='card-art';img.loading='lazy';return img;}
 function tile(c,i,select,label,column){
  const card=el('article','');
- if(column!==undefined)card.dataset.column=column+1;
+ if(column!==undefined)card.dataset.ally=c.id;
  card.dataset.type=cardType(c);
  card.append(art(c),el('h3',(i+1)+'. '+c.name),el('p',c.mission?missionText(c.mission,c,s.u):[c.power!==undefined?'⚡ '+c.power:'',cardFaction(c,s.u),c.skill?'✦':''].filter(Boolean).join(' · ')));
  const selection=select&&{
@@ -147,7 +147,7 @@ function showChangedCards(report){
  const notice=$('battleEffect');
  const changes=[];
  for(const {column,before,after} of report.changes){
-  const card=$('board').querySelector('[data-column="'+column+'"]');
+  const card=after&&[...$('board').children].find(tile=>tile.dataset.ally===after.id);
   const same=before&&after&&before.id===after.id;
   const kind=same&&before.power!==after.power?(after.power>before.power?'up':'down'):'change';
   let label;
