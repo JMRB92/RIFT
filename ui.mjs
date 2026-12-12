@@ -218,11 +218,11 @@ function suggestionText(action,state){
   if(Number.isInteger(action.value))targets.push('Nuevo valor: '+(skill==='faction'?factionLabel(action.value,state.columns[action.column].at(-1),state.u):action.value)+'.');
   return (action.type==='hero'?'Usa el poder de '+hero.name+': ':'Usa la habilidad de '+(source?.name??'tu aliado recién reclutado')+': ')+skillNames[skill]+'. '+skillHelp[skill]+' '+targets.join(' ');
  }
+ if(action.type==='die')return 'Ha salido comodín. Puedes elegir una columna. La sugerencia es sacrificar a '+state.columns[action.column].at(-1).name+' en la columna '+(action.column+1)+'.';
  return {
   skip:'Omite la habilidad y pasa al combate.',
   rest:'Descansa para recuperar cartas y preparar el siguiente turno.',
-  challenge:state.challenge==='remove'?'Resuelve el desafío: se elegirá una columna al azar y después verás qué aliado se pierde.':'Resuelve el desafío del jefe para continuar.',
-  die:'Ha salido comodín. Puedes elegir una columna. La sugerencia es sacrificar a '+state.columns[action.column].at(-1).name+' en la columna '+(action.column+1)+'.'
+  challenge:state.challenge==='remove'?'Resuelve el desafío: se elegirá una columna al azar y después verás qué aliado se pierde.':'Resuelve el desafío del jefe para continuar.'
  }[action.type]??'Continúa con la acción de la fase actual.';
 }
 
