@@ -1,7 +1,7 @@
 name: RIFT browser
 on:
   push:
-    branches: [main, rift-1.3-usabilidad]
+    branches: [main, rift-1.3-usabilidad, verificacion-ayudas-turno]
   workflow_dispatch:
 permissions:
   contents: read
