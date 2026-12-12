@@ -45,6 +45,27 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.deepEqual(layout,{fixed:true,scrolled:true,pageStill:true,headerAtTop:true,statusVisible:true});
  assert.equal(await page.locator('.rift-phase-steps [aria-current=step]').textContent(),'1. Reclutar');
  assert.equal(await page.locator('#board details, #hand details, #enemies details').count(),0);
+ await page.locator('#missionGuide button').first().click();
+ assert.ok(await page.locator('#board .rift-mission-mark').count()>0);
+ await page.locator('#missionGuide button').first().click();
+ assert.equal(await page.locator('#board .rift-mission-mark').count(),0);
+ await page.getByRole('button',{name:'Sugerencia',exact:true}).click();
+ await page.getByRole('dialog',{name:'Sugerencia',exact:true}).getByRole('button',{name:'Cerrar',exact:true}).click();
+ assert.equal(await page.locator('#hand article.selected').count(),0);
+ if(width===390&&u==='elemental'){
+  await page.evaluate(async()=>{
+   const {start}=await import('./engine.mjs');
+   const {pickAbility}=await import('./battle-controls.mjs?v=1.4-turn-help');
+   pickAbility(start('elemental',1,()=>.42),'move',action=>{document.body.dataset.testMove=JSON.stringify(action)});
+  });
+  const targets=page.locator('.ability-dialog fieldset');
+  await targets.nth(0).getByRole('button').first().click();
+  await targets.nth(1).getByRole('button').nth(1).click();
+  assert.equal(await page.locator('.ability-dialog [aria-pressed=true]').count(),2);
+  assert.equal(await page.locator('body').getAttribute('data-test-move'),null);
+  await page.getByRole('button',{name:'Confirmar movimiento',exact:true}).click();
+  assert.deepEqual(JSON.parse(await page.locator('body').getAttribute('data-test-move')),{player:0,target:0,from:0,to:1});
+ }
  await page.locator('#hand .rift-card-picture').first().click();
  assert.equal(await page.locator('#hand article.selected').count(),0);
  assert.equal(await page.locator('.rift-card-meta').count(),1);
@@ -81,8 +102,8 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await page.screenshot({path:'browser-results/'+u+'-'+width+'.png',fullPage:true});
  for(let step=0;step<500;step++){
  if(await page.locator('.final-screen').count())break;
- await page.getByRole('button',{name:'Opciones de partida',exact:true}).click();
- await page.getByRole('button',{name:'Jugar movimiento recomendado',exact:true}).click();
+ await page.getByRole('button',{name:'Sugerencia',exact:true}).click();
+ await page.getByRole('button',{name:'Aceptar sugerencia',exact:true}).click();
  assert.equal(await page.locator('#error').textContent(),'');
 }
 assert.equal(await page.locator('.final-screen').count(),1,'Partida debe terminar');
@@ -93,8 +114,8 @@ await page.locator('[data-screen="tutorial"]').click();
 await page.getByRole('button',{name:'Practicar en solitario',exact:true}).click();
 for(let step=0;step<80;step++){
  if(await page.getByRole('heading',{name:'¡Tutorial completado!'}).count())break;
- await page.getByRole('button',{name:'Opciones de partida',exact:true}).click();
- await page.getByRole('button',{name:'Jugar movimiento recomendado',exact:true}).click();
+ await page.getByRole('button',{name:'Sugerencia',exact:true}).click();
+ await page.getByRole('button',{name:'Aceptar sugerencia',exact:true}).click();
 }
 assert.equal(await page.getByRole('heading',{name:'¡Tutorial completado!'}).count(),1);
 assert.equal(await page.evaluate(()=>localStorage.getItem('rift-save-25')),saved);

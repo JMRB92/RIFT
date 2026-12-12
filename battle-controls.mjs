@@ -33,16 +33,83 @@ export function pickAbility(s,skill,submit,actor=s.turn){
  function close(){cancelled=true;d.close();d.remove()}
  d.addEventListener('cancel',e=>{e.preventDefault();close()});
  function pick(label,items,cb){if(cancelled)return;d.replaceChildren(title);d.append(helpEl('p',skillHelp[skill]||''));const p=document.createElement('p');p.textContent=label;d.append(p);const row=document.createElement('div');row.className='target-grid';d.append(row);for(const [v,t,c] of items){const b=document.createElement('button');if(c){const img=document.createElement('img');img.src=cardArt(c);img.alt='';b.append(img)}b.append(document.createTextNode(t));b.onclick=()=>cb(v);row.append(b)}if(!items.length){const p=document.createElement('p');p.textContent='No hay objetivos disponibles.';d.append(p)}const x=document.createElement('button');x.textContent='Cancelar';x.onclick=close;d.append(x)}
- const cards=current(s).map((c,i)=>[i,c.name+' · '+c.power,c]);
+ const cards=s.columns.flatMap((column,i)=>{
+  const c=column.at(-1);
+  return c?[[i,'Columna '+(i+1)+' · '+c.name,c]]:[];
+ });
  const hand=s.players[s.turn].hand.map((c,i)=>[i,c.name+' · '+c.power,c]);
  const done=()=>{close();submit(a)};
- const recruit=()=>pick('Elige carta de tu mano',hand,i=>{a.hand=i;pick('Elige columna de destino',cards,j=>{a.column=j;done()})});
- const move=()=>pick('Elige aliado que quieres mover',cards,i=>{a.from=i;pick('Elige destino',cards.filter(x=>x[0]!==i),j=>{a.to=j;done()})});
+ function pair(label,left,right,preview,confirm){
+  d.replaceChildren(title,helpEl('p',skillHelp[skill]));
+  const output=helpEl('p','');
+  output.setAttribute('aria-live','polite');
+  const accept=helpEl('button',label);
+  const cancel=helpEl('button','Cancelar');
+  cancel.onclick=close;
+  const inputs=[left,right].map(([heading,items])=>{
+   const field=helpEl('fieldset','');
+   field.append(helpEl('legend',heading));
+   const row=helpEl('div','');
+   row.className='target-grid';
+   field.append(row);
+   for(const [value,name,card] of items){
+    const button=helpEl('button',name);
+    button.type='button';
+    button.dataset.value=value;
+    button.setAttribute('aria-pressed','false');
+    if(card){
+     const img=document.createElement('img');
+     img.src=cardArt(card);
+     img.alt='';
+     button.prepend(img);
+    }
+    button.onclick=()=>{
+     for(const other of row.children)other.setAttribute('aria-pressed',String(other===button));
+     refresh();
+    };
+    row.append(button);
+   }
+   d.append(field);
+   return row;
+  });
+  const selected=()=>inputs.map(row=>Number(row.querySelector('[aria-pressed=true]')?.dataset.value));
+  function refresh(){
+   const [first,second]=selected();
+   const message=Number.isInteger(first)&&Number.isInteger(second)?preview(first,second):'Selecciona una carta en cada grupo.';
+   output.textContent=message;
+   accept.disabled=!Number.isInteger(first)||!Number.isInteger(second)||!message;
+   if(!message)output.textContent='Elige dos columnas distintas.';
+  }
+  accept.onclick=()=>confirm(...selected());
+  const actions=helpEl('div','');
+  actions.className='rift-dialog-actions';
+  actions.append(accept,cancel);
+  d.append(output,actions);
+  refresh();
+ }
+ const recruit=()=>pair('Confirmar reclutamiento',['Carta de tu mano',hand],['Columna de destino',cards],
+  (i,j)=>s.players[s.turn].hand[i].name+' quedará encima de '+s.columns[j].at(-1).name+'.',
+  (i,j)=>{a.hand=i;a.column=j;done()});
+ const move=()=>pair('Confirmar movimiento',['Aliado de origen',cards],['Columna de destino',cards],
+  (i,j)=>{
+   if(i===j)return '';
+   const origin=s.columns[i];
+   const replacement=origin.at(-2);
+   return origin.at(-1).name+' quedará encima de '+s.columns[j].at(-1).name+'. '+(replacement?replacement.name+' quedará activo en la columna '+(i+1)+'.':'La columna '+(i+1)+' se repondrá si quedan aliados en el mazo.');
+  },(i,j)=>{a.from=i;a.to=j;done()});
+ const exchange=()=>pick('Elige compañero',s.players.map((p,j)=>[j,p.hero.name]).filter(x=>x[0]!==s.turn),j=>{
+  a.player=j;a.target=j;
+  const h=s.players[j].hand;
+  const hidden=Array.from({length:Array.isArray(h)?h.length:h},(_,k)=>[k,'Carta '+(k+1)]);
+  pair('Confirmar intercambio',['Tu carta',hand],['Carta oculta del compañero',hidden],
+   (i,k)=>'Entregarás '+s.players[s.turn].hand[i].name+' y recibirás la carta oculta '+(k+1)+'.',
+   (i,k)=>{a.hand=i;a.other=k;done()});
+ });
  d.showModal();
  if(skill==='move')move();else if(skill==='recruit')recruit();else if(skill==='block')pick('Elige enemigo normal',s.enemies.map((c,i)=>[i,c.name,c]).filter(x=>!x[2].boss&&(!['reaction','die'].includes(s.phase)||x[0]>=s.cursor)),i=>{a.enemy=i;done()});
  else if(skill==='charge')pick('Elige héroe agotado',s.players.map((p,i)=>[i,p.hero.name,p.hero]).filter(x=>!s.players[x[0]].charged),i=>{a.player=i;a.target=i;done()});
  else if(skill==='power'||skill==='faction')pick('Elige aliado',cards,i=>{a.column=i;pick('Elige '+(skill==='power'?'potencia':'facción'),Array.from({length:skill==='power'?9:6},(_,j)=>[j+(skill==='power'?1:0),String(j+1)]),v=>{a.value=v;done()})});
- else if(skill==='exchange'){if(s.players.length===1)pick('Elige efecto alternativo', [['move','Mover'],['recruit','Reclutar']],v=>{a.mode=v;v==='move'?move():recruit()});else pick('Elige tu carta',hand,i=>{a.hand=i;pick('Elige compañero',s.players.map((p,j)=>[j,p.hero.name]).filter(x=>x[0]!==s.turn),j=>{a.player=j;a.target=j;const h=s.players[j].hand;pick('Elige carta oculta',Array.from({length:Array.isArray(h)?h.length:h},(_,k)=>[k,'Carta '+(k+1)]),k=>{a.other=k;done()})})})}else close();
+ else if(skill==='exchange'){if(s.players.length===1)pick('Elige efecto alternativo', [['move','Mover'],['recruit','Reclutar']],v=>{a.mode=v;v==='move'?move():recruit()});else exchange()}else close();
 }
 
 const nextAction={

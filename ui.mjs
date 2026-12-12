@@ -1,4 +1,4 @@
-import {guidedDialog,enableCardOpening,guidedSettings,guidedMode,combatPreview,pickAbility,battleResult,skillNames,recruitAdvice,appendNarration,actionReport,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview,skillHelp,aiExplanation,glossary,rankHelp} from './battle-controls.mjs?v=1.4-clear-cards';
+import {guidedDialog,enableCardOpening,guidedSettings,guidedMode,combatPreview,pickAbility,battleResult,skillNames,recruitAdvice,appendNarration,actionReport,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview,skillHelp,aiExplanation,glossary,rankHelp} from './battle-controls.mjs?v=1.4-turn-help';
 import {crossoverStart} from './crossover.mjs';
 import {sound,installSound,installMusic} from './sound.mjs';
 import {cardArt} from './art.mjs';
@@ -9,7 +9,7 @@ import {cardDetails,cardType,setupValues} from './presentation.mjs';
 import {profile,collection,collectionStats} from './progress.mjs';
 import {missionText} from './mission-text.mjs';
 import {decode,record,isBot} from './persistence.mjs';
-import {catalog,start,act,current,rank,universes,version} from './engine.mjs';
+import {catalog,start,act,current,mission,rank,universes,version} from './engine.mjs';
 import {choose,integrity} from './audit.mjs';
 import {validateCustom,expansion,collectionCards} from './local33.mjs';
 const $=id=>document.getElementById(id), el=(tag,text)=>Object.assign(document.createElement(tag),{textContent:text});
@@ -65,11 +65,11 @@ function apply(a,confirmed=false){if(a.type==='combat'&&!confirmed&&guidedMode()
   if(instructions[next.phase])report.lines.push(instructions[next.phase]);
  }
  const inlineReport=bossReport?{...report,lines:[...report.lines,bossReport.title,...bossReport.lines]}:report;
- lastNarration=report.title+': '+inlineReport.lines.join(' ');narrationEvents.push(lastNarration);s=next;if(training){if(a.type==='recruit')practiceStep=Math.max(practiceStep,1);if(a.type==='skill'||a.type==='skip')practiceStep=Math.max(practiceStep,2);if(a.type==='combat')practiceStep=Math.max(practiceStep,3);if(a.type==='rest')practiceStep=4;}save();render();clearTimeout(timer);showInlineReport(inlineReport,a,outcome);const resume=()=>{if(auto&&isBot(s,bots)&&s.status==='playing')timer=setTimeout(()=>render(),900)};const afterReport=()=>bossReport?gameDialog(bossReport,resume):resume();gameDialog(report,afterReport,next.phase!==before.phase||a.type==='combat'||a.type==='recruit'||a.type==='die'||a.type==='challenge'||next.status!=='playing'||next.lost.length>before.lost.length);if(outcome){$('battleFeedback').textContent=(outcome.ok?'¡Enemigo derrotado! ':'Misión no cumplida. ')+outcome.text;$('battleFeedback').dataset.result=outcome.ok?'win':'loss';$('battleFeedback').animate?.([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'translateY(0)'}],{duration:350});}sound(s.status==='playing'?a.type:s.status);$('error').textContent='';}catch(e){auto=false;$('error').textContent=e.message;}}
+ lastNarration=report.title+': '+inlineReport.lines.join(' ');narrationEvents.push(lastNarration);s=next;inspectedMission=null;if(training){if(a.type==='recruit')practiceStep=Math.max(practiceStep,1);if(a.type==='skill'||a.type==='skip')practiceStep=Math.max(practiceStep,2);if(a.type==='combat')practiceStep=Math.max(practiceStep,3);if(a.type==='rest')practiceStep=4;}save();render();clearTimeout(timer);showInlineReport(inlineReport,a,outcome);const resume=()=>{if(auto&&isBot(s,bots)&&s.status==='playing')timer=setTimeout(()=>render(),900)};const afterReport=()=>bossReport?gameDialog(bossReport,resume):resume();gameDialog(report,afterReport,next.phase!==before.phase||a.type==='combat'||a.type==='recruit'||a.type==='die'||a.type==='challenge'||next.status!=='playing'||next.lost.length>before.lost.length);if(outcome){$('battleFeedback').textContent=(outcome.ok?'¡Enemigo derrotado! ':'Misión no cumplida. ')+outcome.text;$('battleFeedback').dataset.result=outcome.ok?'win':'loss';$('battleFeedback').animate?.([{opacity:0,transform:'translateY(12px)'},{opacity:1,transform:'translateY(0)'}],{duration:350});}sound(s.status==='playing'?a.type:s.status);$('error').textContent='';}catch(e){auto=false;$('error').textContent=e.message;}}
 function button(parent,label,fn){let b=el('button',label);b.onclick=fn;parent.append(b)}
-function render(){clearTimeout(timer);prepareCompactBoard();showScreen('game');document.body.classList.add('in-battle');document.body.dataset.world=s.u;$('logo').src='assets/'+s.u+'.svg';$('game').hidden=false;$('status').textContent=names[s.u]+' · Turno '+(s.turn+1)+' · Amenaza '+s.threat+'/10 · Bajas '+s.lost.length+'/5 · '+s.reward/1e6+' M';$('board').replaceChildren(...current(s).map((c,i)=>tile(c,i,['recruit','die'].includes(s.phase)&&!isBot(s,bots)?()=>{$('column').value=i+1}:null,s.phase==='die'?'Elegir para el sacrificio':'Elegir esta columna',i)));$('enemies').replaceChildren(...s.enemies.map((c,i)=>tile(c,i)));$('hand').replaceChildren();if(!isBot(s,bots)&&(s.players.length-bots===1||revealed)){$('hand').append(...s.players[s.turn].hand.map((c,i)=>tile(c,i,s.phase==='recruit'?()=>{$('handIndex').value=i+1}:null,'Elegir este aliado')));}else if(!isBot(s,bots))button($('hand'),'Mostrar mano del jugador '+(s.turn+1),()=>{revealed=true;render()});$('team').replaceChildren(...s.players.map((p,i)=>{const h=el('div','');h.append(el('strong','Jugador '+(i+1)+' · '+p.hero.name+' · '+(p.charged?'Poder disponible':'Agotado')));enableCardOpening(h,p.hero,s);return h}));let a=$('actions');$('game').append($('team'));a.replaceChildren();phaseHelp($('compactPhase'),s);$('recruitPreview')?.remove();const preview=el('div','');preview.id='recruitPreview';$('battleResult').before($('error'),preview);const result=$('battleResult');result.replaceChildren();updateHint();guideSelection();renderGameOptions(a);if(training&&practiceStep===4){result.append(el('h2','¡Tutorial completado!'),el('p','Ya sabes reclutar, usar habilidades, combatir y descansar.'));button(result,'Volver al menú',()=>$('homeReturn').click());$('battleScroll').scrollTop=$('battleScroll').scrollHeight;return;}if(s.status!=='playing'){const end=el('div','');end.className='final-screen';end.append(el('h2',s.status==='won'?'¡Victoria!':s.status==='lost'?'La expedición ha caído':'Expedición completada'),el('p','Enemigos derrotados: '+s.won.length+' · Aliados perdidos: '+s.lost.length),el('p','Recompensa: '+s.reward/1e6+' M · Rango '+(rank(s).tier??'—')));button(end,'Volver al menú',()=>$('homeReturn').click());button(end,'Volver a jugar',()=>$('new').click());result.append(end);$('battleScroll').scrollTop=$('battleScroll').scrollHeight;return;}if(s.players.length-bots>1&&!revealed&&!isBot(s,bots))return;if(s.phase==='recruit')button(a,'Confirmar reclutamiento',()=>{if(!$('hand').querySelector('.selected')||!$('board').querySelector('.selected')){$('error').textContent='Selecciona una carta de tu mano y un aliado del tablero.';return;}apply({type:'recruit',hand:num('handIndex'),column:num('column')})});if(s.phase==='skills'&&s.pending){button(a,'Usar '+skills[s.pending],()=>pickAbility(s,s.pending,v=>apply({type:'skill',...v})));button(a,'Omitir habilidad',()=>apply({type:'skip'}));}if(s.phase==='reaction'||s.phase==='skills'&&!s.pending)button(a,'Resolver siguiente combate',()=>apply({type:'combat',step:true}));if(s.phase==='die')button(a,'Confirmar sacrificio',()=>{if(!$('board').querySelector('.selected')){$('error').textContent='Selecciona el aliado que vas a sacrificar.';return;}apply({type:'die',column:num('column')})});if(s.phase==='rest')button(a,'Descansar',()=>apply({type:'rest'}));if(s.phase==='challenge')button(a,'Resolver desafío',()=>apply({type:'challenge',id:s.challengeId}));a.append($('openGameOptions'));guideSelection();if(isBot(s,bots)){button(a,auto?'Pausar IA':'Automatizar IA',()=>{auto=!auto;render()});if(auto)timer=setTimeout(()=>{try{apply(choose(s,Math.random,level,1,botHeroes(s,bots)))}catch(e){auto=false;$('error').textContent=e.message}},300);}}
+function render(){clearTimeout(timer);prepareCompactBoard();showScreen('game');document.body.classList.add('in-battle');document.body.dataset.world=s.u;$('logo').src='assets/'+s.u+'.svg';$('game').hidden=false;$('status').textContent=names[s.u]+' · Turno '+(s.turn+1)+' · Amenaza '+s.threat+'/10 · Bajas '+s.lost.length+'/5 · '+s.reward/1e6+' M';$('board').replaceChildren(...current(s).map((c,i)=>tile(c,i,['recruit','die'].includes(s.phase)&&!isBot(s,bots)?()=>{$('column').value=i+1}:null,s.phase==='die'?'Elegir para el sacrificio':'Elegir esta columna',i)));$('enemies').replaceChildren(...s.enemies.map((c,i)=>tile(c,i)));$('hand').replaceChildren();if(!isBot(s,bots)&&(s.players.length-bots===1||revealed)){$('hand').append(...s.players[s.turn].hand.map((c,i)=>tile(c,i,s.phase==='recruit'?()=>{$('handIndex').value=i+1}:null,'Elegir este aliado')));}else if(!isBot(s,bots))button($('hand'),'Mostrar mano del jugador '+(s.turn+1),()=>{revealed=true;render()});$('team').replaceChildren(...s.players.map((p,i)=>{const h=el('div','');h.append(el('strong','Jugador '+(i+1)+' · '+p.hero.name+' · '+(p.charged?'Poder disponible':'Agotado')));enableCardOpening(h,p.hero,s);return h}));let a=$('actions');$('game').append($('team'));a.replaceChildren();phaseHelp($('compactPhase'),s);$('recruitPreview')?.remove();const preview=el('div','');preview.id='recruitPreview';$('battleResult').before($('error'),preview);const result=$('battleResult');result.replaceChildren();updateHint();guideSelection();renderGameOptions(a);renderMissionGuide();if(training&&practiceStep===4){result.append(el('h2','¡Tutorial completado!'),el('p','Ya sabes reclutar, usar habilidades, combatir y descansar.'));button(result,'Volver al menú',()=>$('homeReturn').click());$('battleScroll').scrollTop=$('battleScroll').scrollHeight;return;}if(s.status!=='playing'){const end=el('div','');end.className='final-screen';end.append(el('h2',s.status==='won'?'¡Victoria!':s.status==='lost'?'La expedición ha caído':'Expedición completada'),el('p','Enemigos derrotados: '+s.won.length+' · Aliados perdidos: '+s.lost.length),el('p','Recompensa: '+s.reward/1e6+' M · Rango '+(rank(s).tier??'—')));button(end,'Volver al menú',()=>$('homeReturn').click());button(end,'Volver a jugar',()=>$('new').click());result.append(end);$('battleScroll').scrollTop=$('battleScroll').scrollHeight;return;}if(s.players.length-bots>1&&!revealed&&!isBot(s,bots))return;if(s.phase==='recruit')button(a,'Confirmar reclutamiento',()=>{if(!$('hand').querySelector('.selected')||!$('board').querySelector('.selected')){$('error').textContent='Selecciona una carta de tu mano y un aliado del tablero.';return;}apply({type:'recruit',hand:num('handIndex'),column:num('column')})});if(s.phase==='skills'&&s.pending){button(a,'Usar '+skills[s.pending],()=>pickAbility(s,s.pending,v=>apply({type:'skill',...v})));button(a,'Omitir habilidad',()=>apply({type:'skip'}));}if(s.phase==='reaction'||s.phase==='skills'&&!s.pending)button(a,'Resolver siguiente combate',()=>apply({type:'combat',step:true}));if(s.phase==='die')button(a,'Confirmar sacrificio',()=>{if(!$('board').querySelector('.selected')){$('error').textContent='Selecciona el aliado que vas a sacrificar.';return;}apply({type:'die',column:num('column')})});if(s.phase==='rest')button(a,'Descansar',()=>apply({type:'rest'}));if(s.phase==='challenge')button(a,'Resolver desafío',()=>apply({type:'challenge',id:s.challengeId}));a.append($('openGameOptions'));if(!isBot(s,bots))button(a,'Sugerencia',showSuggestion);guideSelection();if(isBot(s,bots)){button(a,auto?'Pausar IA':'Automatizar IA',()=>{auto=!auto;render()});if(auto)timer=setTimeout(()=>{try{apply(choose(s,Math.random,level,1,botHeroes(s,bots)))}catch(e){auto=false;$('error').textContent=e.message}},300);}}
 function num(id){return Number($(id).value)-1}function args(){return {hand:num('handIndex'),column:num('column'),from:num('from'),to:num('column'),player:num('target'),other:num('other'),enemy:num('enemy'),value:Number($('value').value),mode:$('mode').value}}
-$('world').onchange=heroes;$('players').onchange=heroes;$('search').oninput=encyclopedia;$('new').onclick=()=>{try{let ids=[...$('heroes').querySelectorAll('select')].map(x=>x.value);if(new Set(ids).size!==ids.length)throw Error('Selecciona héroes distintos');const cfg=setupValues(Number($('players').value),Number($('bots').value),Number($('bosses').value),Number($('level').value));revealed=false;auto=true;$('battleFeedback').textContent='';s=$('crossover').checked?crossoverStart($('world').value,Number($('players').value),Math.random,Number($('bosses').value)):$('useCustom').checked?customStart($('world').value,Number($('players').value),Math.random,Number($('bosses').value),custom):start($('world').value,Number($('players').value),Math.random,Number($('bosses').value));let c=catalog(s.u);s.players.forEach((p,i)=>p.hero=c.heroes.find(h=>h.id===ids[i]));bots=cfg.bots;level=cfg.level;hideGameGuidance=false;$('battleScroll').scrollTop=0;narrationEvents=[];lastNarration='Comienza una nueva partida.';save();render();$('inlineReport').replaceChildren(el('summary','Última acción'));$('compactHistory').replaceChildren(el('summary','Historial de acciones'));clearTimeout(timer);gameDialog({title:'Tu expedición comienza',subjects:current(s),lines:['Objetivo: derrota a todos los enemigos.','Cada turno recluta un aliado, usa su habilidad si quieres, combate y descansa.','Solo cuentan los cinco aliados superiores. Cada enemigo exige una misión distinta.','Si alcanzas 10 de amenaza, se lanza el dado y puedes perder un aliado. Cinco bajas significan derrota.','Empieza el jugador '+(s.turn+1)+'. Abre una carta de tu mano, elige su aliado y selecciona una columna del tablero.']},()=>{if(auto&&isBot(s,bots))render()},false);$('error').textContent=''}catch(e){$('error').textContent=e.message}};
+$('world').onchange=heroes;$('players').onchange=heroes;$('search').oninput=encyclopedia;$('new').onclick=()=>{try{let ids=[...$('heroes').querySelectorAll('select')].map(x=>x.value);if(new Set(ids).size!==ids.length)throw Error('Selecciona héroes distintos');const cfg=setupValues(Number($('players').value),Number($('bots').value),Number($('bosses').value),Number($('level').value));revealed=false;auto=true;$('battleFeedback').textContent='';s=$('crossover').checked?crossoverStart($('world').value,Number($('players').value),Math.random,Number($('bosses').value)):$('useCustom').checked?customStart($('world').value,Number($('players').value),Math.random,Number($('bosses').value),custom):start($('world').value,Number($('players').value),Math.random,Number($('bosses').value));let c=catalog(s.u);s.players.forEach((p,i)=>p.hero=c.heroes.find(h=>h.id===ids[i]));bots=cfg.bots;level=cfg.level;hideGameGuidance=false;inspectedMission=null;$('battleScroll').scrollTop=0;narrationEvents=[];lastNarration='Comienza una nueva partida.';save();render();$('inlineReport').replaceChildren(el('summary','Última acción'));$('compactHistory').replaceChildren(el('summary','Historial de acciones'));clearTimeout(timer);gameDialog({title:'Tu expedición comienza',subjects:current(s),lines:['Objetivo: derrota a todos los enemigos.','Cada turno recluta un aliado, usa su habilidad si quieres, combate y descansa.','Solo cuentan los cinco aliados superiores. Cada enemigo exige una misión distinta.','Si alcanzas 10 de amenaza, se lanza el dado y puedes perder un aliado. Cinco bajas significan derrota.','Empieza el jugador '+(s.turn+1)+'. Abre una carta de tu mano, elige su aliado y selecciona una columna del tablero.']},()=>{if(auto&&isBot(s,bots))render()},false);$('error').textContent=''}catch(e){$('error').textContent=e.message}};
 $('load').onclick=()=>{try{let x=decode(localStorage.getItem(key));revealed=false;auto=true;s=x.s;hideGameGuidance=x.hideGameGuidance===true;bots=x.bots;level=x.level;history=x.history;discovered=x.discovered??[];render();$('error').textContent=''}catch(e){$('error').textContent=e.message}};
 $('history').onclick=()=>{$('historyList').textContent=historyFilter(history,$('historyFilter').value).map(x=>x.date+' · '+x.u+' · '+x.status+' · '+x.reward/1e6+' M').join('\n')||'Sin partidas finalizadas'};
 $('version').textContent=version;try{const x=decode(localStorage.getItem(key));history=x.history;discovered=x.discovered??[]}catch{}heroes();
@@ -97,7 +97,7 @@ $('customDelete').onclick=()=>{try{if(confirm('¿Eliminar esta carta?'))commitCu
 
 installSound();installMusic();
 
-import('./online.mjs?v=1.4-clear-cards').then(m=>m.installOnline()).catch(()=>{});
+import('./online.mjs?v=1.4-turn-help').then(m=>m.installOnline()).catch(()=>{});
 
 function guide(){const g=$('guided');g.replaceChildren();g.classList.add('rift-guide');g.append(el('h2','Cómo jugar a RIFT'),el('p','Un juego cooperativo: todos los jugadores forman un equipo. Tu objetivo es derrotar a todos los enemigos antes de perder cinco aliados. Puedes jugar solo o con hasta cuatro compañeros.'));const sections=[
 ['1. Conoce el tablero','Arriba están los enemigos y sus misiones. En el centro tienes cinco columnas de aliados: solo cuenta la carta superior de cada columna. Abajo está tu mano. Cada aliado tiene una fuerza, una facción y, en algunos casos, una habilidad. La amenaza y las bajas se muestran en los indicadores.'],
@@ -107,7 +107,7 @@ function guide(){const g=$('guided');g.replaceChildren();g.classList.add('rift-g
 ['5. Controla la amenaza','Al llegar a 10 de amenaza, debes resolver el dado. Su resultado determina qué columna pierde su aliado superior; si sale comodín, eliges la columna. La amenaza vuelve a cero. Las cartas que quedan debajo pueden volver a estar activas. Con cinco aliados derrotados, el equipo pierde la partida.'],
 ['6. Descansa y continúa','Al terminar los combates, descansa. Se reponen los enemigos que faltan, se ajusta tu mano y pasa el turno. En solitario vuelves a jugar tú. Si aparece un jefe, resuelve su desafío cuando el juego lo indique. Los jefes tienen condiciones especiales y no todos los efectos normales funcionan contra ellos.'],
 ['7. Cómo termina la partida','Si derrotas a todos los enemigos, ganas. Si pierdes cinco aliados, pierdes. Si se agota el mazo de aliados, la partida termina por agotamiento y se calcula el resultado. La pantalla final muestra el resultado y la recompensa.'],
-['Consejos para empezar','Antes de reclutar, lee las tres misiones. Busca una carta que ayude a cumplir varias condiciones a la vez. No gastes poderes de héroe sin necesidad. Si no sabes qué hacer, usa Jugar movimiento recomendado. Para aprender sin afectar a tu partida guardada, prueba el entrenamiento en solitario.']];for(const [heading,body] of sections){const section=el('div');section.className='guide-section';section.append(el('h3',heading),el('p',body));g.append(section);} glossary(g);button(g,'Practicar en solitario',()=>{practiceOriginal=s;practiceStep=0;training=true;$('players').value=1;$('bots').value=0;$('bosses').value=0;$('useCustom').checked=false;$('crossover').checked=false;heroes();$('new').click()})}guide();
+['Consejos para empezar','Antes de reclutar, lee las tres misiones. Busca una carta que ayude a cumplir varias condiciones a la vez. No gastes poderes de héroe sin necesidad. Si no sabes qué hacer, pulsa Sugerencia. Para aprender sin afectar a tu partida guardada, prueba el entrenamiento en solitario.']];for(const [heading,body] of sections){const section=el('div');section.className='guide-section';section.append(el('h3',heading),el('p',body));g.append(section);} glossary(g);button(g,'Practicar en solitario',()=>{practiceOriginal=s;practiceStep=0;training=true;$('players').value=1;$('bots').value=0;$('bosses').value=0;$('useCustom').checked=false;$('crossover').checked=false;heroes();$('new').click()})}guide();
 
 function updateHint(){
  if(!s)return;
@@ -141,6 +141,145 @@ function showInlineReport(report,a,outcome){
  const h=$('compactHistory');h.replaceChildren(el('summary','Historial de acciones'),...narrationEvents.slice(-20).reverse().map(t=>el('p',t)));
  const target=a.type==='combat'?$('enemies'):$('board');delete target.dataset.flash;void target.offsetWidth;target.dataset.flash=outcome?(outcome.ok?'win':'loss'):'change';target.animate?.([{opacity:.55},{opacity:1}],{duration:450});
 }
+function openBattleDialog(title){
+ const dialog=el('dialog','');
+ dialog.className='rift-action-dialog';
+ dialog.setAttribute('aria-label',title);
+ dialog.append(el('h2',title));
+ dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+ document.body.append(dialog);
+ return dialog;
+}
+
+function suggestionText(action,state){
+ const team=current(state);
+ const enemy=state.enemies[state.cursor];
+ if(action.type==='recruit'){
+  const ally=state.players[state.turn].hand[action.hand];
+  const next=team.slice();
+  next[action.column]=ally;
+  const before=state.enemies.filter(e=>mission(team,e.mission)).length;
+  const after=state.enemies.filter(e=>mission(next,e.mission)).length;
+  return 'Recluta a '+ally.name+' en la columna '+(action.column+1)+'. Con ese cambio pasas de cumplir '+before+' a '+after+' misiones visibles con tus aliados activos.';
+ }
+ if(action.type==='combat')return enemy?'Combate contra '+enemy.name+'. '+(mission(team,enemy.mission)?'Tus aliados cumplen su misión.':'La misión sigue pendiente y, si fallas, la amenaza aumenta en '+enemy.threat+'.'):'Termina la fase de combate.';
+ if(action.type==='hero'||action.type==='skill'){
+  const hero=state.players[action.player]?.hero;
+  const skill=action.type==='hero'?hero?.skill:state.pending;
+  const targets=[];
+  if(Number.isInteger(action.from))targets.push('Mueve de la columna '+(action.from+1)+' a la '+(action.to+1)+'.');
+  if(Number.isInteger(action.hand))targets.push('Carta: '+state.players[state.turn].hand[action.hand].name+'.');
+  if(Number.isInteger(action.column))targets.push('Columna '+(action.column+1)+'.');
+  if(Number.isInteger(action.enemy))targets.push('Objetivo: '+state.enemies[action.enemy].name+'.');
+  if(Number.isInteger(action.value))targets.push('Nuevo valor: '+(action.value+(skill==='faction'?1:0))+'.');
+  return (action.type==='hero'?'Usa el poder de '+hero.name+': ':'Usa la habilidad: ')+skillNames[skill]+'. '+skillHelp[skill]+' '+targets.join(' ');
+ }
+ return {
+  skip:'Omite la habilidad y pasa al combate.',
+  rest:'Descansa para recuperar cartas y preparar el siguiente turno.',
+  challenge:'Resuelve el desafío del jefe para continuar.',
+  die:'Sacrifica el aliado activo de la columna '+(action.column+1)+'.'
+ }[action.type]??'Continúa con la acción de la fase actual.';
+}
+
+function showSuggestion(){
+ const before=s;
+ try{
+  const actors=s.players.map((_,i)=>i).filter(i=>i<s.players.length-bots);
+  const action=choose(s,Math.random,level,0,actors);
+  const dialog=openBattleDialog('Sugerencia');
+  dialog.append(el('p',suggestionText(action,s)));
+  const controls=el('div','');
+  controls.className='rift-dialog-actions';
+  button(controls,'Aceptar sugerencia',()=>{
+   dialog.close();
+   if(s===before)apply({...action,recommended:true});
+  });
+  button(controls,'Cerrar',()=>dialog.close());
+  dialog.append(controls);
+  dialog.showModal();
+ }catch(e){$('error').textContent=e.message}
+}
+
+let inspectedMission=null;
+function missionCaption(m,team,enemy){
+ const total=team.reduce((sum,c)=>sum+c.power,0);
+ const parts=[];
+ if(m.min!==undefined)parts.push('Potencia '+total+'/'+m.min+' como mínimo');
+ if(m.exact!==undefined)parts.push('Potencia '+total+'/'+m.exact+' exactos');
+ if(m.maxEach!==undefined)parts.push('Potencia máxima '+m.maxEach+' por aliado');
+ if(m.parity!==undefined)parts.push(m.parity?'Todos impares':'Todos pares');
+ if(m.faction!==undefined){
+  const world=enemy.id.split('-')[0];
+  const faction=catalog(universes.includes(world)?world:s.u).allies.find(c=>c.faction===m.faction)?.factionName??'Facción '+(m.faction+1);
+  parts.push(faction+' '+team.filter(c=>c.faction===m.faction).length+'/'+(m.count??1));
+ }
+ if(m.adjacent)parts.push('Dos vecinos de igual potencia');
+ return parts.join(' · ');
+}
+
+function highlightMission(enemy){
+ const team=current(s), m=enemy?.mission;
+ for(const [id,cards] of [['board',team],['hand',s.players[s.turn].hand]]){
+  [...$(id).querySelectorAll('article')].forEach((tile,index)=>{
+   tile.querySelector('.rift-mission-mark')?.remove();
+   delete tile.dataset.missionMatch;
+   if(!m)return;
+   const c=cards[index], tokens=[], checks=[];
+   const check=(matches,label)=>{checks.push(matches);tokens.push((matches?'✓ ':'✗ ')+label)};
+   if(m.parity!==undefined)check(c.power%2===m.parity,c.power%2?'Impar':'Par');
+   if(m.faction!==undefined)check(c.faction===m.faction,c.faction===m.faction?'Facción requerida':'Otra facción');
+   if(m.maxEach!==undefined)check(c.power<=m.maxEach,'Potencia '+c.power);
+   if(m.adjacent&&id==='board')check(team[index-1]?.power===c.power||team[index+1]?.power===c.power,'Pareja contigua');
+   if(m.min!==undefined||m.exact!==undefined)tokens.push('Potencia '+c.power);
+   if(checks.length)tile.dataset.missionMatch=checks.every(Boolean)?'yes':'no';
+   if(tokens.length){
+    const text=el('p',tokens.join(' · '));
+    text.className='rift-mission-mark';
+    tile.append(text);
+   }
+  });
+ }
+}
+
+function renderMissionGuide(){
+ const bar=$('missionGuide');
+ bar.replaceChildren();
+ const next=s.enemies[s.cursor];
+ bar.hidden=s.status!=='playing'||!next;
+ if(bar.hidden){inspectedMission=null;highlightMission(null);return}
+ const inspected=s.enemies.find(enemy=>enemy.id===inspectedMission);
+ const enemy=inspected??next;
+ if(!inspected)inspectedMission=null;
+ const team=current(s);
+ const toggle=el('button',(inspected&&inspected!==next?'Misión de ':'Próximo combate · ')+enemy.name+' · '+missionCaption(enemy.mission,team,enemy)+(mission(team,enemy.mission)?' · ✓ Cumples':' · Pendiente'));
+ toggle.setAttribute('aria-pressed',String(!!inspected));
+ toggle.title='Destacar u ocultar las cartas de esta misión';
+ toggle.onclick=()=>{
+  inspectedMission=inspected?null:enemy.id;
+  renderMissionGuide();
+  bar.firstElementChild.focus();
+ };
+ bar.append(toggle);
+ if(s.enemies.length>1)button(bar,'Misiones',()=>{
+  const dialog=openBattleDialog('Misiones de los enemigos');
+  const choices=el('div','');
+  choices.className='rift-mission-choices';
+  for(const other of s.enemies){
+   button(choices,other.name+' · '+missionCaption(other.mission,team,other),()=>{
+    inspectedMission=other.id;
+    dialog.close();
+    renderMissionGuide();
+    bar.firstElementChild.focus();
+   });
+  }
+  button(choices,'Cerrar',()=>dialog.close());
+  dialog.append(choices);
+  dialog.showModal();
+ });
+ highlightMission(inspected);
+}
+
 function renderGameOptions(actions){
  const dialog=$('gameOptions');
  const open=el('button','Opciones de partida');
@@ -153,16 +292,6 @@ function renderGameOptions(actions){
  const settings=el('section','');
  settings.append(el('h3','Ayuda durante la partida'));
  guidedSettings(settings);
- if(s.status==='playing'&&!isBot(s,bots)&&(s.players.length-bots===1||revealed)){
-  if(s.phase==='recruit')settings.append(el('p',recruitAdvice(s,s.players[s.turn].hand)));
-  button(settings,'Jugar movimiento recomendado',()=>{
-   dialog.close();
-   try{
-    const actors=s.players.map((_,i)=>i).filter(i=>i<s.players.length-bots);
-    apply({...choose(s,Math.random,level,0,actors),recommended:true});
-   }catch(e){$('error').textContent=e.message}
-  });
- }
  panels.append(settings);
 
  const powers=el('section','');
@@ -179,6 +308,7 @@ function renderGameOptions(actions){
 function prepareCompactBoard(){
  if(!$('compactPhase')){
  const phase=el('div','');phase.id='compactPhase';$('battleContext').append(phase);
+ const missions=el('div','');missions.id='missionGuide';$('battleContext').append(missions);
  const report=el('details','');report.id='inlineReport';report.append(el('summary','Última acción'));$('battleFeedback').after(report);
  const history=el('details','');history.id='compactHistory';history.append(el('summary','Historial de acciones'));
  const help=el('details','');help.id='compactHelp';help.append(el('summary','Ayuda y reglas'));glossary(help);

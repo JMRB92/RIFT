@@ -298,3 +298,20 @@ body.in-battle #battleFooter #actions{padding-bottom:4px;box-shadow:none}
 .rift-card-dialog .rift-card-rule{border-top:1px solid #ffffff30;padding:8px 0}
 .rift-card-dialog .rift-card-rule h3{margin:0 0 3px;font-size:.95rem;color:#f5d89b}
 .rift-card-dialog .rift-card-rule p{margin:0;line-height:1.45}
+
+#missionGuide:not([hidden]){display:flex;align-items:stretch;gap:4px;padding-top:4px}
+#missionGuide button{margin:0;padding:4px 8px;min-height:30px;font-size:.75rem;line-height:1.2}
+#missionGuide button:first-child{min-width:0;text-align:left;overflow-wrap:anywhere}
+#missionGuide button[aria-pressed=true],.ability-dialog button[aria-pressed=true]{border-color:#f7d990;background:#493c2d;color:white;outline:2px solid #f7d990;outline-offset:-2px}
+.rift-mission-choices{display:grid;gap:6px}
+#battleScroll article[data-mission-match=yes]{box-shadow:inset 0 0 0 2px #79e49c}
+#battleScroll article[data-mission-match=no]{box-shadow:inset 0 0 0 2px #ff8e8e}
+#battleScroll article .rift-mission-mark{margin-top:3px;font-weight:700}
+.rift-mission-mark{color:#f5d89b}
+[data-mission-match=yes] .rift-mission-mark{color:#a1f2ba}
+[data-mission-match=no] .rift-mission-mark{color:#ffb1b1}
+.ability-dialog fieldset{margin:10px 0;border:1px solid #8190a3;border-radius:8px;min-width:0}
+.ability-dialog .target-grid{grid-template-columns:repeat(auto-fit,minmax(min(88px,100%),1fr))}
+.ability-dialog .target-grid button{margin:0;padding:5px;font-size:.75rem;overflow-wrap:anywhere}
+.ability-dialog .target-grid img{max-height:58px;object-fit:contain}
+.ability-dialog [aria-live]{margin:8px 0}
