@@ -3,3 +3,9 @@ for(const u of universes)for(let n=1;n<=5;n++)test(`${u} ${n} persistencia`,()=>
 import {missionText} from './mission-text.mjs';
 import {catalog} from './engine.mjs';
 for(const u of universes)test(`${u} misiones legibles`,()=>{let c=catalog(u);for(const x of [...c.enemies,...c.bosses])assert.ok(missionText(x.mission).length>0);});
+
+test('la misión de facción muestra el nombre de la facción requerida',()=>{
+ const enemy=catalog('elemental').enemies.find(card=>card.mission.faction===0);
+ assert.match(missionText(enemy.mission,enemy),/aliados de Brasa/);
+ assert.doesNotMatch(missionText(enemy.mission,enemy),/facción\s+\d/i);
+});

@@ -1,13 +1,13 @@
-import {guidedDialog,enableCardOpening,guidedSettings,guidedMode,combatPreview,pickAbility,battleResult,skillNames,recruitAdvice,appendNarration,actionReport,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview,skillHelp,aiExplanation,glossary,rankHelp} from './battle-controls.mjs?v=1.4-turn-help';
+import {guidedDialog,enableCardOpening,guidedSettings,guidedMode,combatPreview,pickAbility,battleResult,skillNames,recruitAdvice,appendNarration,actionReport,showActionReport,visualSettings,attachCardHelp,phaseHelp,recruitPreview,skillHelp,aiExplanation,glossary,rankHelp} from './battle-controls.mjs?v=1.4-faction-names';
 import {crossoverStart} from './crossover.mjs';
 import {sound,installSound,installMusic} from './sound.mjs';
 import {cardArt} from './art.mjs';
 import {campaignSetup,historyFilter,botHeroes,customRemove,customReplace} from './local-complete.mjs';
 import {customStart} from './play33.mjs';
 import {campaignProgress,dailyChallenge,challengeComplete,exportSave} from './advanced32.mjs';
-import {cardDetails,cardType,setupValues} from './presentation.mjs';
+import {cardDetails,cardType,setupValues} from './presentation.mjs?v=1.4-faction-names';
 import {profile,collection,collectionStats} from './progress.mjs';
-import {missionText} from './mission-text.mjs';
+import {missionText,cardFaction,factionLabel} from './mission-text.mjs?v=1.4-faction-names';
 import {decode,record,isBot} from './persistence.mjs';
 import {catalog,start,act,current,mission,rank,universes,version} from './engine.mjs';
 import {choose,integrity} from './audit.mjs';
@@ -21,7 +21,7 @@ function art(c){let img=document.createElement('img');img.src=cardArt(c);img.alt
 function tile(c,i,select,label,column){
  const card=el('article','');
  card.dataset.type=cardType(c);
- card.append(art(c),el('h3',(i+1)+'. '+c.name),el('p',c.mission?missionText(c.mission):[c.power!==undefined?'⚡ '+c.power:'',c.factionName,c.skill?'✦':''].filter(Boolean).join(' · ')));
+ card.append(art(c),el('h3',(i+1)+'. '+c.name),el('p',c.mission?missionText(c.mission,c,s.u):[c.power!==undefined?'⚡ '+c.power:'',cardFaction(c,s.u),c.skill?'✦':''].filter(Boolean).join(' · ')));
  const selection=select&&{
   label,
   confirm(){
@@ -97,7 +97,7 @@ $('customDelete').onclick=()=>{try{if(confirm('¿Eliminar esta carta?'))commitCu
 
 installSound();installMusic();
 
-import('./online.mjs?v=1.4-turn-help').then(m=>m.installOnline()).catch(()=>{});
+import('./online.mjs?v=1.4-faction-names').then(m=>m.installOnline()).catch(()=>{});
 
 function guide(){const g=$('guided');g.replaceChildren();g.classList.add('rift-guide');g.append(el('h2','Cómo jugar a RIFT'),el('p','Un juego cooperativo: todos los jugadores forman un equipo. Tu objetivo es derrotar a todos los enemigos antes de perder cinco aliados. Puedes jugar solo o con hasta cuatro compañeros.'));const sections=[
 ['1. Conoce el tablero','Arriba están los enemigos y sus misiones. En el centro tienes cinco columnas de aliados: solo cuenta la carta superior de cada columna. Abajo está tu mano. Cada aliado tiene una fuerza, una facción y, en algunos casos, una habilidad. La amenaza y las bajas se muestran en los indicadores.'],
@@ -171,7 +171,7 @@ function suggestionText(action,state){
   if(Number.isInteger(action.hand))targets.push('Carta: '+state.players[state.turn].hand[action.hand].name+'.');
   if(Number.isInteger(action.column))targets.push('Columna '+(action.column+1)+'.');
   if(Number.isInteger(action.enemy))targets.push('Objetivo: '+state.enemies[action.enemy].name+'.');
-  if(Number.isInteger(action.value))targets.push('Nuevo valor: '+(action.value+(skill==='faction'?1:0))+'.');
+  if(Number.isInteger(action.value))targets.push('Nuevo valor: '+(skill==='faction'?factionLabel(action.value,state.columns[action.column].at(-1),state.u):action.value)+'.');
   return (action.type==='hero'?'Usa el poder de '+hero.name+': ':'Usa la habilidad: ')+skillNames[skill]+'. '+skillHelp[skill]+' '+targets.join(' ');
  }
  return {
@@ -214,8 +214,7 @@ function missionRequirements(enemy,team){
  if(m.maxEach!==undefined)add('Cada aliado debe tener potencia '+m.maxEach+' o menos',team.filter(c=>c.power<=m.maxEach).length+'/'+team.length+' aliados cumplen');
  if(m.parity!==undefined)add('Todos los aliados deben tener potencia '+(m.parity?'impar':'par'),team.filter(c=>c.power%2===m.parity).length+'/'+team.length+' aliados cumplen');
  if(m.faction!==undefined){
-  const world=enemy.id.split('-')[0];
-  const faction=catalog(universes.includes(world)?world:s.u).allies.find(c=>c.faction===m.faction)?.factionName??'Facción '+(m.faction+1);
+  const faction=factionLabel(m.faction,enemy,s.u)??'la facción requerida';
   add('Reúne al menos '+(m.count??1)+' de la facción '+faction,team.filter(c=>c.faction===m.faction).length+'/'+(m.count??1)+' aliados de '+faction);
  }
  if(m.adjacent)add('Coloca dos aliados vecinos con la misma potencia',team.some((c,index)=>index>0&&team[index-1].power===c.power)?'Pareja encontrada':'Aún no hay una pareja');
@@ -232,7 +231,7 @@ function highlightMission(enemy){
    const c=cards[index], tokens=[], checks=[];
    const check=(matches,label)=>{checks.push(matches);tokens.push((matches?'✓ ':'✗ ')+label)};
    if(m.parity!==undefined)check(c.power%2===m.parity,c.power%2?'Impar':'Par');
-   if(m.faction!==undefined)check(c.faction===m.faction,c.faction===m.faction?'Facción requerida':'Otra facción');
+   if(m.faction!==undefined)check(c.faction===m.faction,c.faction===m.faction?(factionLabel(m.faction,enemy,s.u)??'Facción requerida'):(cardFaction(c,s.u)??'Otra facción'));
    if(m.maxEach!==undefined)check(c.power<=m.maxEach,'Potencia '+c.power);
    if(m.adjacent&&id==='board')check(team[index-1]?.power===c.power||team[index+1]?.power===c.power,'Pareja contigua');
    if(m.min!==undefined||m.exact!==undefined)tokens.push('Potencia '+c.power);

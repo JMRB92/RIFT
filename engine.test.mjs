@@ -43,7 +43,7 @@ test('El informe detalla los efectos de aliados y héroes a partir del estado re
   ['block',{enemy:0},/vuelve al mazo/],
   ['charge',{player:1},/se recarga/],
   ['power',{column:0,value:9},/queda agotado/],
-  ['faction',{column:0,value:5},/→ 6/]
+  ['faction',{column:0,value:5},/→ Umbral/]
  ];
  for(const [skill,args,expected] of cases){
   const before=start('elemental',2,()=>.42);

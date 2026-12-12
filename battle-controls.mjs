@@ -1,19 +1,19 @@
 import {current,mission} from './engine.mjs';
-import {missionText} from './mission-text.mjs';
+import {missionText,cardFaction,factionLabel} from './mission-text.mjs?v=1.4-faction-names';
 import {cardArt} from './art.mjs';
 export const skillNames={move:'Mover aliado',recruit:'Reclutar otro aliado',exchange:'Intercambiar cartas',block:'Bloquear enemigo',charge:'Recargar héroe',power:'Cambiar potencia',faction:'Cambiar facción'};
-export function explainMission(cards,m){
+export function explainMission(cards,m,enemy,world){
  const p=cards.map(c=>c.power),sum=p.reduce((a,b)=>a+b,0),checks=[];
  const add=(ok,t)=>checks.push((ok?'✓ ':'✗ ')+t);
  if(m.min!==undefined)add(sum>=m.min,p.join(' + ')+' = '+sum+'; mínimo '+m.min);
  if(m.exact!==undefined)add(sum===m.exact,p.join(' + ')+' = '+sum+'; objetivo exacto '+m.exact);
  if(m.maxEach!==undefined)add(p.every(x=>x<=m.maxEach),'Potencias '+p.join(', ')+'; máximo individual '+m.maxEach);
  if(m.parity!==undefined)add(p.every(x=>x%2===m.parity),'Potencias '+p.join(', ')+'; todas deben ser '+(m.parity?'impares':'pares'));
- if(m.faction!==undefined){const n=cards.filter(c=>c.faction===m.faction).length;add(n>=(m.count??1),'Facción '+(m.faction+1)+': '+n+' aliados; necesarios '+(m.count??1));}
+ if(m.faction!==undefined){const n=cards.filter(c=>c.faction===m.faction).length;add(n>=(m.count??1),(factionLabel(m.faction,enemy,world)??'Facción requerida')+': '+n+' aliados; necesarios '+(m.count??1));}
  if(m.adjacent)add(p.some((x,i)=>i>0&&x===p[i-1]),'Potencias consecutivas '+p.join(' – ')+'; debe haber dos iguales juntas');
  return checks.join(' · ');
 }
-export function battleResult(s){const e=s.enemies[s.cursor];return e?{ok:mission(current(s),e.mission),text:e.name+' · '+explainMission(current(s),e.mission)}:null}
+export function battleResult(s){const e=s.enemies[s.cursor];return e?{ok:mission(current(s),e.mission),text:e.name+' · '+explainMission(current(s),e.mission,e,s.u)}:null}
 export function recruitAdvice(s,hand){
  if(!Array.isArray(hand)||!hand.length)return '';
  const cards=current(s),score=cs=>s.enemies.reduce((n,e)=>n+Number(mission(cs,e.mission)),0);
@@ -108,7 +108,7 @@ export function pickAbility(s,skill,submit,actor=s.turn){
  d.showModal();
  if(skill==='move')move();else if(skill==='recruit')recruit();else if(skill==='block')pick('Elige enemigo normal',s.enemies.map((c,i)=>[i,c.name,c]).filter(x=>!x[2].boss&&(!['reaction','die'].includes(s.phase)||x[0]>=s.cursor)),i=>{a.enemy=i;done()});
  else if(skill==='charge')pick('Elige héroe agotado',s.players.map((p,i)=>[i,p.hero.name,p.hero]).filter(x=>!s.players[x[0]].charged),i=>{a.player=i;a.target=i;done()});
- else if(skill==='power'||skill==='faction')pick('Elige aliado',cards,i=>{a.column=i;pick('Elige '+(skill==='power'?'potencia':'facción'),Array.from({length:skill==='power'?9:6},(_,j)=>[j+(skill==='power'?1:0),String(j+1)]),v=>{a.value=v;done()})});
+ else if(skill==='power'||skill==='faction')pick('Elige aliado',cards,i=>{a.column=i;pick('Elige '+(skill==='power'?'potencia':'facción'),Array.from({length:skill==='power'?9:6},(_,j)=>[j+(skill==='power'?1:0),skill==='power'?String(j+1):factionLabel(j,s.columns[i].at(-1),s.u)]),v=>{a.value=v;done()})});
  else if(skill==='exchange'){if(s.players.length===1)pick('Elige efecto alternativo', [['move','Mover'],['recruit','Reclutar']],v=>{a.mode=v;v==='move'?move():recruit()});else exchange()}else close();
 }
 
@@ -151,7 +151,7 @@ export function actionReport(b,n,a,trace={}){
   if(enemy){
    const won=n.won.length>b.won.length;
    lines.push(won?'¡Enemigo derrotado!':'Enemigo no derrotado.');
-   lines.push(explainMission(before.filter(Boolean),enemy.mission));
+   lines.push(explainMission(before.filter(Boolean),enemy.mission,enemy,b.u));
    lines.push(won?'Recompensa ganada: '+(n.reward-b.reward).toLocaleString('es-ES')+'.':'Amenaza del enemigo: +'+enemy.threat+'.');
   }else lines.push('Has terminado los enfrentamientos de este turno.');
  }
@@ -169,8 +169,8 @@ export function actionReport(b,n,a,trace={}){
  }
  if(effect==='move')lines.push(before[a.from].name+' pasa de la columna '+(a.from+1)+' a la '+(a.to+1)+'.');
  if(effect==='power'||effect==='faction'){
-  const key=effect==='power'?'power':'faction',offset=effect==='power'?0:1;
-  lines.push('Columna '+(a.column+1)+' · '+before[a.column].name+': '+(before[a.column][key]+offset)+' → '+(after[a.column][key]+offset)+'.');
+  const value=card=>effect==='power'?card.power:cardFaction(card,b.u);
+  lines.push('Columna '+(a.column+1)+' · '+before[a.column].name+': '+value(before[a.column])+' → '+value(after[a.column])+'.');
  }
  if(effect==='block'){
   const blocked=b.enemies[a.enemy];
@@ -219,7 +219,7 @@ function drainVisual(){
  const {report,done}=visualQueue.shift();visualActive=true;
  const d=document.createElement('dialog');d.className='rift-action-dialog';
  const make=(tag,t)=>Object.assign(document.createElement(tag),{textContent:t});
- const card=c=>{const box=make('div','');box.className='rift-action-card';if(c){const img=document.createElement('img');img.src=cardArt(c);img.alt='';box.append(img,make('strong',c.name),make('span',c.power===undefined?'':('Poder '+c.power+' · Facción '+(c.faction+1))))}else box.append(make('span','Sin aliado'));return box};
+ const card=c=>{const box=make('div','');box.className='rift-action-card';if(c){const img=document.createElement('img');img.src=cardArt(c);img.alt='';box.append(img,make('strong',c.name),make('span',c.power===undefined?'':('Poder '+c.power+(cardFaction(c)?' · '+cardFaction(c):''))))}else box.append(make('span','Sin aliado'));return box};
  const title=make('h2',report.title);
  title.id='rift-action-title';
  d.setAttribute('aria-labelledby',title.id);
@@ -252,7 +252,7 @@ export function cardHelp(c,s,kind=''){
  const lines=[];
  if(c.skill)lines.push(skillNames[c.skill]+': '+skillHelp[c.skill],c.power!==undefined?'Se puede usar al reclutar esta carta, no cada vez que combate.':'Poder del héroe: se agota al usarlo; puede recargarse.');
  else if(c.power!==undefined)lines.push('Sin habilidad especial. Su potencia y facción cuentan mientras esté arriba de una columna.');
- if(c.mission){lines.push(missionText(c.mission));if(s){const cs=current(s);lines.push((mission(cs,c.mission)?'Ahora puedes derrotarlo. ':'Ahora no cumples todos los requisitos. ')+explainMission(cs,c.mission));}lines.push('Si fallas: +'+c.threat+' amenaza. Si ganas: recompensa '+c.reward.toLocaleString('es-ES')+' y reducción de amenaza.');}
+ if(c.mission){lines.push(missionText(c.mission,c,s?.u));if(s){const cs=current(s);lines.push((mission(cs,c.mission)?'Ahora puedes derrotarlo. ':'Ahora no cumples todos los requisitos. ')+explainMission(cs,c.mission,c,s.u));}lines.push('Si fallas: +'+c.threat+' amenaza. Si ganas: recompensa '+c.reward.toLocaleString('es-ES')+' y reducción de amenaza.');}
  if(c.challenge)lines.push('Desafío: '+(c.challenge==='remove'?'perder un aliado':'descartar una carta por jugador con más de una'));
  return lines;
 }
@@ -303,7 +303,7 @@ function openCardHelp(c,s,column){
  img.alt='';
  img.className='rift-help-art';
  const kind=c.mission?(c.boss?'Jefe':'Enemigo'):c.power!==undefined?'Aliado':'Héroe';
- const meta=[kind,c.factionName,c.power!==undefined?'Potencia '+c.power:''].filter(Boolean).join(' · ');
+ const meta=[kind,cardFaction(c,s?.u),c.power!==undefined?'Potencia '+c.power:''].filter(Boolean).join(' · ');
  const caption=helpEl('p',meta);
  caption.className='rift-card-meta';
  dialog.append(helpEl('h2',c.name),img,caption);
@@ -314,10 +314,10 @@ function openCardHelp(c,s,column){
   dialog.append(group);
  };
  if(c.mission){
-  explain('Objetivo del combate',missionText(c.mission));
+  explain('Objetivo del combate',missionText(c.mission,c,s?.u));
   if(s){
    const team=current(s);
-   explain('Con tus aliados actuales',(mission(team,c.mission)?'Cumples la misión. ':'Aún no cumples la misión. ')+explainMission(team,c.mission));
+   explain('Con tus aliados actuales',(mission(team,c.mission)?'Cumples la misión. ':'Aún no cumples la misión. ')+explainMission(team,c.mission,c,s.u));
   }
   explain('Si ganas','Derrotas al enemigo, ganas '+c.reward.toLocaleString('es-ES')+' de recompensa y reduces la amenaza.');
   explain('Si fallas','La amenaza aumenta en '+c.threat+'.');
@@ -401,5 +401,5 @@ export function guidedDialog(report,done=()=>{},important=true,hideForGame){
 }
 export function combatPreview(s){
  const enemy=s.enemies[s.cursor],team=current(s);
- return {title:'Antes del combate',enemy,team,lines:enemy?['Los cinco aliados activos luchan juntos contra '+enemy.name+'.','Misión: '+missionText(enemy.mission),explainMission(team,enemy.mission),mission(team,enemy.mission)?'Cumples la misión: ganarás si resuelves ahora.':'No cumples la misión: el enemigo seguirá en juego y añadirá '+enemy.threat+' de amenaza.','Si ganas, recibirás '+enemy.reward.toLocaleString('es-ES')+' de recompensa.']:['No quedan enfrentamientos en este turno.'],button:'Resolver combate'};
+ return {title:'Antes del combate',enemy,team,lines:enemy?['Los cinco aliados activos luchan juntos contra '+enemy.name+'.','Misión: '+missionText(enemy.mission,enemy,s.u),explainMission(team,enemy.mission,enemy,s.u),mission(team,enemy.mission)?'Cumples la misión: ganarás si resuelves ahora.':'No cumples la misión: el enemigo seguirá en juego y añadirá '+enemy.threat+' de amenaza.','Si ganas, recibirás '+enemy.reward.toLocaleString('es-ES')+' de recompensa.']:['No quedan enfrentamientos en este turno.'],button:'Resolver combate'};
 }
