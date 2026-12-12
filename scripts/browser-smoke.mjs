@@ -27,6 +27,11 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  });
  assert.ok(Math.abs(toolbar.bottomGap)<=1,JSON.stringify(toolbar));
  assert.ok(toolbar.aligned&&toolbar.compact,JSON.stringify(toolbar));
+ await page.getByRole('button',{name:'Héroes · 1',exact:true}).click();
+ const heroDialog=page.getByRole('dialog',{name:'Héroes',exact:true});
+ assert.ok(await heroDialog.getByText('Poder disponible',{exact:true}).isVisible());
+ assert.ok(await heroDialog.getByRole('button',{name:/^Usar /}).isEnabled());
+ await heroDialog.getByRole('button',{name:'Volver al tablero',exact:true}).click();
  const layout=await page.evaluate(()=>{
   const board=document.getElementById('battleScroll');
   const fixed=[document.querySelector('body > header'),...['battleStatus','compactPhase','actions','status'].map(id=>document.getElementById(id))];

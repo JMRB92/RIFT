@@ -332,3 +332,13 @@ body.in-battle #battleFooter #actions{padding-bottom:4px;box-shadow:none}
 #battleScroll article .rift-effect-badge{margin:3px 0 0;padding:3px 4px;background:#493c2d;color:#ffe5a0;font-weight:700}
 #battleScroll article[data-effect=up] .rift-effect-badge{background:#193d2d;color:#adf3c4}
 #battleScroll article[data-effect=down] .rift-effect-badge{background:#482a32;color:#ffc2c2}
+
+#game #actions #openHeroes{background:#453823;color:#ffe4a5;border-color:#947648}
+.rift-heroes-list{display:grid;gap:8px}
+.rift-heroes-list section{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:8px;border:1px solid #ffffff30;border-radius:8px;padding:8px;margin:0}
+.rift-heroes-list .rift-card-picture{padding:0;margin:0;min-height:44px;background:transparent}
+.rift-heroes-list .card-art{display:block;width:100%;height:auto}
+.rift-heroes-list h3,.rift-heroes-list p{margin:0}
+.rift-heroes-list section>button:last-child:not(.rift-card-picture){margin:0}
+.rift-heroes-list button:disabled{opacity:.55}
+@media(max-width:420px){.rift-heroes-list section{grid-template-columns:44px minmax(0,1fr)}.rift-heroes-list section>button:last-child:not(.rift-card-picture){grid-column:1/-1}}
