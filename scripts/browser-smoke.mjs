@@ -58,6 +58,8 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.ok(await page.locator('#board .rift-mission-mark').count()>0);
  await missions.nth(2).click();
  assert.equal(await missions.nth(2).getAttribute('aria-pressed'),'true');
+ await missions.first().click();
+ const firstMission=await missions.first().getAttribute('data-enemy');
  await page.getByRole('button',{name:'Sugerencia',exact:true}).click();
  await page.getByRole('dialog',{name:'Sugerencia',exact:true}).getByRole('button',{name:'Cerrar',exact:true}).click();
  assert.equal(await page.locator('#hand article.selected').count(),0);
@@ -105,6 +107,7 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  await page.getByLabel('Modo de explicaciones').selectOption('fast');
  await page.getByRole('button',{name:'Volver al tablero',exact:true}).click();
  assert.match(await page.locator('#inlineReport summary').textContent(),/Enemigo derrotado|Misión no cumplida/);
+ assert.notEqual(await page.locator('#missionGuide button[aria-pressed=true]').getAttribute('data-enemy'),firstMission);
  assert.ok(await page.locator('#compactHistory').count());
  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth));
  assert.equal(await page.locator('#error').textContent(),'');
