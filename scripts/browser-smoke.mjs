@@ -96,6 +96,8 @@ try{for(const width of [390,1280])for(const u of ['elemental','multiverse','beas
  assert.equal(await page.locator('#hand article').count(),5);
  await page.locator('.rift-guided-dialog').getByRole('button',{name:'Continuar',exact:true}).click();
  assert.ok((await page.locator('#inlineReport summary').textContent()).includes('Reclutamiento'));
+ assert.match(await page.locator('#battleEffect').textContent(),/Col\. 1.+→/);
+ assert.equal(await page.locator('#board [data-effect] .rift-effect-badge').count(),1);
  await page.locator('#board .rift-card-picture').first().click();
  assert.ok((await page.locator('.rift-card-dialog').textContent()).includes('Debajo:'));
  await page.getByRole('button',{name:'Cerrar ficha'}).click();

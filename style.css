@@ -324,3 +324,11 @@ body.in-battle #battleFooter #actions{padding-bottom:4px;box-shadow:none}
 .ability-dialog .target-grid button{margin:0;padding:5px;font-size:.75rem;overflow-wrap:anywhere}
 .ability-dialog .target-grid img{max-height:58px;object-fit:contain}
 .ability-dialog [aria-live]{margin:8px 0}
+
+#battleEffect:not([hidden]){max-height:3.5em;overflow:auto;align-self:stretch;margin:0;padding:4px 8px;text-align:center;font-size:.75rem;color:#ffe5a0}
+#battleScroll article[data-effect]{border:2px solid #e8c67b}
+#battleScroll article[data-effect=up]{border-color:#79e49c}
+#battleScroll article[data-effect=down]{border-color:#ff8e8e}
+#battleScroll article .rift-effect-badge{margin:3px 0 0;padding:3px 4px;background:#493c2d;color:#ffe5a0;font-weight:700}
+#battleScroll article[data-effect=up] .rift-effect-badge{background:#193d2d;color:#adf3c4}
+#battleScroll article[data-effect=down] .rift-effect-badge{background:#482a32;color:#ffc2c2}
